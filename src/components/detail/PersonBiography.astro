@@ -1,0 +1,18 @@
+---
+import { ui } from '../../lib/i18n';
+import { type Entity, type Lang } from '../../lib/content';
+
+const { entity: e, lang } = Astro.props as { entity: Entity; lang: Lang };
+---
+
+<section class="profile-biography">
+  <p class="eyebrow">{ui(lang, 'background-research')}</p>
+  <h2>
+    {ui(lang, 'about')} {e.title[lang].split(' ')[0]}
+  </h2>
+  {e.biography?.[lang]?.length ? (
+    e.biography[lang].map((p) => <p>{p}</p>)
+  ) : (
+    <p>{e.description[lang]}</p>
+  )}
+</section>

@@ -1,0 +1,28 @@
+---
+import Layout from './Layout.astro';
+import SectionHero from '../components/sections/SectionHero.astro';
+import { pageData, type Lang } from '../lib/content';
+const { lang, section } = Astro.props as { lang: Lang; section: string };
+const page = pageData[section]!;
+---
+
+<Layout
+  lang={lang}
+  title={page.title[lang]}
+  description={page.description[lang]}
+  section={section}
+>
+  <SectionHero lang={lang} section={section} />
+  <div
+    class:list={[
+      'container',
+      'page-content',
+      {
+        'directory-page': section === 'people',
+        'publication-page': section === 'publications',
+      },
+    ]}
+  >
+    <slot />
+  </div>
+</Layout>

@@ -1,0 +1,108 @@
+---
+import ContactForm from '../../components/contact/ContactForm.astro';
+import SectionLayout from '../../layouts/SectionLayout.astro';
+import { languagePaths } from '../../lib/routes';
+import { ui } from '../../lib/i18n';
+import type { Lang } from '../../lib/content';
+export const getStaticPaths = languagePaths;
+const lang = Astro.params.lang as Lang;
+import { href, site } from '../../lib/content';
+import { media } from '../../lib/editorial';
+import {
+  MapPin,
+  ExternalLink,
+  GraduationCap,
+  Globe,
+  CodeXml,
+  Plus,
+} from '@lucide/astro';
+---
+
+<SectionLayout lang={lang} section="contact">
+  <div class="contact-layout">
+    <div>
+      <p class="eyebrow">{ui(lang, 'where-to-find-us')}</p>
+      <h2>{ui(lang, 'visit-us-in-madrid')}</h2>
+      {media.about && (
+        <figure class="contact-campus">
+          <img
+            src={media.about.src}
+            alt={media.about.alt[lang]}
+            width="1000"
+            height="650"
+          />
+          <figcaption>
+            {media.about.credit} ·{' '}
+            <a
+              href={media.about.licenseUrl || media.about.source}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {media.about.license}
+            </a>
+          </figcaption>
+        </figure>
+      )}
+      <address class="contact-address">
+        <strong>{site.name}</strong>
+        <br />
+        {site.university}
+        <br />
+        {site.address}
+        <br />
+        {site.street}
+        <br />
+        {ui(lang, 'spain')}
+      </address>
+      <a
+        class="button outline"
+        href="https://www.openstreetmap.org/search?query=ETSI%20Informaticos%20UPM%20Montegancedo"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <MapPin size={19} />
+        {ui(lang, 'view-location-on-map')}
+        <ExternalLink size={15} />
+      </a>
+    </div>
+    <div>
+      <p class="eyebrow">{ui(lang, 'conversations-that-connect')}</p>
+      <h2>{ui(lang, 'find-your-connection')}</h2>
+      <p class="contact-intro">
+        {ui(
+          lang,
+          'a-research-question-a-collaboration-proposal-or-an-academic-inter',
+        )}
+      </p>
+      <div class="contact-options">
+        <a href={href(lang, 'people')}>
+          <GraduationCap size={24} />
+          <span>
+            <strong>{ui(lang, 'academic-directory')}</strong>
+            <small>
+              {ui(lang, 'profiles-research-areas-and-contact-details')}
+            </small>
+          </span>
+          <Plus size={20} />
+        </a>
+        <a href={href(lang, 'research')}>
+          <Globe size={24} />
+          <span>
+            <strong>{ui(lang, 'research-collaboration')}</strong>
+            <small>{ui(lang, 'discover-our-research-areas')}</small>
+          </span>
+          <Plus size={20} />
+        </a>
+        <a href={site.github} target="_blank" rel="noopener noreferrer">
+          <CodeXml size={24} />
+          <span>
+            <strong>{ui(lang, 'open-source-open-data')}</strong>
+            <small>GitHub · oeg-upm</small>
+          </span>
+          <Plus size={20} />
+        </a>
+      </div>
+      <ContactForm lang={lang} />
+    </div>
+  </div>
+</SectionLayout>

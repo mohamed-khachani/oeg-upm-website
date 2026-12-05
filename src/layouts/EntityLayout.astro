@@ -1,0 +1,36 @@
+---
+import Layout from './Layout.astro';
+import EntityHero from '../components/detail/EntityHero.astro';
+import { type Entity, type Group, type Lang } from '../lib/content';
+const { entity, lang, group, readingMinutes } = Astro.props as {
+  entity: Entity;
+  lang: Lang;
+  group: Group;
+  readingMinutes?: number;
+};
+---
+
+<Layout
+  lang={lang}
+  title={entity.title[lang]}
+  description={entity.description[lang]}
+  section={group}
+>
+  <slot name="before-hero" />
+  <EntityHero
+    entity={entity}
+    lang={lang}
+    group={group}
+    readingMinutes={readingMinutes}
+  />
+  <div class="container page-content">
+    <div class="detail-layout">
+      <div class="detail-main">
+        <slot />
+      </div>
+      <aside class="detail-aside">
+        <slot name="aside" />
+      </aside>
+    </div>
+  </div>
+</Layout>

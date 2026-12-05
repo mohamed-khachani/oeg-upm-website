@@ -1,0 +1,31 @@
+---
+import { ui } from '../../lib/i18n';
+import { href, type Entity, type Lang } from '../../lib/content';
+import { data } from '../../lib/content';
+import { ChevronLeft, ChevronRight } from '@lucide/astro';
+const { entity: e, lang } = Astro.props as { entity: Entity; lang: Lang };
+const papers = data.publications
+  .slice()
+  .sort((a, b) => (b.year || 0) - (a.year || 0));
+const index = papers.findIndex((paper) => paper.id === e.id);
+const adjacent = [papers[index - 1], papers[index + 1]];
+---
+
+<nav class="paper-navigation" aria-label={ui(lang, 'more-publications')}>
+  {adjacent.map((paper, i) =>
+    paper ? (
+      <a href={href(lang, 'publications', paper.slug)}>
+        <span>
+          {i === 0 ? <ChevronLeft size={16} /> : <ChevronRight size={16} />}{' '}
+          {i === 0
+            ? ui(lang, 'previous-publication')
+            : ui(lang, 'next-publication')}
+        </span>
+        <strong>{paper.title[lang]}</strong>
+        <small>{paper.year}</small>
+      </a>
+    ) : (
+      <span />
+    ),
+  )}
+</nav>

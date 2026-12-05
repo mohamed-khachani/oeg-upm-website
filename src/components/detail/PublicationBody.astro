@@ -1,0 +1,74 @@
+---
+import { ui } from '../../lib/i18n';
+import { href, type Entity, type Lang } from '../../lib/content';
+import { getPersonById } from '../../lib/relations';
+import { Copy, Download, ExternalLink, Plus } from '@lucide/astro';
+const { entity: e, lang } = Astro.props as { entity: Entity; lang: Lang };
+---
+
+<>
+  <div class="paper-authors">
+    <span class="eyebrow">{ui(lang, 'authors')}</span>
+    <p class="authors">
+      {e.authors?.map((a, i) => (
+        <>
+          {i > 0 && ', '}
+          {a.personId && getPersonById(a.personId) ? (
+            <a href={href(lang, 'people', getPersonById(a.personId)!.slug)}>
+              {a.name}
+            </a>
+          ) : (
+            a.name
+          )}
+        </>
+      ))}
+    </p>
+  </div>
+  <section class="paper-abstract">
+    <h2>{ui(lang, 'academic-summary')}</h2>
+    {(e.abstract?.[lang] || e.description[lang])
+      .split(/\n\s*\n/)
+      .map((paragraph) => (
+        <p>{paragraph}</p>
+      ))}
+  </section>
+  <div class="publication-actions">
+    <button
+      class="small-button"
+      data-copy={
+        e.authors?.map((a) => a.name).join(', ') +
+        '. (' +
+        e.year +
+        '). ' +
+        e.title.en +
+        '. ' +
+        e.venue
+      }
+      data-done={ui(lang, 'copied')}
+    >
+      <Copy size={16} />
+      {ui(lang, 'copy-reference')}
+    </button>
+    <a class="small-button" href={`/citations/${e.slug}.bib`} download>
+      <Download size={16} />
+      {ui(lang, 'download-bibtex')}
+    </a>
+    {e.doi && (
+      <a
+        class="small-button"
+        href={'https://doi.org/' + e.doi}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <ExternalLink size={16} />
+        DOI
+      </a>
+    )}
+  </div>
+  <details class="bibtex-details">
+    <summary>
+      BibTeX <Plus size={17} />
+    </summary>
+    <pre><code>{e.bibtex}</code></pre>
+  </details>
+</>

@@ -1,0 +1,16 @@
+---
+import SectionLayout from '../../../layouts/SectionLayout.astro';
+import Filters from '../../../components/Filters.astro';
+import PeopleDirectory from '../../../components/PeopleDirectory.astro';
+import { languagePaths } from '../../../lib/routes';
+import { data, type Lang } from '../../../lib/content';
+
+export const getStaticPaths = languagePaths;
+const lang = Astro.params.lang as Lang;
+const items = data['people'];
+---
+
+<SectionLayout lang={lang} section="people">
+  <Filters items={items} lang={lang} group="people" />
+  <PeopleDirectory items={items} lang={lang} />
+</SectionLayout>

@@ -1,0 +1,24 @@
+---
+import SectionLayout from '../../layouts/SectionLayout.astro';
+import { languagePaths } from '../../lib/routes';
+import { ui } from '../../lib/i18n';
+import type { Lang } from '../../lib/content';
+export const getStaticPaths = languagePaths;
+const lang = Astro.params.lang as Lang;
+import { pageData } from '../../lib/content';
+const page = pageData.privacy!;
+---
+
+<SectionLayout lang={lang} section="privacy">
+  <div class="prose">
+    <h2>{ui(lang, 'local-preferences')}</h2>
+    <p>{page.description[lang]}</p>
+    <h2>{ui(lang, 'external-links')}</h2>
+    <p>
+      {ui(
+        lang,
+        'links-to-profiles-repositories-maps-and-institutional-pages-open-',
+      )}
+    </p>
+  </div>
+</SectionLayout>

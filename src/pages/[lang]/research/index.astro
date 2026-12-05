@@ -1,0 +1,35 @@
+---
+import SectionLayout from '../../../layouts/SectionLayout.astro';
+import Filters from '../../../components/Filters.astro';
+import EntityList from '../../../components/EntityList.astro';
+import { languagePaths } from '../../../lib/routes';
+import { data, type Lang, href } from '../../../lib/content';
+import { ui } from '../../../lib/i18n';
+import { Plus } from '@lucide/astro';
+export const getStaticPaths = languagePaths;
+const lang = Astro.params.lang as Lang;
+const items = data['research'];
+---
+
+<SectionLayout lang={lang} section="research">
+  <div class="research-directory-intro">
+    <p>
+      {ui(
+        lang,
+        'from-the-foundations-of-ontologies-to-applications-that-connect-d',
+      )}
+    </p>
+    <div>
+      <a class="button outline" href={href(lang, 'projects')}>
+        {ui(lang, 'projects')}
+        <Plus size={16} />
+      </a>
+      <a class="button outline" href={href(lang, 'resources')}>
+        {ui(lang, 'resources')}
+        <Plus size={16} />
+      </a>
+    </div>
+  </div>
+  <Filters items={items} lang={lang} group="research" />
+  <EntityList items={items} lang={lang} group="research" filter />
+</SectionLayout>

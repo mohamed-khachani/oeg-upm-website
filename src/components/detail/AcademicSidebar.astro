@@ -1,0 +1,156 @@
+---
+import { ui } from '../../lib/i18n';
+import { href, type Entity, type Lang } from '../../lib/content';
+import { labels, type Group } from '../../lib/content';
+import { academicLinks, academicLinkLabels } from '../../lib/academic-links';
+import {
+  BookOpen,
+  CodeXml,
+  Download,
+  ExternalLink,
+  Plus,
+  Network,
+} from '@lucide/astro';
+const {
+  entity: e,
+  lang,
+  group,
+} = Astro.props as { entity: Entity; lang: Lang; group: Group };
+const links = academicLinks(e);
+const linkLabels = academicLinkLabels(lang);
+---
+
+<>
+  <div class="sidebar-panel">
+    <p class="eyebrow">
+      {group === 'publications'
+        ? ui(lang, 'publication-details')
+        : ui(lang, 'explore-the-research')}
+    </p>
+    <h2>
+      {group === 'publications'
+        ? e.type === 'book'
+          ? ui(lang, 'book')
+          : ui(lang, 'scientific-publication')
+        : labels[group][lang]}
+    </h2>
+    {e.year && (
+      <p>
+        <BookOpen size={17} />
+        {e.year} · {e.venue}
+      </p>
+    )}
+    {e.startDate && (
+      <p>
+        {ui(lang, 'start')} · {e.startDate}
+      </p>
+    )}
+    {e.endDate && (
+      <p>
+        {ui(lang, 'end')} · {e.endDate}
+      </p>
+    )}
+    {group === 'resources' && (
+      <>
+        <dl class="resource-facts">
+          {e.license && (
+            <>
+              <dt>{ui(lang, 'license')}</dt>
+              <dd>{e.license}</dd>
+            </>
+          )}
+          {e.version && (
+            <>
+              <dt>{ui(lang, 'version')}</dt>
+              <dd>{e.version}</dd>
+            </>
+          )}
+          {e.programmingLanguages?.length && (
+            <>
+              <dt>{ui(lang, 'technologies')}</dt>
+              <dd>{e.programmingLanguages.join(', ')}</dd>
+            </>
+          )}
+          {e.repositoryOwner && (
+            <>
+              <dt>{ui(lang, 'organization')}</dt>
+              <dd>{e.repositoryOwner}</dd>
+            </>
+          )}
+        </dl>
+        {e.repositoryUrl && (
+          <a
+            class="sidebar-link"
+            href={e.repositoryUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <CodeXml size={16} />
+            {ui(lang, 'repository')}
+            <ExternalLink size={14} />
+          </a>
+        )}
+        {e.documentationUrl && (
+          <a
+            class="sidebar-link"
+            href={e.documentationUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <BookOpen size={16} />
+            {ui(lang, 'documentation')}
+            <ExternalLink size={14} />
+          </a>
+        )}
+        {e.downloadUrl && (
+          <a
+            class="sidebar-link"
+            href={e.downloadUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <Download size={16} />
+            {ui(lang, 'download')}
+            <ExternalLink size={14} />
+          </a>
+        )}
+      </>
+    )}
+    {e.doi && (
+      <a
+        class="sidebar-link"
+        href={'https://doi.org/' + e.doi}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        DOI
+        <ExternalLink size={14} />
+      </a>
+    )}
+    {links.map(([key, url]) => (
+      <a
+        class="sidebar-link"
+        href={url}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        {linkLabels[key] || key}
+        <ExternalLink size={14} />
+      </a>
+    ))}
+    <a class="sidebar-link" href={href(lang, group)}>
+      {ui(lang, 'explore-2')}
+      {labels[group][lang].toLowerCase()}
+      <Plus size={14} />
+    </a>
+  </div>
+  <div class="sidebar-panel sidebar-collaborate">
+    <Network size={32} stroke-width={1.2} />
+    <h3>{ui(lang, 'knowledge-is-connected')}</h3>
+    <p>{ui(lang, 'discover-the-people-and-projects-behind-this-research')}</p>
+    <a class="button outline" href={href(lang, 'people')}>
+      {ui(lang, 'meet-the-team')}
+      <Plus size={16} />
+    </a>
+  </div>
+</>

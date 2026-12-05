@@ -1,0 +1,71 @@
+---
+import { ui } from '../../lib/i18n';
+import { href, read, type Lang } from '../../lib/content';
+import { Plus } from '@lucide/astro';
+const { lang } = Astro.props as { lang: Lang };
+const contact = read<{
+  enabled: boolean;
+  endpoint: string | null;
+  timeout: number;
+}>('content/config/contact.json');
+---
+
+{contact.enabled && (
+  <form
+    class="contact-form"
+    data-contact-form
+    data-endpoint={contact.endpoint}
+    data-timeout={contact.timeout}
+  >
+    <h3>{ui(lang, 'write-to-us')}</h3>
+    <div class="form-row">
+      <label>
+        {ui(lang, 'name')} *
+        <input name="name" autocomplete="name" required maxlength="120" />
+      </label>
+      <label>
+        {ui(lang, 'email')} *
+        <input
+          name="email"
+          type="email"
+          autocomplete="email"
+          required
+          maxlength="254"
+        />
+      </label>
+    </div>
+    <label>
+      {ui(lang, 'organisation')}
+      <input name="organisation" autocomplete="organization" maxlength="180" />
+    </label>
+    <label>
+      {ui(lang, 'subject')} *
+      <input name="subject" required maxlength="200" />
+    </label>
+    <label>
+      {ui(lang, 'message')} *
+      <textarea
+        name="message"
+        required
+        minlength="20"
+        maxlength="5000"
+      ></textarea>
+    </label>
+    <label class="honeypot" aria-hidden="true">
+      Website
+      <input name="website" tabindex="-1" autocomplete="off" />
+    </label>
+    <label class="consent">
+      <input type="checkbox" name="consent" required />
+      <span>
+        {ui(lang, 'i-have-read-the')}{' '}
+        <a href={href(lang, 'privacy')}>{ui(lang, 'privacy-information')}</a>
+      </span>
+    </label>
+    <button class="button primary" type="submit">
+      {ui(lang, 'send-message')}
+      <Plus size={16} />
+    </button>
+    <p role="status" data-contact-status aria-live="polite"></p>
+  </form>
+)}

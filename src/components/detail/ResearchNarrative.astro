@@ -1,0 +1,60 @@
+---
+import { ui } from '../../lib/i18n';
+import { type Entity, type Lang } from '../../lib/content';
+import { ExternalLink } from '@lucide/astro';
+import type { Group } from '../../lib/content';
+const {
+  entity: e,
+  lang,
+  group,
+} = Astro.props as {
+  entity: Entity;
+  lang: Lang;
+  group: Extract<Group, 'research' | 'projects' | 'resources'>;
+};
+---
+
+<div class="research-body prose">
+  <p class="eyebrow">
+    {group === 'research'
+      ? ui(lang, 'explore-this-area')
+      : group === 'resources'
+        ? ui(lang, 'resource-label')
+        : ui(lang, 'about-the-project')}
+  </p>
+  <h2>
+    {group === 'research'
+      ? ui(lang, 'understanding-to-connect')
+      : group === 'resources'
+        ? ui(lang, 'about-this-resource')
+        : ui(lang, 'research-in-context')}
+  </h2>
+  {e.body?.[lang]?.length ? (
+    e.body[lang].map((p) => <p>{p}</p>)
+  ) : (
+    <p>{e.description[lang]}</p>
+  )}
+  {e.objectives?.[lang]?.length && (
+    <>
+      <h3>{ui(lang, 'what-we-investigate')}</h3>
+      <ul>
+        {e.objectives[lang].map((v) => (
+          <li>{v}</li>
+        ))}
+      </ul>
+    </>
+  )}
+  {e.url && (
+    <a
+      class="button primary"
+      href={e.url}
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      {group === 'projects'
+        ? ui(lang, 'project-website')
+        : ui(lang, 'open-official-resource')}
+      <ExternalLink size={17} />
+    </a>
+  )}
+</div>

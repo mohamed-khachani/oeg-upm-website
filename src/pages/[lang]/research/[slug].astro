@@ -1,0 +1,17 @@
+---
+import EntityLayout from '../../../layouts/EntityLayout.astro';
+import { entityPaths } from '../../../lib/routes';
+import type { Entity, Lang } from '../../../lib/content';
+import AcademicSidebar from '../../../components/detail/AcademicSidebar.astro';
+import EntityRelations from '../../../components/detail/EntityRelations.astro';
+import ResearchNarrative from '../../../components/detail/ResearchNarrative.astro';
+export const getStaticPaths = () => entityPaths('research');
+const lang = Astro.params.lang as Lang;
+const { entity } = Astro.props as { entity: Entity };
+---
+
+<EntityLayout entity={entity} lang={lang} group="research">
+  <ResearchNarrative entity={entity} lang={lang} group="research" />
+  <EntityRelations entity={entity} lang={lang} group="research" />
+  <AcademicSidebar entity={entity} lang={lang} group="research" slot="aside" />
+</EntityLayout>

@@ -1,0 +1,18 @@
+---
+import SectionLayout from '../../../layouts/SectionLayout.astro';
+import Filters from '../../../components/Filters.astro';
+import EntityList from '../../../components/EntityList.astro';
+import { languagePaths } from '../../../lib/routes';
+import { data, type Lang } from '../../../lib/content';
+
+export const getStaticPaths = languagePaths;
+const lang = Astro.params.lang as Lang;
+const items = data['publications']
+  .slice()
+  .sort((a, b) => (b.year || 0) - (a.year || 0));
+---
+
+<SectionLayout lang={lang} section="publications">
+  <Filters items={items} lang={lang} group="publications" />
+  <EntityList items={items} lang={lang} group="publications" filter />
+</SectionLayout>

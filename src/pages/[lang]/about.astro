@@ -1,0 +1,12 @@
+---
+import SectionLayout from '../../layouts/SectionLayout.astro';
+import About from '../../components/About.astro';
+import { languagePaths } from '../../lib/routes';
+import type { Lang } from '../../lib/content';
+export const getStaticPaths = languagePaths;
+const lang = Astro.params.lang as Lang;
+---
+
+<SectionLayout lang={lang} section="about">
+  <About lang={lang} />
+</SectionLayout>

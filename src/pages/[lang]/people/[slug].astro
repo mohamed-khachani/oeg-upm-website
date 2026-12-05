@@ -1,0 +1,19 @@
+---
+import EntityLayout from '../../../layouts/EntityLayout.astro';
+import { entityPaths } from '../../../lib/routes';
+import type { Entity, Lang } from '../../../lib/content';
+import EntityRelations from '../../../components/detail/EntityRelations.astro';
+import PersonBiography from '../../../components/detail/PersonBiography.astro';
+import PersonPosts from '../../../components/detail/PersonPosts.astro';
+import PersonSidebar from '../../../components/detail/PersonSidebar.astro';
+export const getStaticPaths = () => entityPaths('people');
+const lang = Astro.params.lang as Lang;
+const { entity } = Astro.props as { entity: Entity };
+---
+
+<EntityLayout entity={entity} lang={lang} group="people">
+  <PersonBiography entity={entity} lang={lang} />
+  <EntityRelations entity={entity} lang={lang} group="people" />
+  <PersonPosts entity={entity} lang={lang} />
+  <PersonSidebar entity={entity} lang={lang} slot="aside" />
+</EntityLayout>

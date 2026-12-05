@@ -1,0 +1,152 @@
+---
+import { ui } from '../../lib/i18n';
+import { href, type Entity, type Lang } from '../../lib/content';
+import { labels, site, type Group } from '../../lib/content';
+import { blogImage, researchImage } from '../../lib/editorial';
+import { articleDate } from '../../lib/dates';
+import { GraduationCap, Network } from '@lucide/astro';
+const {
+  entity: e,
+  lang,
+  group,
+  readingMinutes = 0,
+} = Astro.props as {
+  entity: Entity;
+  lang: Lang;
+  group: Group;
+  readingMinutes?: number;
+};
+const cover =
+  group === 'blog'
+    ? blogImage(e.slug, e.photo)
+    : group === 'research'
+      ? researchImage(e.id)
+      : undefined;
+---
+
+<section
+  class:list={[
+    'page-hero',
+    'detail-hero',
+    {
+      'profile-hero': group === 'people',
+      'article-hero': group === 'blog',
+      'research-detail-hero': group === 'research',
+      'project-detail-hero': group === 'projects',
+    },
+  ]}
+>
+  <div class="container">
+    <div class="breadcrumb">
+      <a href={href(lang, '')}>{ui(lang, 'home')}</a>
+      <span>/</span>
+      <a href={href(lang, group)}>{labels[group][lang]}</a>
+      <span>/</span>
+      <span>{e.title[lang]}</span>
+    </div>
+    <div class="detail-hero-grid">
+      {group === 'people' && e.photo && (
+        <div class="profile-hero-portrait">
+          <img
+            src={e.photo}
+            alt={e.title[lang]}
+            width="600"
+            height="680"
+            style={`object-position:${e.photoPosition || 'center center'}`}
+            transition:name={`person-photo-${e.id}`}
+          />
+        </div>
+      )}
+      <div class="detail-hero-copy">
+        <p class="eyebrow">
+          {group === 'people'
+            ? e.directoryGroup === 'leadership'
+              ? ui(lang, 'group-leadership')
+              : 'OEG / UPM'
+            : labels[group][lang]}
+          {e.year && ` / ${e.year}`}
+        </p>
+        <h1>{e.title[lang]}</h1>
+        {group !== 'publications' && (
+          <p class="page-description">
+            {group === 'people'
+              ? e.roles?.map((r) => r[lang]).join(' · ')
+              : e.description[lang]}
+          </p>
+        )}
+        {group === 'people' && (
+          <div class="profile-hero-affiliation">
+            <GraduationCap size={19} />
+            {site.university}
+          </div>
+        )}
+        {group === 'blog' && (
+          <div class="article-byline">
+            <span>Ontology Engineering Group</span>
+            {articleDate(e, lang) && (
+              <time datetime={articleDate(e, lang)!.datetime}>
+                {articleDate(e, lang)!.label}
+              </time>
+            )}
+            <span>
+              {readingMinutes} {ui(lang, 'min-read')}
+            </span>
+          </div>
+        )}
+        {group === 'publications' && (
+          <p class="publication-hero-venue">{e.venue}</p>
+        )}
+      </div>
+      {cover && (
+        <figure class="detail-cover">
+          <img
+            src={cover.src}
+            alt={cover.alt[lang] || e.title[lang]}
+            width="1100"
+            height="750"
+            transition:name={
+              group === 'blog' ? `blog-cover-${e.slug}` : undefined
+            }
+            style={`object-position:${cover.position || 'center'}`}
+          />
+          <figcaption>
+            {cover.credit}
+            {cover.license && (
+              <>
+                {' '}
+                ·{' '}
+                <a
+                  href={cover.licenseUrl || cover.source}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {cover.license}
+                </a>
+              </>
+            )}
+          </figcaption>
+        </figure>
+      )}
+      {['projects', 'resources'].includes(group) && (
+        <div class="project-hero-logo">
+          {e.photo ? (
+            <img
+              src={e.photo}
+              alt={e.title[lang]}
+              width="450"
+              height="260"
+              transition:name={
+                group === 'resources'
+                  ? `resource-image-${e.id}`
+                  : `project-image-${e.id}`
+              }
+            />
+          ) : (
+            <Network size={100} stroke-width={1} />
+          )}
+          <span>OEG / {labels[group][lang]}</span>
+        </div>
+      )}
+    </div>
+  </div>
+</section>

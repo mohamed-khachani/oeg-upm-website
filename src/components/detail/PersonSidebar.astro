@@ -1,0 +1,76 @@
+---
+import { ui } from '../../lib/i18n';
+import { href, type Entity, type Lang } from '../../lib/content';
+import { site } from '../../lib/content';
+import { academicLinks, academicLinkLabels } from '../../lib/academic-links';
+import {
+  GraduationCap,
+  MapPin,
+  Mail,
+  CodeXml,
+  BriefcaseBusiness,
+  Globe,
+  ExternalLink,
+  Plus,
+} from '@lucide/astro';
+const { entity: e, lang } = Astro.props as { entity: Entity; lang: Lang };
+const links = academicLinks(e);
+const linkLabels = academicLinkLabels(lang);
+---
+
+<>
+  <div class="sidebar-panel">
+    <p class="eyebrow">{ui(lang, 'academic-information')}</p>
+    <h2>Ontology Engineering Group</h2>
+    <p>
+      <GraduationCap size={17} />
+      {site.university}
+    </p>
+    <p>
+      <MapPin size={17} />
+      {e.office
+        ? `${ui(lang, 'office')} ${e.office}`
+        : 'Campus de Montegancedo, Madrid'}
+    </p>
+    {e.email && (
+      <a class="sidebar-link" href={'mailto:' + e.email}>
+        <Mail size={17} />
+        {e.email}
+      </a>
+    )}
+  </div>
+  {links.length > 0 && (
+    <div class="sidebar-panel">
+      <p class="eyebrow">{ui(lang, 'online')}</p>
+      <div class="academic-links">
+        {links.map(([key, url]) => (
+          <a href={url} target="_blank" rel="noopener noreferrer">
+            {key === 'github' ? (
+              <CodeXml size={18} />
+            ) : key === 'linkedin' ? (
+              <BriefcaseBusiness size={18} />
+            ) : ['googleScholar', 'orcid', 'dblp', 'semanticScholar'].includes(
+                key,
+              ) ? (
+              <GraduationCap size={19} />
+            ) : (
+              <Globe size={18} />
+            )}
+            <span>{linkLabels[key] || key}</span>
+            <ExternalLink size={13} />
+          </a>
+        ))}
+      </div>
+    </div>
+  )}
+  <div class="sidebar-panel sidebar-collaborate">
+    <h3>{ui(lang, 'connect-with-their-research')}</h3>
+    <p>
+      {ui(lang, 'explore-related-research-areas-and-scientific-contributions')}
+    </p>
+    <a class="button primary" href={href(lang, 'contact')}>
+      {ui(lang, 'get-in-touch')}
+      <Plus size={16} />
+    </a>
+  </div>
+</>

@@ -1,0 +1,28 @@
+---
+import { ui } from '../../lib/i18n';
+import { type Entity, type Lang } from '../../lib/content';
+import {
+  getAuthoredPostsByPerson,
+  getMentionedPostsByPerson,
+} from '../../lib/relations';
+import EntityList from '../EntityList.astro';
+const { entity: e, lang } = Astro.props as { entity: Entity; lang: Lang };
+---
+
+{[
+  {
+    title: ui(lang, 'authored-articles'),
+    items: getAuthoredPostsByPerson(e.id),
+  },
+  {
+    title: ui(lang, 'mentions-in-news'),
+    items: getMentionedPostsByPerson(e.id),
+  },
+]
+  .filter((s) => s.items.length)
+  .map((s) => (
+    <section class="detail-section">
+      <h2>{s.title}</h2>
+      <EntityList group="blog" items={s.items} lang={lang} />
+    </section>
+  ))}

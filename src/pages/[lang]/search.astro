@@ -1,0 +1,33 @@
+---
+import SectionLayout from '../../layouts/SectionLayout.astro';
+import { languagePaths } from '../../lib/routes';
+import { ui } from '../../lib/i18n';
+import type { Lang } from '../../lib/content';
+export const getStaticPaths = languagePaths;
+const lang = Astro.params.lang as Lang;
+import { groups, labels } from '../../lib/content';
+import { Search } from '@lucide/astro';
+---
+
+<SectionLayout lang={lang} section="search">
+  <>
+    <div class="search-page-controls">
+      <label class="filter-input">
+        <Search size={20} />
+        <input
+          type="search"
+          data-full-search
+          placeholder={ui(lang, 'what-are-you-looking-for')}
+          aria-label={ui(lang, 'search-oeg')}
+        />
+      </label>
+      <select data-search-type aria-label={ui(lang, 'content-type')}>
+        <option value="">{ui(lang, 'all-content')}</option>
+        {groups.map((g) => (
+          <option value={g}>{labels[g][lang]}</option>
+        ))}
+      </select>
+    </div>
+    <div data-full-results aria-live="polite"></div>
+  </>
+</SectionLayout>

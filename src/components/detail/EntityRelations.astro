@@ -1,0 +1,62 @@
+---
+import { ui } from '../../lib/i18n';
+import { href, type Entity, type Lang } from '../../lib/content';
+import { groups, labels, type Group } from '../../lib/content';
+import { historicalParticipants, related } from '../../lib/relations';
+import EntityList from '../EntityList.astro';
+import RelatedEntities from '../RelatedEntities.astro';
+import { Plus } from '@lucide/astro';
+const {
+  entity: e,
+  lang,
+  group,
+} = Astro.props as { entity: Entity; lang: Lang; group: Group };
+---
+
+{historicalParticipants(e).length > 0 && (
+  <section class="detail-section">
+    <h2>{ui(lang, 'historical-participants')}</h2>
+    <p>
+      {historicalParticipants(e)
+        .map((name) => name[lang])
+        .join(', ')}
+    </p>
+  </section>
+)}
+{groups
+  .filter((g) => g !== group && g !== 'blog')
+  .map((g) => {
+    const list = related(e, g);
+    return (
+      list.length > 0 && (
+        <section class="detail-section">
+          <div class="detail-section-heading">
+            <h2>{labels[g][lang]}</h2>
+            {list.length > 8 && (
+              <a
+                class="small-button"
+                href={
+                  href(lang, g) + (group === 'research' ? `?area=${e.id}` : '')
+                }
+              >
+                {ui(lang, 'view-all')}
+                <Plus size={15} />
+              </a>
+            )}
+          </div>
+          {g === 'publications' ? (
+            <EntityList
+              group={g}
+              items={list
+                .slice(0, 5)
+                .sort((a, b) => (b.year || 0) - (a.year || 0))}
+              lang={lang}
+              compact
+            />
+          ) : (
+            <RelatedEntities group={g} items={list.slice(0, 8)} lang={lang} />
+          )}
+        </section>
+      )
+    );
+  })}

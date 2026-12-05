@@ -1,0 +1,60 @@
+---
+import { readFileSync } from 'node:fs';
+import EntityLayout from '../../../layouts/EntityLayout.astro';
+import ArticleContents from '../../../components/ArticleContents.astro';
+import ReadingProgress from '../../../components/article/ReadingProgress.astro';
+import EntityRelations from '../../../components/detail/EntityRelations.astro';
+import { entityPaths } from '../../../lib/routes';
+import type { Entity, Lang } from '../../../lib/content';
+export const getStaticPaths = () => entityPaths('blog');
+const lang = Astro.params.lang as Lang;
+const { entity: e } = Astro.props as { entity: Entity };
+const posts = import.meta.glob('/content/blog/*/*.mdx');
+const post = (await posts[`/content/blog/${e.slug}/${lang}.mdx`]?.()) as
+  | {
+      Content: import('astro').MarkdownInstance<
+        Record<string, unknown>
+      >['Content'];
+      getHeadings: () => { depth: number; slug: string; text: string }[];
+    }
+  | undefined;
+const readingMinutes = Math.max(
+  1,
+  Math.ceil(
+    readFileSync(`content/blog/${e.slug}/${lang}.mdx`, 'utf8')
+      .trim()
+      .split(/\s+/).length / 210,
+  ),
+);
+const Content = post?.Content;
+const headings = post?.getHeadings() || [];
+---
+
+<EntityLayout
+  entity={e}
+  lang={lang}
+  group="blog"
+  readingMinutes={readingMinutes}
+>
+  <ReadingProgress lang={lang} slot="before-hero" />
+  {headings.length > 0 && (
+    <ArticleContents
+      headings={headings}
+      lang={lang}
+      minutes={readingMinutes}
+      mobile
+    />
+  )}
+  <article class="prose article-prose" data-reading-article>
+    {Content && <Content />}
+  </article>
+  <EntityRelations entity={e} lang={lang} group="blog" />
+  {headings.length > 0 && (
+    <ArticleContents
+      headings={headings}
+      lang={lang}
+      minutes={readingMinutes}
+      slot="aside"
+    />
+  )}
+</EntityLayout>

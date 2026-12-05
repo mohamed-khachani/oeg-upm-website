@@ -1,0 +1,49 @@
+---
+import { ui } from '../../lib/i18n';
+import { type Entity, type Lang } from '../../lib/content';
+import { ExternalLink } from '@lucide/astro';
+const { entity: e, lang } = Astro.props as { entity: Entity; lang: Lang };
+---
+
+<>
+  <p>{e.description[lang]}</p>
+  {e.applicationDeadline && (
+    <p>
+      {ui(lang, 'application-deadline')}:{' '}
+      {new Date(e.applicationDeadline + 'T12:00:00Z').toLocaleDateString(lang, {
+        dateStyle: 'long',
+      })}
+    </p>
+  )}
+  {[
+    ['requirements', ui(lang, 'requirements')],
+    ['responsibilities', ui(lang, 'responsibilities')],
+    ['benefits', ui(lang, 'benefits')],
+  ].map(([key, title]) => {
+    const values = (
+      key === 'requirements'
+        ? e.requirements
+        : key === 'responsibilities'
+          ? e.responsibilities
+          : e.benefits
+    )?.[lang];
+    return (
+      values?.length && (
+        <section class="detail-section prose">
+          <h2>{title}</h2>
+          <ul>
+            {values.map((v) => (
+              <li>{v}</li>
+            ))}
+          </ul>
+        </section>
+      )
+    );
+  })}
+  {e.applicationUrl && (
+    <a class="button primary" href={e.applicationUrl}>
+      {ui(lang, 'apply')}
+      <ExternalLink size={17} />
+    </a>
+  )}
+</>

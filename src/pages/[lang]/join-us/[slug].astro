@@ -1,0 +1,17 @@
+---
+import EntityLayout from '../../../layouts/EntityLayout.astro';
+import { entityPaths } from '../../../lib/routes';
+import type { Entity, Lang } from '../../../lib/content';
+import AcademicSidebar from '../../../components/detail/AcademicSidebar.astro';
+import EntityRelations from '../../../components/detail/EntityRelations.astro';
+import OpportunityBody from '../../../components/detail/OpportunityBody.astro';
+export const getStaticPaths = () => entityPaths('join-us');
+const lang = Astro.params.lang as Lang;
+const { entity } = Astro.props as { entity: Entity };
+---
+
+<EntityLayout entity={entity} lang={lang} group="join-us">
+  <OpportunityBody entity={entity} lang={lang} />
+  <EntityRelations entity={entity} lang={lang} group="join-us" />
+  <AcademicSidebar entity={entity} lang={lang} group="join-us" slot="aside" />
+</EntityLayout>

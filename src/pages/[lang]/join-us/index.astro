@@ -1,0 +1,105 @@
+---
+import SectionLayout from '../../../layouts/SectionLayout.astro';
+import { languagePaths } from '../../../lib/routes';
+import { ui } from '../../../lib/i18n';
+import type { Lang } from '../../../lib/content';
+export const getStaticPaths = languagePaths;
+const lang = Astro.params.lang as Lang;
+import EntityList from '../../../components/EntityList.astro';
+import { data, href } from '../../../lib/content';
+import { media } from '../../../lib/editorial';
+import { GraduationCap, BookOpen, Globe, CodeXml, Plus } from '@lucide/astro';
+const items = data['join-us'];
+---
+
+<SectionLayout lang={lang} section="join-us">
+  <>
+    <div class="join-introduction">
+      <div>
+        <p class="eyebrow">{ui(lang, 'your-next-step')}</p>
+        <h2>{ui(lang, 'there-is-a-place-for-your-curiosity-here')}</h2>
+        <p>
+          {ui(
+            lang,
+            'research-moves-forward-through-new-questions-different-perspectiv',
+          )}
+        </p>
+      </div>
+      {media.gallery?.find((m) => m.src.includes('science-community')) && (
+        <img
+          src={
+            media.gallery.find((m) => m.src.includes('science-community'))!.src
+          }
+          alt={ui(lang, 'oeg-science-outreach-activity')}
+          width="800"
+          height="600"
+        />
+      )}
+    </div>
+    <div class="join-pathways">
+      {[
+        {
+          icon: GraduationCap,
+          title: { en: 'Doctoral research', es: 'Investigación doctoral' },
+          text: {
+            en: 'Explore a research question in depth and develop your scientific career in knowledge engineering.',
+            es: 'Explora una pregunta de investigación en profundidad y desarrolla tu trayectoria científica en ingeniería del conocimiento.',
+          },
+        },
+        {
+          icon: BookOpen,
+          title: {
+            en: 'Final degree projects',
+            es: 'Trabajos de fin de estudios',
+          },
+          text: {
+            en: 'Connect your bachelor’s or master’s project with the group’s research topics and technological challenges.',
+            es: 'Conecta tu TFG o TFM con los temas de investigación y los retos tecnológicos del grupo.',
+          },
+        },
+        {
+          icon: Globe,
+          title: {
+            en: 'Scientific collaboration',
+            es: 'Colaboración científica',
+          },
+          text: {
+            en: 'Share a research interest, explore joint work or discuss how semantic technologies could support your project.',
+            es: 'Comparte una línea de interés, explora trabajo conjunto o consulta cómo aplicar tecnologías semánticas a tu proyecto.',
+          },
+        },
+        {
+          icon: CodeXml,
+          title: { en: 'Build in the open', es: 'Desarrollar en abierto' },
+          text: {
+            en: 'Discover our software and datasets. Documentation, feedback and contributions are part of open research.',
+            es: 'Descubre nuestro software y nuestros datos. La documentación, las propuestas y las contribuciones forman parte de una investigación abierta.',
+          },
+        },
+      ].map(({ icon: Icon, title, text }) => (
+        <article>
+          <Icon size={28} stroke-width={1.4} />
+          <h3>{title[lang]}</h3>
+          <p>{text[lang]}</p>
+          <a class="small-button" href={href(lang, 'contact')}>
+            {ui(lang, 'let-s-talk')}
+            <Plus size={16} />
+          </a>
+        </article>
+      ))}
+    </div>
+    {items.length > 0 && (
+      <section class="detail-section">
+        <h2>{ui(lang, 'opportunities')}</h2>
+        <EntityList lang={lang} group="join-us" items={items} />
+      </section>
+    )}
+    <div class="join-callout">
+      <h2>{ui(lang, 'start-with-a-good-conversation')}</h2>
+      <a class="button primary" href={href(lang, 'people')}>
+        {ui(lang, 'find-your-team')}
+        <Plus size={18} />
+      </a>
+    </div>
+  </>
+</SectionLayout>

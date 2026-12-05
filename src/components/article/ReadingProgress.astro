@@ -1,0 +1,17 @@
+---
+import { ui } from '../../lib/i18n';
+import type { Lang } from '../../lib/content';
+const { lang } = Astro.props as { lang: Lang };
+---
+
+<div
+  class="reading-progress"
+  data-reading-progress
+  role="progressbar"
+  aria-label={ui(lang, 'reading-progress')}
+  aria-valuemin="0"
+  aria-valuemax="100"
+  aria-valuenow="0"
+>
+  <span data-reading-progress-fill></span>
+</div>
