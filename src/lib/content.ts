@@ -111,3 +111,6 @@ export const featured = (group: Group) => {
 };
 export const tags = (e: Entity, lang: Lang): string[] =>
   Array.isArray(e.tags) ? e.tags : e.tags?.[lang] || [];
+
+export const keywords = (e: Entity, lang: Lang): string[] =>
+  Array.isArray(e.keywords) ? e.keywords : e.keywords?.[lang] || [];

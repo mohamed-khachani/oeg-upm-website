@@ -150,3 +150,101 @@ test('research relationships include portraits and project logos', () => {
   assert.ok($('.related-projects img').length > 0);
   assert.ok($('.research-body p').length >= 3);
 });
+
+test('theme reveal covers every viewport corner and remains centred on its button', async () => {
+  const { revealGeometry } = await import('../src/lib/theme');
+  const g = revealGeometry(
+    { left: 1100, top: 50, width: 36, height: 40 },
+    1280,
+    720,
+  );
+  assert.equal(g.x, 1118);
+  assert.equal(g.y, 70);
+  for (const [x, y] of [
+    [0, 0],
+    [1280, 0],
+    [0, 720],
+    [1280, 720],
+  ])
+    assert.ok(Math.hypot(x - g.x, y - g.y) <= g.radius);
+});
+test('reading progress is clamped and increases over the article', async () => {
+  const { readingProgress } = await import('../src/lib/reading');
+  assert.equal(readingProgress(0, 500, 2000, 800, 100), 0);
+  assert.equal(readingProgress(1700, 500, 2000, 800, 100), 1);
+  assert.ok(
+    readingProgress(1000, 500, 2000, 800, 100) >
+      readingProgress(600, 500, 2000, 800, 100),
+  );
+  assert.equal(readingProgress(9000, 500, 2000, 800, 100), 1);
+});
+test('people and blog discovery start collapsed, with no placeholder extra filters', () => {
+  for (const section of ['people', 'blog']) {
+    const $ = load(readFileSync(`dist/es/${section}/index.html`, 'utf8'));
+    assert.ok($('[data-search-panel]').is('[hidden]'));
+    assert.ok($('[data-toggle-search]').length);
+    assert.equal($('[data-toggle-filters]').length, 0);
+    assert.equal($('[data-sort]').length, 1);
+  }
+});
+test('people and resource images keep a shared transition name to their detail page', () => {
+  for (const [group, id, name] of [
+    ['people', 'dgarijo', 'person-photo-dgarijo'],
+    ['resources', '3xtudio', 'resource-image-3xtudio'],
+  ]) {
+    const index = readFileSync(`dist/es/${group}/index.html`, 'utf8');
+    const detail = readFileSync(`dist/es/${group}/${id}/index.html`, 'utf8');
+    assert.ok(index.includes('view-transition-name: ' + name));
+    assert.ok(detail.includes('view-transition-name: ' + name));
+  }
+});
+test('articles have one body, a tracked contents list and dates without fabricated posting days', () => {
+  const $ = load(
+    readFileSync(
+      'dist/es/blog/knowledge-graphs-in-practice/index.html',
+      'utf8',
+    ),
+  );
+  assert.equal($('[data-reading-article]').length, 1);
+  assert.equal($('.article-prose').length, 1);
+  assert.equal($('[data-reading-progress]').length, 1);
+  assert.ok($('[data-article-toc] a').length >= 4);
+  const ids = $('[data-reading-article] [id]')
+    .toArray()
+    .map((e) => $(e).attr('id'));
+  assert.equal(new Set(ids).size, ids.length);
+  const list = load(readFileSync('dist/es/blog/index.html', 'utf8'));
+  assert.equal(list('.card-publication-date').length, data.blog.length);
+  assert.equal(
+    data.blog.find(
+      (e) =>
+        e.id ===
+        '398-asun-vice-rector-research-innovation-doctoral-studies-upm',
+    )?.publishedAt,
+    '2016-05-04',
+  );
+  assert.equal(
+    data.blog.find((e) => e.id === '403-discurso-asun')?.publishedAt,
+    null,
+  );
+});
+test('official software catalogue is complete, deduplicated and locally illustrated', () => {
+  const imported = data.resources.filter((r) => r.catalogCommit);
+  assert.equal(imported.length, 327);
+  assert.equal(data.resources.length, 331);
+  assert.equal(
+    new Set(imported.map((r) => r.repositoryUrl?.toLowerCase())).size,
+    327,
+  );
+  assert.ok(imported.filter((r) => r.photo).length >= 12);
+  for (const r of imported)
+    if (r.photo) assert.ok(existsSync('public' + r.photo));
+});
+test('each paper provides a substantial bilingual academic summary', () => {
+  for (const p of data.publications)
+    for (const lang of ['en', 'es'] as const)
+      assert.ok(
+        (p.abstract?.[lang] || '').trim().split(/\s+/).length >= 140,
+        p.id + ' ' + lang,
+      );
+});

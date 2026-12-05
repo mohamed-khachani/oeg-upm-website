@@ -239,6 +239,25 @@ const es = lang === 'es';
               {tags(r, lang)[0]} / {tags(r, lang)[1]}
             </span>
           </div>
+          {media.research?.[r.id]?.license.startsWith('CC ') && (
+            <small class="research-image-credit">
+              <a
+                href={media.research[r.id]!.source}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {media.research[r.id]!.credit}
+              </a>{' '}
+              ·{' '}
+              <a
+                href={media.research[r.id]!.licenseUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {media.research[r.id]!.license}
+              </a>
+            </small>
+          )}
           <div class="area-panel-copy">
             <p class="eyebrow">{tags(r, lang).join(' · ')}</p>
             <h3>{r.title[lang]}</h3>

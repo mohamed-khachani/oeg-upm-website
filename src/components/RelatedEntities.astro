@@ -18,7 +18,22 @@ const { items, group, lang } = Astro.props as {
         ]}
       >
         {e.photo ? (
-          <img src={e.photo} alt="" loading="lazy" width="90" height="90" />
+          <img
+            src={e.photo}
+            alt=""
+            loading="lazy"
+            width="90"
+            height="90"
+            transition:name={
+              group === 'people'
+                ? `person-photo-${e.id}`
+                : group === 'resources'
+                  ? `resource-image-${e.id}`
+                  : group === 'projects'
+                    ? `project-image-${e.id}`
+                    : undefined
+            }
+          />
         ) : group === 'people' ? (
           <UserRound size={25} />
         ) : (

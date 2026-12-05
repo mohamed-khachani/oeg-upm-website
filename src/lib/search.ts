@@ -1,5 +1,6 @@
 import {
   tags,
+  keywords,
   data,
   groups,
   labels,
@@ -19,7 +20,12 @@ export function searchRecords(lang: Lang): SearchRecord[] {
         group: g,
         label: labels[g][lang],
         authors: e.authors?.map((a) => a.name).join(' ') || '',
-        tags: tags(e, lang).join(' ') || '',
+        tags:
+          [
+            ...tags(e, lang),
+            ...keywords(e, lang),
+            ...(e.programmingLanguages || []),
+          ].join(' ') || '',
       })),
     ),
     ...Object.values(pageData).map((p) => ({

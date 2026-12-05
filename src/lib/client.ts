@@ -1,3 +1,5 @@
+import { setupReadingProgress } from './reading';
+import { setupThemeSwitcher } from './theme';
 import { ui } from './i18n';
 import { setupFilters } from './filters';
 import { rank, type SearchRecord } from './search-client';
@@ -44,69 +46,7 @@ function initPage() {
     menu.setAttribute('aria-expanded', String(open));
     $('#primary-nav')?.classList.toggle('is-open', open);
   });
-  const media = matchMedia('(prefers-color-scheme: dark)');
-  media.addEventListener(
-    'change',
-    () => {
-      try {
-        if (!localStorage.getItem('oeg-theme'))
-          document.documentElement.dataset.theme = media.matches
-            ? 'dark'
-            : 'light';
-      } catch {}
-    },
-    { signal },
-  );
-  function theme(next: string, button: HTMLElement, system = false) {
-    const apply = () => {
-      document.documentElement.dataset.theme = next;
-      save('oeg-theme', system ? null : next);
-    };
-    if (
-      !document.startViewTransition ||
-      matchMedia('(prefers-reduced-motion: reduce)').matches
-    ) {
-      apply();
-      return;
-    }
-    const { left, top, width, height } = button.getBoundingClientRect();
-    const x = left + width / 2,
-      y = top + height / 2;
-    const radius = Math.hypot(
-      Math.max(x, innerWidth - x),
-      Math.max(y, innerHeight - y),
-    );
-    const transition = document.startViewTransition(apply);
-    void transition.ready.then(() =>
-      document.documentElement.animate(
-        {
-          clipPath: [
-            `circle(0px at ${x}px ${y}px)`,
-            `circle(${radius}px at ${x}px ${y}px)`,
-          ],
-        },
-        {
-          duration: 550,
-          easing: 'cubic-bezier(.22,.61,.36,1)',
-          pseudoElement: '::view-transition-new(root)',
-        },
-      ),
-    );
-  }
-  $('[data-theme-toggle]')?.addEventListener('click', (e) =>
-    theme(
-      document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark',
-      e.currentTarget as HTMLElement,
-    ),
-  );
-  $('[data-theme-system]')?.addEventListener('click', (e) => {
-    theme(
-      media.matches ? 'dark' : 'light',
-      e.currentTarget as HTMLElement,
-      true,
-    );
-    notify(ui(lang, 'system-theme-restored'));
-  });
+  setupThemeSwitcher(signal);
   $$('[data-pause]').forEach((button) =>
     button.addEventListener('click', () => {
       const graph = button.closest('[data-graph]')!;
@@ -177,6 +117,7 @@ function initPage() {
     });
   });
   setupFilters(lang);
+  setupReadingProgress(signal);
   $$<HTMLButtonElement>('[data-copy]').forEach((b) =>
     b.addEventListener('click', async () => {
       try {

@@ -26,6 +26,28 @@ export function setupFilters(lang: 'en' | 'es') {
     if (select) select.value = params.get(k) || '';
   });
   if (params.has('sort')) sort.value = params.get('sort')!;
+  const searchPanel = bar.querySelector<HTMLElement>('[data-search-panel]');
+  const searchToggle = bar.querySelector<HTMLButtonElement>(
+    '[data-toggle-search]',
+  );
+  function showSearch(open: boolean, focus = false) {
+    if (!searchPanel || !searchToggle) return;
+    searchPanel.hidden = !open;
+    searchToggle.setAttribute('aria-expanded', String(open));
+    if (open && focus) input.focus({ preventScroll: true });
+  }
+  if (searchToggle) {
+    showSearch(!!input.value || fields.some((k) => params.has(k)));
+    searchToggle.addEventListener('click', () =>
+      showSearch(!!searchPanel?.hidden, true),
+    );
+    bar
+      .querySelector('[data-close-filter-search]')
+      ?.addEventListener('click', () => {
+        showSearch(false);
+        searchToggle.focus({ preventScroll: true });
+      });
+  }
   let page = Math.max(1, Number(params.get('page')) || 1);
   const pageSize = 10;
   const pagination = document.createElement('nav');
@@ -126,9 +148,7 @@ export function setupFilters(lang: 'en' | 'es') {
           apply(true);
           bar!.scrollIntoView({
             block: 'start',
-            behavior: matchMedia('(prefers-reduced-motion: reduce)').matches
-              ? 'auto'
-              : 'smooth',
+            behavior: 'auto',
           });
         });
         pagination.append(b);

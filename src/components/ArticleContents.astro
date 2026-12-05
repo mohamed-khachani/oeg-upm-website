@@ -1,0 +1,58 @@
+---
+import { ui } from '../lib/i18n';
+import { List, ChevronDown, Clock3 } from '@lucide/astro';
+import type { Lang } from '../lib/content';
+const {
+  headings,
+  lang,
+  minutes,
+  mobile = false,
+} = Astro.props as {
+  headings: { depth: number; slug: string; text: string }[];
+  lang: Lang;
+  minutes: number;
+  mobile?: boolean;
+};
+const title = ui(lang, 'in-this-article');
+---
+
+{mobile ? (
+  <details class="article-contents-mobile">
+    <summary>
+      <List size={18} />
+      {title}
+      <ChevronDown size={16} />
+    </summary>
+    <nav class="article-contents" aria-label={title} data-article-toc>
+      <ol>
+        {headings.map((h) => (
+          <li class:list={{ subheading: h.depth > 2 }}>
+            <a href={'#' + h.slug}>{h.text}</a>
+          </li>
+        ))}
+      </ol>
+    </nav>
+  </details>
+) : (
+  <nav class="article-contents" aria-label={title} data-article-toc>
+    <div class="article-contents-heading">
+      <List size={19} />
+      <h2>{title}</h2>
+    </div>
+    <p class="article-reading-time">
+      <Clock3 size={15} />
+      {minutes} {ui(lang, 'min-read')}
+    </p>
+    <ol>
+      {headings.map((h) => (
+        <li class:list={{ subheading: h.depth > 2 }}>
+          <a href={'#' + h.slug}>{h.text}</a>
+        </li>
+      ))}
+    </ol>
+    <div class="toc-progress">
+      <span>{ui(lang, 'your-progress')}</span>
+      <strong data-reading-percent>0%</strong>
+    </div>
+  </nav>
+)}

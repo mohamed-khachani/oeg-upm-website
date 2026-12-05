@@ -1,7 +1,9 @@
 ---
+import { articleDate } from '../lib/dates';
 import { ui } from '../lib/i18n';
 import {
   tags,
+  keywords,
   data,
   href,
   type Entity,
@@ -45,7 +47,7 @@ const { items, group, lang, compact = false, filter = false } = Astro.props;
         class="entity"
         data-entry
         data-title={e.title[lang]}
-        data-filter={`${e.title[lang]} ${e.description[lang]} ${e.authors?.map((a) => a.name).join(' ') || ''}`}
+        data-filter={`${e.title[lang]} ${e.description[lang]} ${e.authors?.map((a) => a.name).join(' ') || ''} ${keywords(e, lang).join(' ')} ${(e.programmingLanguages || []).join(' ')}`}
         data-areas={e.researchAreaIds.join(',')}
         data-role={e.roles?.map((r) => r[lang]).join(',')}
         data-authors={e.authors?.map((a) => a.name).join('|')}
@@ -68,6 +70,7 @@ const { items, group, lang, compact = false, filter = false } = Astro.props;
                 width="480"
                 height="560"
                 style={`object-position:${e.photoPosition || 'center center'}`}
+                transition:name={`person-photo-${e.id}`}
               />
             ) : (
               <span class="portrait-initials">
@@ -96,6 +99,7 @@ const { items, group, lang, compact = false, filter = false } = Astro.props;
                 loading="lazy"
                 width="350"
                 height="190"
+                transition:name={`project-image-${e.id}`}
               />
             ) : (
               <Network size={65} stroke-width={1} />
@@ -103,19 +107,27 @@ const { items, group, lang, compact = false, filter = false } = Astro.props;
             <span class="project-art-label">
               {ui(lang, 'research-project')}
             </span>
-            <span class="project-art-plus">
-              <Plus size={19} />
-            </span>
           </a>
         )}
         {group === 'resources' && (
-          <div class="resource-icon">
+          <a
+            class="resource-icon"
+            href={href(lang, group, e.slug)}
+            aria-label={e.title[lang]}
+          >
             {e.photo ? (
-              <img src={e.photo} alt="" loading="lazy" width="90" height="60" />
+              <img
+                src={e.photo}
+                alt={e.title[lang]}
+                loading="lazy"
+                width="160"
+                height="110"
+                transition:name={`resource-image-${e.id}`}
+              />
             ) : (
               <CodeXml />
             )}
-          </div>
+          </a>
         )}
         {group === 'research' && cover && (
           <a class="research-cover" href={href(lang, group, e.slug)}>
@@ -128,6 +140,21 @@ const { items, group, lang, compact = false, filter = false } = Astro.props;
             />
             <span>{tags(e, lang)[0]}</span>
           </a>
+        )}
+        {group === 'research' && cover?.license.startsWith('CC ') && (
+          <small class="research-image-credit">
+            <a href={cover.source} target="_blank" rel="noopener noreferrer">
+              {cover.credit}
+            </a>{' '}
+            ·{' '}
+            <a
+              href={cover.licenseUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {cover.license}
+            </a>
+          </small>
         )}
         {group === 'blog' && (
           <a
@@ -184,10 +211,22 @@ const { items, group, lang, compact = false, filter = false } = Astro.props;
                       : ui(lang, 'group-news')
                     : e.type === 'dataset'
                       ? ui(lang, 'open-data')
-                      : ui(lang, 'research-software')}
+                      : e.type === 'ontology'
+                        ? ui(lang, 'ontology-label')
+                        : e.type === 'website'
+                          ? ui(lang, 'website-label')
+                          : ui(lang, 'research-software')}
               </span>
             )}
           </div>
+          {group === 'blog' && articleDate(e, lang) && (
+            <time
+              class="card-publication-date"
+              datetime={articleDate(e, lang)!.datetime}
+            >
+              {articleDate(e, lang)!.label}
+            </time>
+          )}
           <h3>
             <a href={href(lang, group, e.slug)}>{e.title[lang]}</a>
           </h3>

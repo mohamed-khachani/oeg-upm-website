@@ -1,0 +1,406 @@
+/* Route changes are immediate in scroll position; only deliberate in-page
+   actions request smooth movement. This also applies to Astro scroll restore. */
+html {
+  scroll-behavior: auto;
+  scrollbar-gutter: stable;
+}
+html[data-theme-transition] [data-astro-transition-scope],
+html[data-theme-transition] [style*='view-transition-name'] {
+  view-transition-name: none !important;
+}
+html[data-theme-transition]::view-transition-group(root) {
+  animation: none;
+}
+html[data-theme-transition]::view-transition-old(root),
+html[data-theme-transition]::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+html[data-theme-transition]::view-transition-new(root) {
+  z-index: 9999;
+}
+html[data-theme-transition]::view-transition-old(root) {
+  z-index: 1;
+}
+
+/* A definite frame prevents a tall intrinsic image from growing its grid row. */
+.portrait,
+.profile-hero-portrait,
+.related-thumbnail,
+.leadership-photo {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  min-width: 0;
+}
+.portrait > img,
+.profile-hero-portrait > img,
+.leadership-photo > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.portrait-action {
+  z-index: 1;
+}
+.profile-hero-portrait:before {
+  display: none;
+}
+.project-art-label {
+  right: 17px;
+  line-height: 1.5;
+}
+.project-art-plus {
+  display: none;
+}
+
+/* All tab panels participate in grid sizing, although only one is visible.
+   The tallest translation sets the height without measuring or layout jumps. */
+.research-panels {
+  display: grid;
+  min-width: 0;
+}
+.research-panels > [data-research-panel] {
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+/* Override Tailwind's important hidden rule in the same cascade layer. */
+@layer base {
+  .research-panels > [data-research-panel][hidden] {
+    display: block !important;
+    visibility: hidden;
+    pointer-events: none;
+  }
+}
+.card-publication-date {
+  display: block;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  margin-top: 8px;
+}
+.resource-icon {
+  width: 110px;
+  min-width: 110px;
+  height: 100px;
+  overflow: hidden;
+}
+.resource-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+@media (max-width: 600px) {
+  .resource-icon {
+    width: 80px;
+    min-width: 80px;
+    height: 85px;
+  }
+}
+/* Fade viewport snapshots without animating a tall page container's position. */
+html:not([data-theme-transition])::view-transition-old(root) {
+  animation: oeg-route-out 120ms ease-out both;
+}
+html:not([data-theme-transition])::view-transition-new(root) {
+  animation: oeg-route-in 180ms ease-out both;
+}
+::view-transition-group(oeg-header) {
+  animation: none;
+}
+@keyframes oeg-route-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes oeg-route-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.filter-bar.compact-filter-panel {
+  padding: 0;
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+}
+.discovery-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-block: 0 22px;
+  border-bottom: 1px solid var(--line);
+}
+.discovery-tools {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.compact-sort {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+.compact-sort > svg {
+  position: absolute;
+  left: 11px;
+  pointer-events: none;
+  color: var(--blue);
+}
+.compact-sort select {
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--bg);
+  font-size: 0.8125rem;
+  min-width: 135px;
+  height: 39px;
+  padding: 7px 10px 7px 36px;
+  cursor: pointer;
+}
+.compact-filter-panel .discovery-search-panel {
+  margin-top: 20px;
+  padding: 20px 22px 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+.compact-filter-panel .filter-results-row {
+  background: transparent;
+}
+.compact-filter-panel[data-target='blog'] .filter-results-row {
+  border-top: 0;
+}
+.compact-filter-panel .primary-filter-fields {
+  grid-template-columns: 1fr 1fr;
+}
+@media (max-width: 480px) {
+  .discovery-toolbar {
+    gap: 12px;
+    padding-bottom: 17px;
+  }
+  .discovery-tools {
+    gap: 7px;
+  }
+  .discovery-tools .small-button {
+    font-size: 0.75rem;
+    min-height: 39px;
+    padding-inline: 9px;
+    gap: 6px;
+  }
+  .compact-sort select {
+    font-size: 0.75rem;
+    min-width: 112px;
+    max-width: 140px;
+  }
+  .compact-filter-panel .discovery-search-panel {
+    padding: 15px 14px 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html:not([data-theme-transition])::view-transition-old(root),
+  html:not([data-theme-transition])::view-transition-new(root) {
+    animation: none;
+  }
+}
+.reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  z-index: 80;
+  pointer-events: none;
+  background: transparent;
+}
+.reading-progress > span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+nav.article-contents {
+  display: block;
+  position: static;
+  top: auto;
+  left: auto;
+  right: auto;
+  padding: 23px;
+  margin: 0 0 20px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  box-shadow: none;
+}
+.article-contents-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--blue);
+}
+.article-contents-heading h2 {
+  font: 1.15rem/1.5 var(--sans);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+.article-reading-time {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  margin-block: 12px 20px;
+}
+.article-contents ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-left: 1px solid var(--line);
+}
+.article-contents li {
+  margin: 0;
+}
+.article-contents li > a {
+  position: relative;
+  display: block;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  padding: 9px 0 9px 17px;
+  color: var(--muted);
+  border: 0;
+  text-decoration: none;
+}
+.article-contents li > a:hover {
+  color: var(--blue);
+}
+.article-contents li > a[aria-current='location'] {
+  color: var(--blue);
+  font-weight: 600;
+}
+.article-contents li > a[aria-current='location']:before {
+  content: '';
+  position: absolute;
+  width: 3px;
+  left: -2px;
+  top: 8px;
+  bottom: 8px;
+  background: var(--accent);
+}
+.article-contents li.subheading > a {
+  padding-left: 29px;
+  font-size: 0.8125rem;
+}
+.toc-progress {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+  margin-top: 20px;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+.toc-progress strong {
+  font-weight: 500;
+  color: var(--blue);
+  font-variant-numeric: tabular-nums;
+}
+.article-contents-mobile {
+  display: none;
+}
+.paper-abstract > p + p {
+  margin-top: 19px;
+}
+@media (max-width: 850px) {
+  .detail-aside > nav.article-contents {
+    display: none;
+  }
+  .article-contents-mobile {
+    display: block;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    background: var(--surface);
+    margin-bottom: 27px;
+  }
+  .article-contents-mobile > summary {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 16px 18px;
+    cursor: pointer;
+    font-size: 0.875rem;
+    font-weight: 600;
+    list-style: none;
+    color: var(--blue);
+  }
+  .article-contents-mobile > summary::-webkit-details-marker {
+    display: none;
+  }
+  .article-contents-mobile > summary > svg:last-child {
+    margin-left: auto;
+  }
+  .article-contents-mobile[open] > summary > svg:last-child {
+    transform: rotate(180deg);
+  }
+  .article-contents-mobile > nav.article-contents {
+    margin: 0;
+    border: 0;
+    border-top: 1px solid var(--line);
+    padding: 12px 18px;
+  }
+}
+.resource-facts {
+  margin-top: 20px;
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+.resource-facts dt {
+  color: var(--muted);
+  font-size: 0.75rem;
+  margin-top: 14px;
+}
+.resource-facts dd {
+  margin: 3px 0 0;
+  overflow-wrap: anywhere;
+  color: var(--ink);
+}
+/* Technical ontology diagrams must retain their whole model, not a crop. */
+.research-panel-photo img[src$='ontology-model.webp'],
+.research-cover img[src$='ontology-model.webp'],
+.detail-cover img[src$='ontology-model.webp'] {
+  object-fit: contain;
+  background: #fff;
+  padding: 14px;
+}
+
+.research-image-credit {
+  display: block;
+  padding: 8px 14px;
+  color: var(--muted);
+  font-size: 0.65rem;
+  line-height: 1.5;
+}
+.research-image-credit a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.detail-aside > nav.article-contents {
+  max-height: calc(100dvh - 156px);
+  overflow-y: auto;
+  scrollbar-width: thin;
+}

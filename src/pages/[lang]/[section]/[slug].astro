@@ -1,4 +1,7 @@
 ---
+import { readFileSync } from 'node:fs';
+import ArticleContents from '../../../components/ArticleContents.astro';
+import { articleDate } from '../../../lib/dates';
 import { ui } from '../../../lib/i18n';
 import Layout from '../../../layouts/Layout.astro';
 import EntityList from '../../../components/EntityList.astro';
@@ -61,6 +64,17 @@ const post =
           }
         | undefined)
     : undefined;
+const readingMinutes =
+  group === 'blog'
+    ? Math.max(
+        1,
+        Math.ceil(
+          readFileSync(`content/blog/${e.slug}/${lang}.mdx`, 'utf8')
+            .trim()
+            .split(/\s+/).length / 210,
+        ),
+      )
+    : 0;
 const Content = post?.Content;
 const headings = post?.getHeadings() || [];
 const cover =
@@ -99,6 +113,19 @@ const adjacent = [papers[paperIndex - 1], papers[paperIndex + 1]];
   description={e.description[lang]}
   section={group}
 >
+  {group === 'blog' && (
+    <div
+      class="reading-progress"
+      data-reading-progress
+      role="progressbar"
+      aria-label={ui(lang, 'reading-progress')}
+      aria-valuemin="0"
+      aria-valuemax="100"
+      aria-valuenow="0"
+    >
+      <span data-reading-progress-fill></span>
+    </div>
+  )}
   <section
     class:list={[
       'page-hero',
@@ -128,6 +155,7 @@ const adjacent = [papers[paperIndex - 1], papers[paperIndex + 1]];
               width="600"
               height="680"
               style={`object-position:${e.photoPosition || 'center center'}`}
+              transition:name={`person-photo-${e.id}`}
             />
           </div>
         )}
@@ -157,14 +185,14 @@ const adjacent = [papers[paperIndex - 1], papers[paperIndex + 1]];
           {group === 'blog' && (
             <div class="article-byline">
               <span>Ontology Engineering Group</span>
-              {e.publishedAt && (
-                <time datetime={e.publishedAt}>
-                  {new Date(e.publishedAt + 'T12:00:00Z').toLocaleDateString(
-                    lang,
-                    { dateStyle: 'long' },
-                  )}
+              {articleDate(e, lang) && (
+                <time datetime={articleDate(e, lang)!.datetime}>
+                  {articleDate(e, lang)!.label}
                 </time>
               )}
+              <span>
+                {readingMinutes} {ui(lang, 'min-read')}
+              </span>
             </div>
           )}
           {group === 'publications' && (
@@ -201,14 +229,24 @@ const adjacent = [papers[paperIndex - 1], papers[paperIndex + 1]];
             </figcaption>
           </figure>
         )}
-        {group === 'projects' && (
+        {['projects', 'resources'].includes(group) && (
           <div class="project-hero-logo">
             {e.photo ? (
-              <img src={e.photo} alt={e.title[lang]} width="450" height="260" />
+              <img
+                src={e.photo}
+                alt={e.title[lang]}
+                width="450"
+                height="260"
+                transition:name={
+                  group === 'resources'
+                    ? `resource-image-${e.id}`
+                    : `project-image-${e.id}`
+                }
+              />
             ) : (
               <Network size={100} stroke-width={1} />
             )}
-            <span>OEG / {ui(lang, 'projects-2')}</span>
+            <span>OEG / {labels[group][lang]}</span>
           </div>
         )}
       </div>
@@ -233,16 +271,14 @@ const adjacent = [papers[paperIndex - 1], papers[paperIndex + 1]];
         {group === 'blog' && (
           <>
             {headings.length > 0 && (
-              <nav
-                aria-label={ui(lang, 'table-of-contents')}
-                class="article-toc"
-              >
-                {headings.map((h) => (
-                  <a href={'#' + h.slug}>{h.text}</a>
-                ))}
-              </nav>
+              <ArticleContents
+                headings={headings}
+                lang={lang}
+                minutes={readingMinutes}
+                mobile
+              />
             )}
-            <article class="prose article-prose">
+            <article class="prose article-prose" data-reading-article>
               {Content && <Content />}
             </article>
           </>
@@ -273,8 +309,12 @@ const adjacent = [papers[paperIndex - 1], papers[paperIndex + 1]];
               </p>
             </div>
             <section class="paper-abstract">
-              <h2>{ui(lang, 'about-this-publication')}</h2>
-              <p>{e.abstract?.[lang] || e.description[lang]}</p>
+              <h2>{ui(lang, 'academic-summary')}</h2>
+              {(e.abstract?.[lang] || e.description[lang])
+                .split(/\n\s*\n/)
+                .map((paragraph) => (
+                  <p>{paragraph}</p>
+                ))}
             </section>
             <div class="publication-actions">
               <button
@@ -326,12 +366,16 @@ const adjacent = [papers[paperIndex - 1], papers[paperIndex + 1]];
             <p class="eyebrow">
               {group === 'research'
                 ? ui(lang, 'explore-this-area')
-                : ui(lang, 'about-the-project')}
+                : group === 'resources'
+                  ? ui(lang, 'resource-label')
+                  : ui(lang, 'about-the-project')}
             </p>
             <h2>
               {group === 'research'
                 ? ui(lang, 'understanding-to-connect')
-                : ui(lang, 'research-in-context')}
+                : group === 'resources'
+                  ? ui(lang, 'about-this-resource')
+                  : ui(lang, 'research-in-context')}
             </h2>
             {e.body?.[lang]?.length ? (
               e.body[lang].map((p) => <p>{p}</p>)
@@ -506,6 +550,13 @@ const adjacent = [papers[paperIndex - 1], papers[paperIndex + 1]];
         )}
       </div>
       <aside class="detail-aside">
+        {group === 'blog' && headings.length > 0 && (
+          <ArticleContents
+            headings={headings}
+            lang={lang}
+            minutes={readingMinutes}
+          />
+        )}
         {group === 'people' ? (
           <>
             <div class="sidebar-panel">
@@ -569,7 +620,7 @@ const adjacent = [papers[paperIndex - 1], papers[paperIndex + 1]];
               </a>
             </div>
           </>
-        ) : (
+        ) : group !== 'blog' ? (
           <>
             <div class="sidebar-panel">
               <p class="eyebrow">
@@ -599,6 +650,72 @@ const adjacent = [papers[paperIndex - 1], papers[paperIndex + 1]];
                 <p>
                   {ui(lang, 'end')} · {e.endDate}
                 </p>
+              )}
+              {group === 'resources' && (
+                <>
+                  <dl class="resource-facts">
+                    {e.license && (
+                      <>
+                        <dt>{ui(lang, 'license')}</dt>
+                        <dd>{e.license}</dd>
+                      </>
+                    )}
+                    {e.version && (
+                      <>
+                        <dt>{ui(lang, 'version')}</dt>
+                        <dd>{e.version}</dd>
+                      </>
+                    )}
+                    {e.programmingLanguages?.length && (
+                      <>
+                        <dt>{ui(lang, 'technologies')}</dt>
+                        <dd>{e.programmingLanguages.join(', ')}</dd>
+                      </>
+                    )}
+                    {e.repositoryOwner && (
+                      <>
+                        <dt>{ui(lang, 'organization')}</dt>
+                        <dd>{e.repositoryOwner}</dd>
+                      </>
+                    )}
+                  </dl>
+                  {e.repositoryUrl && (
+                    <a
+                      class="sidebar-link"
+                      href={e.repositoryUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <CodeXml size={16} />
+                      {ui(lang, 'repository')}
+                      <ExternalLink size={14} />
+                    </a>
+                  )}
+                  {e.documentationUrl && (
+                    <a
+                      class="sidebar-link"
+                      href={e.documentationUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <BookOpen size={16} />
+                      {ui(lang, 'documentation')}
+                      <ExternalLink size={14} />
+                    </a>
+                  )}
+                  {e.downloadUrl && (
+                    <a
+                      class="sidebar-link"
+                      href={e.downloadUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <Download size={16} />
+                      {ui(lang, 'download')}
+                      <ExternalLink size={14} />
+                    </a>
+                  )}
+                </>
               )}
               {e.doi && (
                 <a
@@ -643,7 +760,7 @@ const adjacent = [papers[paperIndex - 1], papers[paperIndex + 1]];
               </a>
             </div>
           </>
-        )}
+        ) : null}
       </aside>
     </div>
   </div>

@@ -2,6 +2,7 @@
 import { ui } from '../lib/i18n';
 import '../styles/global.css';
 import '../styles/redesign.css';
+import '../styles/interactions.css';
 import { ClientRouter } from 'astro:transitions';
 import { site, navigation, href, type Lang } from '../lib/content';
 import {
@@ -172,10 +173,10 @@ const alt = localPath.replace(/^\/(en|es)/, es ? '/en' : '/es');
         </div>
       </div>
     </header>
-    <main id="main" transition:name="oeg-page" transition:animate="fade">
+    <main id="main">
       <slot />
     </main>
-    <footer transition:name="oeg-footer" transition:animate="none">
+    <footer>
       <div class="container footer-main">
         <div>
           <div class="footer-oeg">
