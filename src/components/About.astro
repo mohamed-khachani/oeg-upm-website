@@ -1,0 +1,209 @@
+---
+import { ui } from '../lib/i18n';
+import { data, read, href, type Lang } from '../lib/content';
+import { media } from '../lib/editorial';
+import { Plus, Globe, Network, Layers } from '@lucide/astro';
+const { lang } = Astro.props as { lang: Lang };
+const es = lang === 'es';
+const icons = { network: Network, layers: Layers, globe: Globe };
+const pillars = read<{
+  pillars: {
+    icon: keyof typeof icons;
+    title: { en: string; es: string };
+    text: { en: string; es: string };
+  }[];
+}>('content/pages/about.json').pillars;
+const leadership = data.people.filter(
+  (p) =>
+    p.directoryGroup === 'leadership' || ['asun', 'ocorcho'].includes(p.id),
+);
+---
+
+<div class="about-introduction">
+  <span class="eyebrow">{ui(lang, 'research-with-purpose')}</span>
+  <h2>
+    {es ? (
+      <>
+        Los datos son el principio.
+        <br />
+        <em>El conocimiento, lo que nos mueve.</em>
+      </>
+    ) : (
+      <>
+        Data is the starting point.
+        <br />
+        <em>Knowledge is what moves us.</em>
+      </>
+    )}
+  </h2>
+  <div class="about-introduction-copy">
+    <p>
+      {ui(
+        lang,
+        'the-ontology-engineering-group-is-a-research-group-at-universidad',
+      )}
+    </p>
+    <p>
+      {ui(
+        lang,
+        'a-fundamental-question-guides-our-work-how-can-people-and-machine',
+      )}
+    </p>
+  </div>
+</div>
+{media.about && (
+  <figure class="about-campus-image">
+    <img
+      src={media.about.src}
+      alt={media.about.alt[lang]}
+      width="1800"
+      height="1000"
+      loading="lazy"
+    />
+    <figcaption>
+      <span>Campus de Montegancedo · Universidad Politécnica de Madrid</span>
+      <span>
+        {media.about.credit} ·{' '}
+        <a
+          href={media.about.licenseUrl || media.about.source}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {media.about.license}
+        </a>
+      </span>
+    </figcaption>
+    <div class="campus-image-label">
+      <span>OEG / UPM</span>
+      <strong>{ui(lang, 'a-place-to-connect-ideas')}</strong>
+    </div>
+  </figure>
+)}
+<section class="about-pillars">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">{ui(lang, 'our-approach')}</p>
+      <h2>{ui(lang, 'scientific-rigour-an-open-outlook')}</h2>
+    </div>
+  </div>
+  <div class="pillars-grid">
+    {pillars.map(({ icon, title, text }) => {
+      const Icon = icons[icon];
+      return (
+        <article>
+          <span class="pillar-icon">
+            <Icon size={28} stroke-width={1.4} />
+          </span>
+          <h3>{title[lang]}</h3>
+          <p>{text[lang]}</p>
+        </article>
+      );
+    })}
+  </div>
+</section>
+<section class="about-story">
+  <div>
+    <p class="eyebrow">{ui(lang, 'our-story')}</p>
+    <h2>{ui(lang, 'a-path-through-knowledge-engineering')}</h2>
+  </div>
+  <div class="prose">
+    <p>
+      {ui(
+        lang,
+        'oeg-s-trajectory-is-closely-connected-with-the-development-of-ont',
+      )}
+    </p>
+    <p>
+      {ui(
+        lang,
+        'from-methontology-and-neon-to-tools-such-as-oops-and-from-knowled',
+      )}
+    </p>
+    <p>
+      {ui(
+        lang,
+        'research-develops-through-collaboration-with-universities-public-',
+      )}
+    </p>
+    <a class="button primary" href={href(lang, 'projects')}>
+      {ui(lang, 'explore-our-projects')}
+      <Plus size={18} />
+    </a>
+  </div>
+</section>
+<section class="about-leadership">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">{ui(lang, 'scientific-leadership')}</p>
+      <h2>{ui(lang, 'people-who-connect-perspectives')}</h2>
+    </div>
+    <a class="button outline" href={href(lang, 'people')}>
+      {ui(lang, 'meet-the-team')}
+      <Plus size={17} />
+    </a>
+  </div>
+  <div class="leadership-editorial">
+    {leadership.map((p) => (
+      <a href={href(lang, 'people', p.slug)}>
+        <span class="leadership-photo">
+          {p.photo && (
+            <img
+              src={p.photo}
+              alt={p.title[lang]}
+              width="380"
+              height="450"
+              loading="lazy"
+            />
+          )}
+        </span>
+        <span>
+          <span class="eyebrow">
+            {p.id === 'asun'
+              ? ui(lang, 'group-director')
+              : ui(lang, 'group-co-director')}
+          </span>
+          <h3>{p.title[lang]}</h3>
+          <p>{p.description[lang]}</p>
+          <strong>
+            {ui(lang, 'academic-profile')}
+            <Plus size={17} />
+          </strong>
+        </span>
+      </a>
+    ))}
+  </div>
+</section>
+<section class="about-research-map">
+  <div>
+    <p class="eyebrow">{ui(lang, 'one-field-many-connections')}</p>
+    <h2>{ui(lang, 'explore-what-drives-our-curiosity')}</h2>
+  </div>
+  <div>
+    {data.research.map((r) => (
+      <a href={href(lang, 'research', r.slug)}>
+        <span>{r.title[lang]}</span>
+        <Plus size={20} />
+      </a>
+    ))}
+  </div>
+</section>
+<section class="about-collaboration">
+  <p class="eyebrow">{ui(lang, 'research-together')}</p>
+  <h2>{ui(lang, 'the-next-connection-could-start-with-you')}</h2>
+  <p>
+    {ui(
+      lang,
+      'whether-you-want-to-research-develop-your-studies-or-explore-a-co',
+    )}
+  </p>
+  <div>
+    <a class="button primary" href={href(lang, 'join-us')}>
+      {ui(lang, 'join-oeg')}
+      <Plus size={17} />
+    </a>
+    <a class="button outline" href={href(lang, 'contact')}>
+      {ui(lang, 'get-in-touch')}
+      <Plus size={17} />
+    </a>
+  </div>
+</section>

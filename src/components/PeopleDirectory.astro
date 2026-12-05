@@ -1,0 +1,57 @@
+---
+import { ui } from '../lib/i18n';
+import EntityList from './EntityList.astro';
+import { read, type Entity, type Lang } from '../lib/content';
+const { items, lang } = Astro.props as { items: Entity[]; lang: Lang };
+const sections = read<{
+  sections: {
+    id: string;
+    en: string;
+    es: string;
+    description: { en: string; es: string };
+  }[];
+}>('content/config/directory.json').sections;
+const personGroup = (e: Entity) =>
+  e.directoryGroup ||
+  (e.id === 'asun' || e.id === 'ocorcho' ? 'leadership' : 'faculty');
+---
+
+<div class="directory-index" aria-label={ui(lang, 'team-sections')}>
+  {sections
+    .filter((s) => items.some((e) => personGroup(e) === s.id))
+    .map((s) => (
+      <a href={'#' + s.id}>
+        {s[lang]}
+        <span>{items.filter((e) => personGroup(e) === s.id).length}</span>
+      </a>
+    ))}
+</div>
+<div class="people-directory" data-list data-grouped="true">
+  {sections.map((s) => {
+    const members = items.filter((e) => personGroup(e) === s.id);
+    return (
+      members.length > 0 && (
+        <section
+          class:list={[
+            'directory-section',
+            { 'leadership-section': s.id === 'leadership' },
+          ]}
+          id={s.id}
+          data-directory-section
+        >
+          <div class="directory-section-heading">
+            <div>
+              <span class="eyebrow">OEG / UPM</span>
+              <h2>{s[lang]}</h2>
+            </div>
+            <p>{s.description[lang]}</p>
+          </div>
+          <EntityList group="people" items={members} lang={lang} />
+        </section>
+      )
+    );
+  })}
+</div>
+<p class="empty-state" data-no-results hidden>
+  {ui(lang, 'no-people-match-these-filters-try-another-search')}
+</p>

@@ -1,0 +1,193 @@
+---
+import { ui } from '../lib/i18n';
+import { data, type Entity, type Group, type Lang } from '../lib/content';
+import {
+  Search,
+  SlidersHorizontal,
+  RotateCcw,
+  ChevronDown,
+} from '@lucide/astro';
+const { items, group, lang } = Astro.props as {
+  items: Entity[];
+  group: Group;
+  lang: Lang;
+};
+const es = lang === 'es';
+---
+
+<div
+  class:list={[
+    'filter-bar',
+    'filter-panel',
+    { 'publication-filters': group === 'publications' },
+  ]}
+  data-filters
+  data-target={group}
+>
+  <div class="filter-search-row">
+    <label class="filter-input">
+      <Search size={21} />
+      <span class="sr-only">{ui(lang, 'search-this-section')}</span>
+      <input
+        type="search"
+        data-filter-text
+        aria-label={ui(lang, 'search-this-section')}
+        placeholder={
+          group === 'publications'
+            ? ui(lang, 'title-author-or-keyword')
+            : group === 'people'
+              ? ui(lang, 'find-someone-in-the-team')
+              : ui(lang, 'what-are-you-looking-for')
+        }
+      />
+      <kbd>/</kbd>
+    </label>
+    <button
+      class="filter-more-button"
+      data-toggle-filters
+      aria-expanded="false"
+      aria-controls="advanced-filters"
+    >
+      <SlidersHorizontal size={17} />
+      {ui(lang, 'more-filters')}
+      <ChevronDown size={15} />
+    </button>
+  </div>
+  <div class="filter-fields primary-filter-fields">
+    {group === 'people' && (
+      <label class="filter-field">
+        <span>{ui(lang, 'academic-role')}</span>
+        <select data-filter-role>
+          <option value="">{ui(lang, 'all-roles')}</option>
+          {[
+            ...new Set(
+              items.flatMap((e) => e.roles?.map((r) => r[lang]) || []),
+            ),
+          ].map((r) => (
+            <option value={r}>{r}</option>
+          ))}
+        </select>
+      </label>
+    )}
+    {!['research', 'blog'].includes(group) && (
+      <label class="filter-field">
+        <span>{ui(lang, 'research-area')}</span>
+        <select data-filter-area>
+          <option value="">{ui(lang, 'all-areas')}</option>
+          {data.research.map((r) => (
+            <option value={r.id}>{r.title[lang]}</option>
+          ))}
+        </select>
+      </label>
+    )}
+    {group === 'publications' && (
+      <>
+        <label class="filter-field">
+          <span>{ui(lang, 'publication-year')}</span>
+          <select data-filter-year>
+            <option value="">{ui(lang, 'any-year')}</option>
+            {[...new Set(items.map((e) => e.year))]
+              .sort()
+              .reverse()
+              .map((y) => (
+                <option value={y}>{y}</option>
+              ))}
+          </select>
+        </label>
+        <label class="filter-field">
+          <span>{ui(lang, 'publication-type')}</span>
+          <select data-filter-kind>
+            <option value="">{ui(lang, 'all-types')}</option>
+            <option value="article">{ui(lang, 'journal-article')}</option>
+            <option value="conference">{ui(lang, 'conference')}</option>
+            <option value="book">{ui(lang, 'book')}</option>
+            <option value="preprint">Preprint</option>
+          </select>
+        </label>
+      </>
+    )}
+    {group === 'resources' && (
+      <label class="filter-field">
+        <span>{ui(lang, 'resource-type')}</span>
+        <select data-filter-kind>
+          <option value="">{ui(lang, 'all-types')}</option>
+          <option value="software">Software</option>
+          <option value="dataset">{ui(lang, 'datasets')}</option>
+          <option value="ontology">{ui(lang, 'ontologies')}</option>
+        </select>
+      </label>
+    )}
+    <label class="filter-field sort-field">
+      <span>{ui(lang, 'sort-by')}</span>
+      <select data-sort>
+        <option value={group === 'publications' ? 'year' : 'default'}>
+          {group === 'publications'
+            ? ui(lang, 'newest-first')
+            : ui(lang, 'directory-order')}
+        </option>
+        <option value="az">A–Z</option>
+        <option value="za">Z–A</option>
+      </select>
+    </label>
+  </div>
+  <div
+    id="advanced-filters"
+    class="filter-fields advanced-filter-fields"
+    data-advanced-filters
+    hidden
+  >
+    {group === 'publications' && (
+      <>
+        <label class="filter-field">
+          <span>{ui(lang, 'author')}</span>
+          <select data-filter-author>
+            <option value="">{ui(lang, 'all-authors')}</option>
+            {[
+              ...new Set(
+                items.flatMap((e) => e.authors?.map((a) => a.name) || []),
+              ),
+            ]
+              .sort()
+              .map((name) => (
+                <option value={name}>{name}</option>
+              ))}
+          </select>
+        </label>
+        <label class="filter-field">
+          <span>{ui(lang, 'project')}</span>
+          <select data-filter-project>
+            <option value="">{ui(lang, 'all-projects')}</option>
+            {data.projects.map((p) => (
+              <option value={p.id}>{p.title[lang]}</option>
+            ))}
+          </select>
+        </label>
+        <label class="filter-field">
+          <span>{ui(lang, 'availability')}</span>
+          <select data-filter-access>
+            <option value="">{ui(lang, 'any-access')}</option>
+            <option value="true">Open access</option>
+          </select>
+        </label>
+      </>
+    )}
+    {group !== 'publications' && (
+      <p>
+        {ui(
+          lang,
+          'combine-text-search-with-area-and-role-filters-to-refine-your-res',
+        )}
+      </p>
+    )}
+  </div>
+  <div class="filter-results-row">
+    <span class="filter-count" data-count aria-live="polite">
+      {items.length} {es ? 'resultados' : 'results'}
+    </span>
+    <div class="active-filter-chips" data-active-filters></div>
+    <button data-filter-reset class="filter-reset">
+      <RotateCcw size={14} />
+      {ui(lang, 'clear-filters')}
+    </button>
+  </div>
+</div>

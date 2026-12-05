@@ -7,5 +7,40 @@
   "description": {
     "en": "We are the Ontology Engineering Group at Universidad Politécnica de Madrid. Our work connects ontologies, language, data and open science.",
     "es": "Somos el Ontology Engineering Group de la Universidad Politécnica de Madrid. Nuestro trabajo conecta ontologías, lenguaje, datos y ciencia abierta."
-  }
+  },
+  "pillars": [
+    {
+      "icon": "network",
+      "title": {
+        "en": "Give data meaning",
+        "es": "Dar significado a los datos"
+      },
+      "text": {
+        "en": "We investigate how to represent knowledge explicitly, describe its context and connect it across systems. Ontologies provide the shared vocabulary that makes those connections possible.",
+        "es": "Investigamos cómo representar el conocimiento de forma explícita, describir su contexto y conectarlo entre sistemas. Las ontologías aportan el vocabulario compartido que hace posibles esas conexiones."
+      }
+    },
+    {
+      "icon": "layers",
+      "title": {
+        "en": "Bridge research and practice",
+        "es": "Tender puentes con la práctica"
+      },
+      "text": {
+        "en": "Methods become useful when they can be put to work. We develop tools, datasets and software that help researchers, institutions and companies apply semantic technologies.",
+        "es": "Los métodos son útiles cuando pueden ponerse en práctica. Desarrollamos herramientas, datos y software que permiten a investigadores, instituciones y empresas aplicar tecnologías semánticas."
+      }
+    },
+    {
+      "icon": "globe",
+      "title": {
+        "en": "Make knowledge open",
+        "es": "Abrir el conocimiento"
+      },
+      "text": {
+        "en": "Reusable data, transparent scientific workflows and open source software make research easier to build on. Our work explores the technical foundations that support that exchange.",
+        "es": "Los datos reutilizables, los flujos científicos transparentes y el software abierto permiten construir sobre la investigación existente. Nuestro trabajo explora los fundamentos técnicos que facilitan ese intercambio."
+      }
+    }
+  ]
 }

@@ -1,0 +1,58 @@
+{
+  "sections": [
+    {
+      "id": "leadership",
+      "en": "Group leadership",
+      "es": "Dirección del grupo",
+      "description": {
+        "en": "Scientific vision, research strategy and a shared commitment to knowledge.",
+        "es": "Visión científica, estrategia investigadora y un compromiso compartido con el conocimiento."
+      }
+    },
+    {
+      "id": "faculty",
+      "en": "Faculty",
+      "es": "Profesorado",
+      "description": {
+        "en": "Teaching, research and the development of the next generation of researchers.",
+        "es": "Docencia, investigación y formación de la próxima generación de investigadores."
+      }
+    },
+    {
+      "id": "researchers",
+      "en": "Research team",
+      "es": "Personal investigador",
+      "description": {
+        "en": "Connecting ideas and advancing the state of the art.",
+        "es": "Conectamos ideas y hacemos avanzar el estado del arte."
+      }
+    },
+    {
+      "id": "doctoral",
+      "en": "Doctoral researchers",
+      "es": "Investigación doctoral",
+      "description": {
+        "en": "New questions and new perspectives on knowledge and data.",
+        "es": "Nuevas preguntas y nuevas perspectivas sobre el conocimiento y los datos."
+      }
+    },
+    {
+      "id": "engineering",
+      "en": "Research engineering",
+      "es": "Ingeniería de investigación",
+      "description": {
+        "en": "Turning scientific ideas into tools, services and working systems.",
+        "es": "Transformamos ideas científicas en herramientas, servicios y sistemas."
+      }
+    },
+    {
+      "id": "support",
+      "en": "Coordination & support",
+      "es": "Coordinación y apoyo",
+      "description": {
+        "en": "The people who help our research community thrive.",
+        "es": "Las personas que hacen posible el trabajo de nuestra comunidad."
+      }
+    }
+  ]
+}

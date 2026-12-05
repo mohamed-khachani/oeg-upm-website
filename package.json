@@ -27,6 +27,8 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.4",
     "cheerio": "^1.1.0",
+    "prettier": "^3.10.2",
+    "prettier-plugin-astro": "^1.1.2",
     "tsx": "^4.20.0",
     "typescript": "^5.9.0"
   }

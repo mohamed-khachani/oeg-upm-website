@@ -1,32 +1,466 @@
 ---
-import {ui} from '../../lib/i18n';
+import { ui } from '../../lib/i18n';
 import Layout from '../../layouts/Layout.astro';
 import EntityList from '../../components/EntityList.astro';
-import Graph from '../../components/Graph.astro';
-import {data,groups,labels,pageData,site,href,read,type Lang,type Group} from '../../lib/content';
-import {Search,Plus,MapPin,ExternalLink} from '@lucide/astro';
-export const getStaticPaths=()=>['en','es'].flatMap(lang=>Object.keys(pageData).filter(s=>s!=='home').map(section=>({params:{lang,section}})));
-const lang=Astro.params.lang as Lang,section=Astro.params.section!;const es=lang==='es';const page=pageData[section]!;const isGroup=groups.includes(section as Group);const group=section as Group;const items=isGroup?data[group]:[];const contact=read<{enabled:boolean;endpoint:string|null;method:string;timeout:number}>('content/config/contact.json');
+import PeopleDirectory from '../../components/PeopleDirectory.astro';
+import Filters from '../../components/Filters.astro';
+import About from '../../components/About.astro';
+import {
+  data,
+  groups,
+  labels,
+  pageData,
+  site,
+  href,
+  read,
+  type Lang,
+  type Group,
+} from '../../lib/content';
+import { media } from '../../lib/editorial';
+import {
+  Search,
+  Plus,
+  MapPin,
+  ExternalLink,
+  GraduationCap,
+  CodeXml,
+  Globe,
+  BookOpen,
+} from '@lucide/astro';
+export const getStaticPaths = () =>
+  ['en', 'es'].flatMap((lang) =>
+    Object.keys(pageData)
+      .filter((s) => s !== 'home')
+      .map((section) => ({ params: { lang, section } })),
+  );
+const lang = Astro.params.lang as Lang,
+  section = Astro.params.section!;
+const page = pageData[section]!;
+const isGroup = groups.includes(section as Group);
+const group = section as Group;
+const items = isGroup ? data[group] : [];
+const contact = read<{
+  enabled: boolean;
+  endpoint: string | null;
+  method: string;
+  timeout: number;
+}>('content/config/contact.json');
+const entryImage =
+  section === 'research'
+    ? media.research?.['ontology-engineering']
+    : section === 'projects'
+      ? media.research?.['data-integration']
+      : section === 'blog'
+        ? media.research?.['natural-language']
+        : undefined;
 ---
-<Layout lang={lang} title={page.title[lang]} description={page.description[lang]} section={section}>
-<section class="page-hero"><div class="container"><div class="breadcrumb"><a href={href(lang,'')}>{ui(lang,'home')}</a><span>/</span><span>{isGroup?labels[group][lang]:section==='about'?(ui(lang,'about')):section==='contact'?(ui(lang,'contact')):section==='search'?(ui(lang,'search')):(ui(lang,'privacy'))}</span></div><p class="eyebrow">ONTOLOGY ENGINEERING GROUP · UPM</p><h1>{page.title[lang]}</h1><p class="page-description">{page.description[lang]}</p></div></section>
-<div class="container page-content">
-{isGroup&&group!=='join-us'&&<>
-{['people','projects','publications','blog'].includes(section)&&<div class="source-note">{ui(lang,'content-recovered-from-the-official-oeg-website-snapshot-of-3-dec')}</div>}
-<div class="filter-bar" data-filters data-target={group}><label class="filter-input"><Search size={17}/><input type="search" data-filter-text aria-label={ui(lang,'search-this-section')} placeholder={ui(lang,'search-by-name-title-or-keyword')}/></label>
-{!['blog','research'].includes(group)&&<label><span>{ui(lang,'research-area')}</span><select data-filter-area aria-label={ui(lang,'research-area')}><option value="">{ui(lang,'all-research-areas')}</option>{data.research.map(r=><option value={r.id}>{r.title[lang]}</option>)}</select></label>}
-{group==='people'&&<label><span>{ui(lang,'role')}</span><select data-filter-role><option value="">{ui(lang,'all-roles')}</option>{[...new Set(items.flatMap(e=>e.roles?.map(r=>r[lang])||[]))].map(r=><option value={r}>{r}</option>)}</select></label>}
-{group==='publications'&&<><label><span>{ui(lang,'year')}</span><select data-filter-year><option value="">{ui(lang,'all-years')}</option>{[...new Set(items.map(e=>e.year))].sort().reverse().map(y=><option value={y}>{y}</option>)}</select></label><label><span>{ui(lang,'type')}</span><select data-filter-kind><option value="">{ui(lang,'all-types')}</option><option value="article">{ui(lang,'article')}</option><option value="book">{ui(lang,'book')}</option></select></label></>}
-{group==='publications'&&<><label><span>{ui(lang,'author')}</span><select data-filter-author><option value="">{ui(lang,'all-authors')}</option>{[...new Set(items.flatMap(e=>e.authors?.map(a=>a.name)||[]))].sort().map(name=><option value={name}>{name}</option>)}</select></label><label><span>{ui(lang,'project')}</span><select data-filter-project><option value="">{ui(lang,'all-projects')}</option>{data.projects.map(p=><option value={p.id}>{p.title[lang]}</option>)}</select></label><label><span>{ui(lang,'open-access')}</span><select data-filter-access><option value="">{ui(lang,'any-access')}</option><option value="true">{ui(lang,'verified-open-access')}</option></select></label></>}
-{group==='resources'&&<label><span>{ui(lang,'type')}</span><select data-filter-kind><option value="">{ui(lang,'all-types')}</option><option value="software">Software</option><option value="dataset">{ui(lang,'datasets')}</option></select></label>}
-<label><span>{ui(lang,'sort')}</span><select data-sort><option value={group==='publications'?'year':'default'}>{group==='publications'?(ui(lang,'newest-first')):(ui(lang,'default-order'))}</option><option value="az">A–Z</option><option value="za">Z–A</option></select></label>
-<button data-filter-reset class="filter-reset">{ui(lang,'reset')}</button><span class="filter-count" data-count aria-live="polite">{items.length} {es?'resultados':'results'}</span></div>
-{group==='research'&&<div class="section-heading"><p class="section-intro">{ui(lang,'each-research-area-connects-to-people-projects-and-scientific-out')}</p><div style="display:flex;gap:24px"><a class="text-link" href={href(lang,'projects')}>{ui(lang,'projects')} <Plus size={14}/></a><a class="text-link" href={href(lang,'resources')}>{ui(lang,'resources')} <Plus size={14}/></a></div></div>}
-<EntityList lang={lang} group={group} items={group==='publications'?items.slice().sort((a,b)=>(b.year||0)-(a.year||0)):items} filter/>
-</>}
-{section==='about'&&<div class="about-layout"><div class="prose"><h2>{ui(lang,'represent-connect-share')}</h2><p>{ui(lang,'oeg-is-a-research-group-at-universidad-polit-cnica-de-madrid-base')}</p><p>{ui(lang,'the-group-develops-methodologies-and-technologies-for-creating-ma')}</p><a class="button primary" href={href(lang,'people')}>{ui(lang,'meet-our-people')}<Plus size={16}/></a><h2>{ui(lang,'a-research-community')}</h2><p>{ui(lang,'projects-and-resources-in-the-archive-document-oeg-s-collaboratio')}</p><div class="about-facts">{[['research',ui(lang,'documented-research-areas')],['people',ui(lang,'directory-profiles')],['projects',ui(lang,'migrated-projects')]].map(([g,label])=><div><span>{label}</span><strong>{data[g as Group].length}</strong></div>)}</div></div><Graph lang={lang}/></div>}
-{section==='join-us'&&<div class="detail-layout"><div class="prose"><h2>{ui(lang,'your-next-question-could-start-here')}</h2><p>{ui(lang,'if-you-are-interested-in-ontology-engineering-the-semantic-web-na')}</p>{items.length>0?<EntityList lang={lang} group="join-us" items={items}/>:<div class="empty-state"><h3>{ui(lang,'no-verified-open-calls')}</h3><p>{ui(lang,'the-available-snapshot-does-not-establish-current-vacancies-conta')}</p></div>}<div style="display:flex;gap:20px;margin-top:25px;flex-wrap:wrap"><a class="button primary" href={href(lang,'contact')}>{ui(lang,'contact-the-group')}<Plus size={16}/></a><a class="text-link" href={href(lang,'research')}>{ui(lang,'explore-research')}</a></div></div><aside class="detail-aside"><h2>{ui(lang,'ways-to-get-involved')}</h2><p>{ui(lang,'doctoral-studies-research')}</p><p>{ui(lang,'bachelor-s-master-s-final-projects')}</p><p>{ui(lang,'scientific-collaboration')}</p><p>{ui(lang,'open-source-open-data')}</p></aside></div>}
-{section==='contact'&&<div class="contact-layout"><div><h2>{ui(lang,'visit-us-in-madrid')}</h2><address class="contact-address"><strong>{site.name}</strong><br/>{site.university}<br/>{site.address}<br/>{site.street}<br/>{ui(lang,'spain')}</address><a class="contact-map" href="https://www.openstreetmap.org/search?query=ETSI%20Informaticos%20UPM%20Montegancedo" target="_blank" rel="noopener noreferrer"><MapPin size={34} stroke-width={1}/><span>Campus de Montegancedo</span><span class="text-link">{ui(lang,'view-location-on-map')} <ExternalLink size={13}/></span></a><div class="detail-section"><h2>{ui(lang,'academic-contacts')}</h2><p>{ui(lang,'browse-the-team-s-official-profiles-to-find-the-appropriate-perso')}</p><a class="text-link" style="margin-top:15px" href={href(lang,'people')}>{ui(lang,'team-directory')}<Plus size={14}/></a></div></div><div><h2>{ui(lang,'write-to-us')}</h2><form class="contact-form" data-contact-form data-endpoint={contact.enabled?contact.endpoint:''} data-timeout={contact.timeout}><div class="form-row"><label>{ui(lang,'name')} *<input name="name" autocomplete="name" required maxlength="120"/></label><label>{ui(lang,'email')} *<input name="email" type="email" autocomplete="email" required maxlength="254"/></label></div><label>{ui(lang,'organisation')}<input name="organisation" autocomplete="organization" maxlength="180"/></label><div class="form-row"><label>{ui(lang,'subject')} *<input name="subject" required maxlength="200"/></label><label>{ui(lang,'enquiry-type')}<select name="type"><option value="research">{ui(lang,'research')}</option><option value="study">{ui(lang,'studies-opportunities')}</option><option value="collaboration">{ui(lang,'collaboration')}</option><option value="other">{ui(lang,'other')}</option></select></label></div><label>{ui(lang,'message')} *<textarea name="message" required minlength="20" maxlength="5000"></textarea></label><label class="honeypot" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"/></label><label class="consent"><input type="checkbox" name="consent" required/><span>{ui(lang,'i-have-read-the')} <a class="text-link" href={href(lang,'privacy')}>{ui(lang,'privacy-information')}</a> {ui(lang,'and-agree-to-the-processing-of-my-data-to-respond-to-this-enquiry')}</span></label><button class="button primary" type="submit" disabled={!contact.enabled}>{ui(lang,'send-message')}<Plus size={16}/></button><p role="status" data-contact-status aria-live="polite"></p>{!contact.enabled&&<p class="source-note">{ui(lang,'form-submission-is-not-enabled-yet-use-the-team-s-official-profil')}</p>}</form></div></div>}
-{section==='search'&&<><div class="search-page-controls"><label class="filter-input"><Search size={20}/><input type="search" data-full-search placeholder={ui(lang,'what-are-you-looking-for')} aria-label={ui(lang,'search-oeg')}/></label><select data-search-type aria-label={ui(lang,'content-type')}><option value="">{ui(lang,'all-content')}</option>{groups.map(g=><option value={g}>{labels[g][lang]}</option>)}</select></div><div data-full-results aria-live="polite"></div></>}
-{section==='privacy'&&<div class="prose"><h2>{ui(lang,'local-preferences')}</h2><p>{page.description[lang]}</p><h2>{ui(lang,'contact-form')}</h2><p>{ui(lang,'submission-is-disabled-until-the-group-configures-a-receiving-ser')}</p><h2>{ui(lang,'external-links')}</h2><p>{ui(lang,'links-to-profiles-repositories-maps-and-institutional-pages-open-')}</p></div>}
-</div></Layout>
+
+<Layout
+  lang={lang}
+  title={page.title[lang]}
+  description={page.description[lang]}
+  section={section}
+>
+  <section
+    class:list={[
+      'page-hero',
+      'section-page-hero',
+      { 'has-entry-image': !!entryImage },
+    ]}
+  >
+    <div class="container">
+      <div class="breadcrumb">
+        <a href={href(lang, '')}>{ui(lang, 'home')}</a>
+        <span>/</span>
+        <span>
+          {isGroup
+            ? labels[group][lang]
+            : section === 'about'
+              ? ui(lang, 'about')
+              : section === 'contact'
+                ? ui(lang, 'contact')
+                : section === 'search'
+                  ? ui(lang, 'search')
+                  : ui(lang, 'privacy')}
+        </span>
+      </div>
+      <div class="section-hero-grid">
+        <div>
+          <p class="eyebrow">ONTOLOGY ENGINEERING GROUP · UPM</p>
+          <h1>{page.title[lang]}</h1>
+          <p class="page-description">{page.description[lang]}</p>
+        </div>
+        {entryImage && (
+          <figure class="section-hero-photo">
+            <img
+              src={entryImage.src}
+              alt={entryImage.alt[lang]}
+              width="650"
+              height="500"
+            />
+            <figcaption>{entryImage.credit}</figcaption>
+          </figure>
+        )}
+        {section === 'publications' && (
+          <div class="publication-hero-art" aria-hidden="true">
+            <div class="paper-art-sheet">
+              <span>OEG / SCIENTIFIC OUTPUT</span>
+              <BookOpen size={45} stroke-width={1} />
+              <i></i>
+              <i></i>
+              <i></i>
+              <div class="paper-art-network">
+                <svg viewBox="0 0 220 130">
+                  <g fill="none" stroke="currentColor">
+                    <path d="M30 65L90 25L175 46L135 105L30 65L175 46M90 25L135 105" />
+                  </g>
+                  <g fill="var(--accent)">
+                    <circle cx="30" cy="65" r="5" />
+                    <circle cx="90" cy="25" r="5" />
+                    <circle cx="175" cy="46" r="5" />
+                    <circle cx="135" cy="105" r="5" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+          </div>
+        )}
+      </div>
+    </div>
+  </section>
+  <div
+    class:list={[
+      'container',
+      'page-content',
+      {
+        'directory-page': section === 'people',
+        'publication-page': section === 'publications',
+      },
+    ]}
+  >
+    {isGroup && group !== 'join-us' && (
+      <>
+        {group === 'research' && (
+          <div class="research-directory-intro">
+            <p>
+              {ui(
+                lang,
+                'from-the-foundations-of-ontologies-to-applications-that-connect-d',
+              )}
+            </p>
+            <div>
+              <a class="button outline" href={href(lang, 'projects')}>
+                {ui(lang, 'projects')}
+                <Plus size={16} />
+              </a>
+              <a class="button outline" href={href(lang, 'resources')}>
+                {ui(lang, 'resources')}
+                <Plus size={16} />
+              </a>
+            </div>
+          </div>
+        )}
+        <Filters items={items} group={group} lang={lang} />
+        {group === 'people' ? (
+          <PeopleDirectory items={items} lang={lang} />
+        ) : (
+          <EntityList
+            lang={lang}
+            group={group}
+            items={
+              group === 'publications'
+                ? items.slice().sort((a, b) => (b.year || 0) - (a.year || 0))
+                : items
+            }
+            filter
+          />
+        )}
+      </>
+    )}
+    {section === 'about' && <About lang={lang} />}
+    {section === 'join-us' && (
+      <>
+        <div class="join-introduction">
+          <div>
+            <p class="eyebrow">{ui(lang, 'your-next-step')}</p>
+            <h2>{ui(lang, 'there-is-a-place-for-your-curiosity-here')}</h2>
+            <p>
+              {ui(
+                lang,
+                'research-moves-forward-through-new-questions-different-perspectiv',
+              )}
+            </p>
+          </div>
+          {media.gallery?.find((m) => m.src.includes('science-community')) && (
+            <img
+              src={
+                media.gallery.find((m) => m.src.includes('science-community'))!
+                  .src
+              }
+              alt={ui(lang, 'oeg-science-outreach-activity')}
+              width="800"
+              height="600"
+            />
+          )}
+        </div>
+        <div class="join-pathways">
+          {[
+            {
+              icon: GraduationCap,
+              title: { en: 'Doctoral research', es: 'Investigación doctoral' },
+              text: {
+                en: 'Explore a research question in depth and develop your scientific career in knowledge engineering.',
+                es: 'Explora una pregunta de investigación en profundidad y desarrolla tu trayectoria científica en ingeniería del conocimiento.',
+              },
+            },
+            {
+              icon: BookOpen,
+              title: {
+                en: 'Final degree projects',
+                es: 'Trabajos de fin de estudios',
+              },
+              text: {
+                en: 'Connect your bachelor’s or master’s project with the group’s research topics and technological challenges.',
+                es: 'Conecta tu TFG o TFM con los temas de investigación y los retos tecnológicos del grupo.',
+              },
+            },
+            {
+              icon: Globe,
+              title: {
+                en: 'Scientific collaboration',
+                es: 'Colaboración científica',
+              },
+              text: {
+                en: 'Share a research interest, explore joint work or discuss how semantic technologies could support your project.',
+                es: 'Comparte una línea de interés, explora trabajo conjunto o consulta cómo aplicar tecnologías semánticas a tu proyecto.',
+              },
+            },
+            {
+              icon: CodeXml,
+              title: { en: 'Build in the open', es: 'Desarrollar en abierto' },
+              text: {
+                en: 'Discover our software and datasets. Documentation, feedback and contributions are part of open research.',
+                es: 'Descubre nuestro software y nuestros datos. La documentación, las propuestas y las contribuciones forman parte de una investigación abierta.',
+              },
+            },
+          ].map(({ icon: Icon, title, text }) => (
+            <article>
+              <Icon size={28} stroke-width={1.4} />
+              <h3>{title[lang]}</h3>
+              <p>{text[lang]}</p>
+              <a class="small-button" href={href(lang, 'contact')}>
+                {ui(lang, 'let-s-talk')}
+                <Plus size={16} />
+              </a>
+            </article>
+          ))}
+        </div>
+        {items.length > 0 && (
+          <section class="detail-section">
+            <h2>{ui(lang, 'opportunities')}</h2>
+            <EntityList lang={lang} group="join-us" items={items} />
+          </section>
+        )}
+        <div class="join-callout">
+          <h2>{ui(lang, 'start-with-a-good-conversation')}</h2>
+          <a class="button primary" href={href(lang, 'people')}>
+            {ui(lang, 'find-your-team')}
+            <Plus size={18} />
+          </a>
+        </div>
+      </>
+    )}
+    {section === 'contact' && (
+      <div class="contact-layout">
+        <div>
+          <p class="eyebrow">{ui(lang, 'where-to-find-us')}</p>
+          <h2>{ui(lang, 'visit-us-in-madrid')}</h2>
+          {media.about && (
+            <figure class="contact-campus">
+              <img
+                src={media.about.src}
+                alt={media.about.alt[lang]}
+                width="1000"
+                height="650"
+              />
+              <figcaption>
+                {media.about.credit} ·{' '}
+                <a
+                  href={media.about.licenseUrl || media.about.source}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {media.about.license}
+                </a>
+              </figcaption>
+            </figure>
+          )}
+          <address class="contact-address">
+            <strong>{site.name}</strong>
+            <br />
+            {site.university}
+            <br />
+            {site.address}
+            <br />
+            {site.street}
+            <br />
+            {ui(lang, 'spain')}
+          </address>
+          <a
+            class="button outline"
+            href="https://www.openstreetmap.org/search?query=ETSI%20Informaticos%20UPM%20Montegancedo"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <MapPin size={19} />
+            {ui(lang, 'view-location-on-map')}
+            <ExternalLink size={15} />
+          </a>
+        </div>
+        <div>
+          <p class="eyebrow">{ui(lang, 'conversations-that-connect')}</p>
+          <h2>{ui(lang, 'find-your-connection')}</h2>
+          <p class="contact-intro">
+            {ui(
+              lang,
+              'a-research-question-a-collaboration-proposal-or-an-academic-inter',
+            )}
+          </p>
+          <div class="contact-options">
+            <a href={href(lang, 'people')}>
+              <GraduationCap size={24} />
+              <span>
+                <strong>{ui(lang, 'academic-directory')}</strong>
+                <small>
+                  {ui(lang, 'profiles-research-areas-and-contact-details')}
+                </small>
+              </span>
+              <Plus size={20} />
+            </a>
+            <a href={href(lang, 'research')}>
+              <Globe size={24} />
+              <span>
+                <strong>{ui(lang, 'research-collaboration')}</strong>
+                <small>{ui(lang, 'discover-our-research-areas')}</small>
+              </span>
+              <Plus size={20} />
+            </a>
+            <a href={site.github} target="_blank" rel="noopener noreferrer">
+              <CodeXml size={24} />
+              <span>
+                <strong>{ui(lang, 'open-source-open-data')}</strong>
+                <small>GitHub · oeg-upm</small>
+              </span>
+              <Plus size={20} />
+            </a>
+          </div>
+          {contact.enabled && (
+            <form
+              class="contact-form"
+              data-contact-form
+              data-endpoint={contact.endpoint}
+              data-timeout={contact.timeout}
+            >
+              <h3>{ui(lang, 'write-to-us')}</h3>
+              <div class="form-row">
+                <label>
+                  {ui(lang, 'name')} *
+                  <input
+                    name="name"
+                    autocomplete="name"
+                    required
+                    maxlength="120"
+                  />
+                </label>
+                <label>
+                  {ui(lang, 'email')} *
+                  <input
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    required
+                    maxlength="254"
+                  />
+                </label>
+              </div>
+              <label>
+                {ui(lang, 'organisation')}
+                <input
+                  name="organisation"
+                  autocomplete="organization"
+                  maxlength="180"
+                />
+              </label>
+              <label>
+                {ui(lang, 'subject')} *
+                <input name="subject" required maxlength="200" />
+              </label>
+              <label>
+                {ui(lang, 'message')} *
+                <textarea
+                  name="message"
+                  required
+                  minlength="20"
+                  maxlength="5000"
+                ></textarea>
+              </label>
+              <label class="honeypot" aria-hidden="true">
+                Website
+                <input name="website" tabindex="-1" autocomplete="off" />
+              </label>
+              <label class="consent">
+                <input type="checkbox" name="consent" required />
+                <span>
+                  {ui(lang, 'i-have-read-the')}{' '}
+                  <a href={href(lang, 'privacy')}>
+                    {ui(lang, 'privacy-information')}
+                  </a>
+                </span>
+              </label>
+              <button class="button primary" type="submit">
+                {ui(lang, 'send-message')}
+                <Plus size={16} />
+              </button>
+              <p role="status" data-contact-status aria-live="polite"></p>
+            </form>
+          )}
+        </div>
+      </div>
+    )}
+    {section === 'search' && (
+      <>
+        <div class="search-page-controls">
+          <label class="filter-input">
+            <Search size={20} />
+            <input
+              type="search"
+              data-full-search
+              placeholder={ui(lang, 'what-are-you-looking-for')}
+              aria-label={ui(lang, 'search-oeg')}
+            />
+          </label>
+          <select data-search-type aria-label={ui(lang, 'content-type')}>
+            <option value="">{ui(lang, 'all-content')}</option>
+            {groups.map((g) => (
+              <option value={g}>{labels[g][lang]}</option>
+            ))}
+          </select>
+        </div>
+        <div data-full-results aria-live="polite"></div>
+      </>
+    )}
+    {section === 'privacy' && (
+      <div class="prose">
+        <h2>{ui(lang, 'local-preferences')}</h2>
+        <p>{page.description[lang]}</p>
+        <h2>{ui(lang, 'external-links')}</h2>
+        <p>
+          {ui(
+            lang,
+            'links-to-profiles-repositories-maps-and-institutional-pages-open-',
+          )}
+        </p>
+      </div>
+    )}
+  </div>
+</Layout>

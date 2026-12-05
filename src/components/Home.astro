@@ -1,17 +1,416 @@
 ---
-import {ui} from '../lib/i18n';
-import {tags,featured,data,pageData,site,href,type Lang} from '../lib/content';
+import { ui } from '../lib/i18n';
+import {
+  tags,
+  featured,
+  data,
+  pageData,
+  site,
+  href,
+  type Lang,
+} from '../lib/content';
 import Graph from './Graph.astro';
+import { media } from '../lib/editorial';
 import EntityList from './EntityList.astro';
-import {Plus,ExternalLink} from '@lucide/astro';
-const {lang}=Astro.props as {lang:Lang};const es=lang==='es';
+import { Plus, ExternalLink } from '@lucide/astro';
+const { lang } = Astro.props as { lang: Lang };
+const es = lang === 'es';
 ---
-<section class="home-hero"><div class="container hero-grid"><div class="hero-copy"><div class="eyebrow"><span class="eyebrow-line"></span>{ui(lang,'ontology-engineering-group')}</div><h1>{es?<>Conectamos datos.<br/>Construimos<br/><em>conocimiento.</em></>:<>Connecting data.<br/>Advancing<br/><em>knowledge.</em></>}</h1><p>{pageData.home!.description[lang]} {ui(lang,'a-research-group-at-universidad-polit-cnica-de-madrid')}</p><div class="hero-actions"><a class="button primary" href={href(lang,'research')}>{ui(lang,'explore-our-research')}<Plus size={17}/></a><a class="text-link" href={href(lang,'about')}>{ui(lang,'meet-oeg')}</a></div><div class="hero-affiliation"><img src="/branding/upm.jpg" alt="UPM" width="58" height="50"/><span>{site.university}<small>{ui(lang,'department-of-artificial-intelligence')}</small></span></div></div><div class="hero-visual"><Graph lang={lang}/><p class="visual-caption">{ui(lang,'people-ideas-and-technologies-everything-is-connected')}</p></div></div></section>
-<div class="research-strip"><div class="container"><span>{ui(lang,'our-field-of-work')}</span><div><span>Ontologies</span><span>Knowledge Graphs</span><span>Semantic Web</span><span>Open Science</span></div></div></div>
-<section class="section research-section container" id="research"><div class="section-heading"><div><p class="eyebrow">{ui(lang,'research-areas')}</p><h2>{es?<>Distintas perspectivas.<br/>Un conocimiento compartido.</>:<>Different perspectives.<br/>Shared understanding.</>}</h2></div><p class="section-intro">{ui(lang,'we-investigate-how-to-represent-connect-and-use-knowledge-to-addr')}</p></div><div class="research-explorer" data-research-explorer><div class="research-tabs" role="tablist" aria-label={ui(lang,'research-areas-2')}>{featured('research').map((r,i)=><button id={`tab-${r.id}`} role="tab" aria-selected={i===0?'true':'false'} aria-controls={`panel-${r.id}`} tabindex={i===0?0:-1} data-research-tab={r.id}><span>{r.title[lang]}</span><Plus size={17}/></button>)}</div><div class="research-panels">{featured('research').map((r,i)=><div id={`panel-${r.id}`} role="tabpanel" aria-labelledby={`tab-${r.id}`} hidden={i!==0} data-research-panel={r.id}><div class:list={['area-illustration','area-'+i]} aria-hidden="true"><svg viewBox="0 0 500 170"><g fill="none" stroke="currentColor" stroke-width="1">{Array.from({length:7},(_,j)=><><ellipse cx={250} cy={85} rx={45+j*23} ry={60} transform={`rotate(${j*22+i*12} 250 85)`}/><path d={`M${60+j*62} 20L250 85L${440-j*40} 150`}/></>)}</g><g fill="var(--accent)"><circle cx="250" cy="85" r="9"/><circle cx="105" cy="85" r="4"/><circle cx="394" cy="85" r="4"/></g></svg><span>{tags(r,lang)[0]} / {tags(r,lang)[1]}</span></div><div class="area-panel-copy"><p class="eyebrow">{tags(r,lang).join(' · ')}</p><h3>{r.title[lang]}</h3><p>{r.description[lang]}</p><a class="text-link" href={href(lang,'research',r.slug)}>{ui(lang,'discover-this-area')} <Plus size={16}/></a></div></div>)}</div></div><div class="section-foot"><span>{ui(lang,'research-becomes-meaningful-when-it-is-shared')}</span><a class="text-link" href={href(lang,'resources')}>{ui(lang,'explore-software-resources')} <ExternalLink size={14}/></a></div></section>
-<section class="projects-section section"><div class="container"><div class="section-heading"><div><p class="eyebrow">{ui(lang,'from-ideas-to-practice')}</p><h2>{ui(lang,'research-through-collaboration')}</h2></div><a class="text-link" href={href(lang,'projects')}>{ui(lang,'project-archive')} <Plus size={16}/></a></div><EntityList group="projects" items={featured('projects').slice(0,3)} lang={lang} compact/></div></section>
-<section class="section container publications-section"><div class="section-heading"><div><p class="eyebrow">{ui(lang,'scientific-output')}</p><h2>{ui(lang,'ideas-that-move-the-field-forward')}</h2></div><a class="text-link" href={href(lang,'publications')}>{ui(lang,'browse-publications')} <Plus size={16}/></a></div><EntityList group="publications" items={data.publications.slice().sort((a,b)=>(b.year||0)-(a.year||0)).slice(0,3)} lang={lang} compact/><p class="archive-caption">{ui(lang,'selected-bibliographic-records-from-the-official-website')}</p></section>
-<section class="resource-band"><div class="container resource-feature"><div><p class="eyebrow">{ui(lang,'open-resources')}</p><h2>{ui(lang,'research-you-can-put-to-work')}</h2><p>{ui(lang,'tools-software-and-data-that-bring-knowledge-into-practice')}</p><a class="text-link" href={href(lang,'resources')}>{ui(lang,'all-resources')}<Plus size={16}/></a></div><div class="resource-rows">{featured('resources').slice(0,3).map(e=><a href={href(lang,'resources',e.slug)}><span class="resource-row-logo">{e.photo&&<img src={e.photo} alt="" width="80" height="50" loading="lazy"/>}</span><span><strong>{e.title[lang]}</strong><small>{e.description[lang]}</small></span><Plus size={17}/></a>)}</div></div></section>
-<section class="people-band"><div class="container people-band-inner"><div class="portrait-stack">{data.people.filter(p=>p.photo).slice(0,4).map(p=><a href={href(lang,'people',p.slug)}><img src={p.photo!} alt={p.title[lang]} width="82" height="96" loading="lazy"/></a>)}</div><div><p class="eyebrow">{ui(lang,'our-people')}</p><h2>{ui(lang,'knowledge-starts-with-people')}</h2></div><a class="button outline" href={href(lang,'people')}>{ui(lang,'meet-the-team')}<Plus size={17}/></a></div></section>
-{data.blog.length>0&&<section class="section container"><div class="section-heading"><div><p class="eyebrow">{ui(lang,'inside-oeg')}</p><h2>{ui(lang,'from-the-group')}</h2></div><a class="text-link" href={href(lang,'blog')}>{ui(lang,'all-news')}<Plus size={16}/></a></div><EntityList group="blog" items={data.blog.slice(0,3)} lang={lang}/></section>}
-<section class="join-section"><div class="container"><p class="eyebrow">{ui(lang,'let-s-build-what-comes-next')}</p><h2>{es?<>Las buenas preguntas<br/>merecen <em>hacer conexiones.</em></>:<>Good questions<br/>deserve <em>great connections.</em></>}</h2><div><p>{ui(lang,'interested-in-researching-learning-or-collaborating-with-us-we-d-')}</p><a class="button light" href={href(lang,'join-us')}>{ui(lang,'join-oeg')}<Plus size={17}/></a><a class="join-contact" href={href(lang,'contact')}>{ui(lang,'get-in-touch')}</a></div></div></section>
+
+<section class="home-hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <div class="eyebrow">
+        <span class="eyebrow-line"></span>
+        {ui(lang, 'ontology-engineering-group')}
+      </div>
+      <h1>
+        {es ? (
+          <>
+            Conectamos datos.
+            <br />
+            Construimos
+            <br />
+            <em>conocimiento.</em>
+          </>
+        ) : (
+          <>
+            Connecting data.
+            <br />
+            Advancing
+            <br />
+            <em>knowledge.</em>
+          </>
+        )}
+      </h1>
+      <p>
+        {pageData.home!.description[lang]}{' '}
+        {ui(lang, 'a-research-group-at-universidad-polit-cnica-de-madrid')}
+      </p>
+      <div class="hero-actions">
+        <a class="button primary" href={href(lang, 'research')}>
+          {ui(lang, 'explore-our-research')}
+          <Plus size={17} />
+        </a>
+        <a class="text-link" href={href(lang, 'about')}>
+          {ui(lang, 'meet-oeg')}
+        </a>
+      </div>
+      <div class="hero-affiliation">
+        <img src="/branding/upm.jpg" alt="UPM" width="58" height="50" />
+        <span>
+          {site.university}
+          <small>{ui(lang, 'department-of-artificial-intelligence')}</small>
+        </span>
+      </div>
+    </div>
+    <div class="hero-visual editorial-hero-visual">
+      {media.home && (
+        <figure class="hero-photo">
+          <img
+            src={media.home.src}
+            alt={media.home.alt[lang]}
+            width="1300"
+            height="1150"
+            fetchpriority="high"
+            style={`object-position:${media.home.position || 'center'}`}
+          />
+          <div class="hero-photo-caption">
+            <span>OEG / UPM</span>
+            <strong>{ui(lang, 'research-is-built-together')}</strong>
+            <small>Campus de Montegancedo</small>
+          </div>
+          <figcaption>
+            {media.home.credit} ·{' '}
+            <a
+              href={media.home.licenseUrl || media.home.source}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {media.home.license}
+            </a>
+          </figcaption>
+        </figure>
+      )}
+      <div class="hero-research-tag">
+        <span class="tag-symbol">
+          <svg viewBox="0 0 70 70" aria-hidden="true">
+            <path
+              d="M16 19L50 34L22 54M16 19L22 54"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+            />
+            <g fill="var(--accent)">
+              <circle cx="16" cy="19" r="5" />
+              <circle cx="50" cy="34" r="5" />
+              <circle cx="22" cy="54" r="5" />
+            </g>
+          </svg>
+        </span>
+        <span>
+          {ui(lang, 'shared-knowledge')}
+          <small>{ui(lang, 'connections-that-move-research-forward')}</small>
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="research-strip">
+  <div class="container">
+    <span>{ui(lang, 'our-field-of-work')}</span>
+    <div>
+      <span>Ontologies</span>
+      <span>Knowledge Graphs</span>
+      <span>Semantic Web</span>
+      <span>Open Science</span>
+    </div>
+  </div>
+</div>
+<section class="home-perspective">
+  <div class="container home-perspective-grid">
+    <div>
+      <p class="eyebrow">{ui(lang, 'knowledge-engineering')}</p>
+      <h2>
+        {es ? (
+          <>
+            Los datos tienen más valor
+            <br />
+            cuando <em>se entienden.</em>
+          </>
+        ) : (
+          <>
+            Data becomes more valuable
+            <br />
+            when it <em>makes sense.</em>
+          </>
+        )}
+      </h2>
+      <p>
+        {ui(
+          lang,
+          'adding-context-creating-connections-and-making-knowledge-easier-t',
+        )}
+      </p>
+      <div class="perspective-links">
+        <a class="button outline" href={href(lang, 'about')}>
+          {ui(lang, 'discover-the-group')}
+          <Plus size={17} />
+        </a>
+        <span>
+          ETSI Informáticos
+          <br />
+          Universidad Politécnica de Madrid
+        </span>
+      </div>
+    </div>
+    <div class="perspective-graph">
+      <Graph lang={lang} />
+    </div>
+  </div>
+</section>
+<section class="section research-section container" id="research">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">{ui(lang, 'research-areas')}</p>
+      <h2>
+        {es ? (
+          <>
+            Distintas perspectivas.
+            <br />
+            Un conocimiento compartido.
+          </>
+        ) : (
+          <>
+            Different perspectives.
+            <br />
+            Shared understanding.
+          </>
+        )}
+      </h2>
+    </div>
+    <p class="section-intro">
+      {ui(
+        lang,
+        'we-investigate-how-to-represent-connect-and-use-knowledge-to-addr',
+      )}
+    </p>
+  </div>
+  <div class="research-explorer" data-research-explorer>
+    <div
+      class="research-tabs"
+      role="tablist"
+      aria-label={ui(lang, 'research-areas-2')}
+    >
+      {featured('research').map((r, i) => (
+        <button
+          id={`tab-${r.id}`}
+          role="tab"
+          aria-selected={i === 0 ? 'true' : 'false'}
+          aria-controls={`panel-${r.id}`}
+          tabindex={i === 0 ? 0 : -1}
+          data-research-tab={r.id}
+        >
+          <span>{r.title[lang]}</span>
+          <Plus size={17} />
+        </button>
+      ))}
+    </div>
+    <div class="research-panels">
+      {featured('research').map((r, i) => (
+        <div
+          id={`panel-${r.id}`}
+          role="tabpanel"
+          aria-labelledby={`tab-${r.id}`}
+          hidden={i !== 0}
+          data-research-panel={r.id}
+        >
+          <div class="area-illustration research-panel-photo">
+            {media.research?.[r.id] && (
+              <img
+                src={media.research[r.id]!.src}
+                alt={media.research[r.id]!.alt[lang]}
+                width="1000"
+                height="600"
+                loading="lazy"
+              />
+            )}
+            <span>
+              {tags(r, lang)[0]} / {tags(r, lang)[1]}
+            </span>
+          </div>
+          <div class="area-panel-copy">
+            <p class="eyebrow">{tags(r, lang).join(' · ')}</p>
+            <h3>{r.title[lang]}</h3>
+            <p>{r.description[lang]}</p>
+            <a class="text-link" href={href(lang, 'research', r.slug)}>
+              {ui(lang, 'discover-this-area')} <Plus size={16} />
+            </a>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+  <div class="section-foot">
+    <span>{ui(lang, 'research-becomes-meaningful-when-it-is-shared')}</span>
+    <a class="text-link" href={href(lang, 'resources')}>
+      {ui(lang, 'explore-software-resources')} <ExternalLink size={14} />
+    </a>
+  </div>
+</section>
+<section class="projects-section section">
+  <div class="container">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">{ui(lang, 'from-ideas-to-practice')}</p>
+        <h2>{ui(lang, 'research-through-collaboration')}</h2>
+      </div>
+      <a class="text-link" href={href(lang, 'projects')}>
+        {ui(lang, 'project-archive')} <Plus size={16} />
+      </a>
+    </div>
+    <EntityList
+      group="projects"
+      items={featured('projects').slice(0, 3)}
+      lang={lang}
+      compact
+    />
+  </div>
+</section>
+<section class="section container publications-section">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">{ui(lang, 'scientific-output')}</p>
+      <h2>{ui(lang, 'ideas-that-move-the-field-forward')}</h2>
+    </div>
+    <a class="text-link" href={href(lang, 'publications')}>
+      {ui(lang, 'browse-publications')} <Plus size={16} />
+    </a>
+  </div>
+  <EntityList
+    group="publications"
+    items={data.publications
+      .slice()
+      .sort((a, b) => (b.year || 0) - (a.year || 0))
+      .slice(0, 3)}
+    lang={lang}
+    compact
+  />
+</section>
+<section class="resource-band">
+  <div class="container resource-feature">
+    <div>
+      <p class="eyebrow">{ui(lang, 'open-resources')}</p>
+      <h2>{ui(lang, 'research-you-can-put-to-work')}</h2>
+      <p>
+        {ui(lang, 'tools-software-and-data-that-bring-knowledge-into-practice')}
+      </p>
+      <a class="text-link" href={href(lang, 'resources')}>
+        {ui(lang, 'all-resources')}
+        <Plus size={16} />
+      </a>
+    </div>
+    <div class="resource-rows">
+      {featured('resources')
+        .slice(0, 3)
+        .map((e) => (
+          <a href={href(lang, 'resources', e.slug)}>
+            <span class="resource-row-logo">
+              {e.photo && (
+                <img
+                  src={e.photo}
+                  alt=""
+                  width="80"
+                  height="50"
+                  loading="lazy"
+                />
+              )}
+            </span>
+            <span>
+              <strong>{e.title[lang]}</strong>
+              <small>{e.description[lang]}</small>
+            </span>
+            <Plus size={17} />
+          </a>
+        ))}
+    </div>
+  </div>
+</section>
+<section class="people-band">
+  <div class="container people-band-inner">
+    <div class="portrait-stack">
+      {data.people
+        .filter((p) => p.photo)
+        .slice(0, 4)
+        .map((p) => (
+          <a href={href(lang, 'people', p.slug)}>
+            <img
+              src={p.photo!}
+              alt={p.title[lang]}
+              width="82"
+              height="96"
+              loading="lazy"
+            />
+          </a>
+        ))}
+    </div>
+    <div>
+      <p class="eyebrow">{ui(lang, 'our-people')}</p>
+      <h2>{ui(lang, 'knowledge-starts-with-people')}</h2>
+    </div>
+    <a class="button outline" href={href(lang, 'people')}>
+      {ui(lang, 'meet-the-team')}
+      <Plus size={17} />
+    </a>
+  </div>
+</section>
+{data.blog.length > 0 && (
+  <section class="section container">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">{ui(lang, 'inside-oeg')}</p>
+        <h2>{ui(lang, 'from-the-group')}</h2>
+      </div>
+      <a class="text-link" href={href(lang, 'blog')}>
+        {ui(lang, 'all-news')}
+        <Plus size={16} />
+      </a>
+    </div>
+    <EntityList group="blog" items={data.blog.slice(0, 3)} lang={lang} />
+  </section>
+)}
+<section class="join-section">
+  <div class="container">
+    <p class="eyebrow">{ui(lang, 'let-s-build-what-comes-next')}</p>
+    <h2>
+      {es ? (
+        <>
+          Las buenas preguntas
+          <br />
+          merecen <em>hacer conexiones.</em>
+        </>
+      ) : (
+        <>
+          Good questions
+          <br />
+          deserve <em>great connections.</em>
+        </>
+      )}
+    </h2>
+    <div>
+      <p>
+        {ui(
+          lang,
+          'interested-in-researching-learning-or-collaborating-with-us-we-d-',
+        )}
+      </p>
+      <a class="button light" href={href(lang, 'join-us')}>
+        {ui(lang, 'join-oeg')}
+        <Plus size={17} />
+      </a>
+      <a class="join-contact" href={href(lang, 'contact')}>
+        {ui(lang, 'get-in-touch')}
+      </a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,39 @@
+---
+import { href, type Entity, type Group, type Lang } from '../lib/content';
+import { Plus, UserRound, Network } from '@lucide/astro';
+const { items, group, lang } = Astro.props as {
+  items: Entity[];
+  group: Group;
+  lang: Lang;
+};
+---
+
+<div class:list={['related-entities', `related-${group}`]}>
+  {items.map((e) => (
+    <a href={href(lang, group, e.slug)}>
+      <span
+        class:list={[
+          'related-thumbnail',
+          { 'related-portrait': group === 'people' },
+        ]}
+      >
+        {e.photo ? (
+          <img src={e.photo} alt="" loading="lazy" width="90" height="90" />
+        ) : group === 'people' ? (
+          <UserRound size={25} />
+        ) : (
+          <Network size={26} />
+        )}
+      </span>
+      <span class="related-copy">
+        <strong>{e.title[lang]}</strong>
+        <small>
+          {group === 'people'
+            ? e.roles?.map((r) => r[lang]).join(' · ')
+            : e.description[lang]}
+        </small>
+      </span>
+      <Plus size={17} />
+    </a>
+  ))}
+</div>
