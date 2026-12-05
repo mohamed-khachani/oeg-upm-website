@@ -1,0 +1,68 @@
+---
+import { Code } from 'astro:components';
+import { CodeXml, Copy, ExternalLink } from '@lucide/astro';
+import { ui } from '../../lib/i18n';
+import type { Lang } from '../../lib/content';
+interface Props {
+  code: string;
+  repository: string;
+  file: string;
+  commit: string;
+  lang: Lang;
+  attribution: string;
+}
+const { code, repository, file, commit, lang, attribution } = Astro.props;
+if (!/^[\w.-]+\/[\w.-]+$/.test(repository) || !/^[a-f0-9]{40}$/.test(commit))
+  throw new Error(
+    'GitHub embeds require an explicit repository and pinned commit',
+  );
+const source = `https://github.com/${repository}/blob/${commit}/${file}`;
+---
+
+<figure class="github-code" data-github-embed>
+  <div class="github-code-header">
+    <CodeXml size={21} />
+    <div>
+      <strong>{repository}</strong>
+      <span>{file}</span>
+    </div>
+    <a
+      href={source}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={ui(lang, 'view-on-github')}
+    >
+      <ExternalLink size={17} /> GitHub
+    </a>
+  </div>
+  <div class="github-code-tools">
+    <span>Python</span>
+    <button
+      class="small-button"
+      type="button"
+      data-copy={code}
+      data-done={ui(lang, 'copied')}
+    >
+      <Copy size={15} />
+      {ui(lang, 'copy-code')}
+    </button>
+  </div>
+  <Code code={code} lang="python" theme="github-dark" />
+  <figcaption>
+    <span>{attribution}</span>
+    <span>
+      {ui(lang, 'revision')}{' '}
+      <a href={source} target="_blank" rel="noopener noreferrer">
+        {commit.slice(0, 7)}
+      </a>{' '}
+      ·{' '}
+      <a
+        href={`https://github.com/${repository}/blob/${commit}/LICENSE`}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Apache-2.0
+      </a>
+    </span>
+  </figcaption>
+</figure>

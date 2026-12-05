@@ -1,5 +1,6 @@
 ---
 import { href, type Entity, type Group, type Lang } from '../lib/content';
+import { researchImage } from '../lib/editorial';
 import { Plus, UserRound, Network } from '@lucide/astro';
 const { items, group, lang } = Astro.props as {
   items: Entity[];
@@ -9,46 +10,57 @@ const { items, group, lang } = Astro.props as {
 ---
 
 <div class:list={['related-entities', `related-${group}`]}>
-  {items.map((e) => (
-    <a href={href(lang, group, e.slug)}>
-      <span
-        class:list={[
-          'related-thumbnail',
-          { 'related-portrait': group === 'people' },
-        ]}
-      >
-        {e.photo ? (
-          <img
-            src={e.photo}
-            alt=""
-            loading="lazy"
-            width="90"
-            height="90"
-            transition:name={
-              group === 'people'
-                ? `person-photo-${e.id}`
-                : group === 'resources'
-                  ? `resource-image-${e.id}`
-                  : group === 'projects'
-                    ? `project-image-${e.id}`
-                    : undefined
-            }
-          />
-        ) : group === 'people' ? (
-          <UserRound size={25} />
-        ) : (
-          <Network size={26} />
-        )}
-      </span>
-      <span class="related-copy">
-        <strong>{e.title[lang]}</strong>
-        <small>
-          {group === 'people'
-            ? e.roles?.map((r) => r[lang]).join(' · ')
-            : e.description[lang]}
-        </small>
-      </span>
-      <Plus size={17} />
-    </a>
-  ))}
+  {items.map((e) => {
+    const areaImage = group === 'research' ? researchImage(e.id) : undefined;
+    const image = areaImage?.src || e.photo;
+    return (
+      <a href={href(lang, group, e.slug)}>
+        <span
+          class:list={[
+            'related-thumbnail',
+            { 'related-portrait': group === 'people' },
+          ]}
+        >
+          {image ? (
+            <img
+              src={image}
+              alt=""
+              loading="lazy"
+              width="90"
+              height="90"
+              transition:name={
+                group === 'people'
+                  ? `person-photo-${e.id}`
+                  : group === 'resources'
+                    ? `resource-image-${e.id}`
+                    : group === 'projects'
+                      ? `project-image-${e.id}`
+                      : group === 'research'
+                        ? `research-image-${e.id}`
+                        : undefined
+              }
+            />
+          ) : group === 'people' ? (
+            <UserRound size={25} />
+          ) : (
+            <Network size={26} />
+          )}
+        </span>
+        <span class="related-copy">
+          <strong>{e.title[lang]}</strong>
+          <small>
+            {group === 'people'
+              ? e.roles?.map((r) => r[lang]).join(' · ')
+              : e.description[lang]}
+          </small>
+          {areaImage?.license.startsWith('CC ') && (
+            <span class="related-image-credit">
+              {areaImage.credit} · {areaImage.license}
+            </span>
+          )}
+        </span>
+        <Plus size={17} />
+      </a>
+    );
+  })}
 </div>

@@ -1,0 +1,35 @@
+---
+import { MapPin, ExternalLink } from '@lucide/astro';
+import { ui } from '../../lib/i18n';
+import type { Lang } from '../../lib/content';
+const { title, query, caption, lang } = Astro.props as {
+  title: string;
+  query: string;
+  caption: string;
+  lang: Lang;
+};
+const encoded = encodeURIComponent(query);
+---
+
+<figure class="article-map" data-map-embed>
+  <div class="article-map-heading">
+    <MapPin size={20} />
+    <strong>{title}</strong>
+    <a
+      href={`https://www.google.com/maps/search/?api=1&query=${encoded}`}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={ui(lang, 'open-google-maps')}
+    >
+      <ExternalLink size={18} />
+    </a>
+  </div>
+  <iframe
+    src={`https://maps.google.com/maps?q=${encoded}&z=15&output=embed&hl=${lang}`}
+    title={title}
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen
+  ></iframe>
+  <figcaption>{caption}</figcaption>
+</figure>

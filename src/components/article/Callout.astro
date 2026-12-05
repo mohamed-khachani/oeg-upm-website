@@ -1,0 +1,12 @@
+---
+import { Lightbulb } from '@lucide/astro';
+const { title } = Astro.props as { title: string };
+---
+
+<aside class="article-callout">
+  <Lightbulb size={24} />
+  <div>
+    <strong>{title}</strong>
+    <slot />
+  </div>
+</aside>

@@ -256,5 +256,12 @@
   "version": "Versión",
   "technologies": "Tecnologías",
   "organization": "Organización",
-  "download": "Descargar"
+  "download": "Descargar",
+  "view-on-github": "Ver en GitHub",
+  "copy-code": "Copiar código",
+  "revision": "Revisión",
+  "open-google-maps": "Abrir en Google Maps",
+  "embedded-maps": "Mapas incrustados",
+  "embedded-map-privacy": "Los mapas incrustados cargan contenido de Google Maps al acercarte a su posición en el artículo. Se aplica la política de privacidad de Google.",
+  "google-privacy-policy": "Política de privacidad de Google"
 }

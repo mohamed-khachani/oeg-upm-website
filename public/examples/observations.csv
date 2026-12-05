@@ -1,0 +1,3 @@
+observation_id,sensor_id,temperature_c,observed_at
+obs-001,sensor-A01,21.4,2026-12-01T10:00:00Z
+obs-002,sensor-A02,19.8,2026-12-01T10:05:00Z

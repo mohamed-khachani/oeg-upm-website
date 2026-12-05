@@ -24,6 +24,8 @@ for (const { g, f, e } of records) {
     ['researchAreaIds', 'research'],
     ['personIds', 'people'],
     ['projectIds', 'projects'],
+    ['resourceIds', 'resources'],
+    ['publicationIds', 'publications'],
     ['authorIds', 'people'],
     ['mentionedPersonIds', 'people'],
   ] as const) {

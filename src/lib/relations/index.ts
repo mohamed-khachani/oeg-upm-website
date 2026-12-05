@@ -15,6 +15,8 @@ export function related(entity: Entity, group: Group) {
         entity.personIds.includes(e.id) ||
         e.personIds.includes(entity.id) ||
         entity.projectIds.includes(e.id) ||
+        entity.resourceIds?.includes(e.id) ||
+        entity.publicationIds?.includes(e.id) ||
         e.projectIds.includes(entity.id) ||
         e.authors?.some((a) => a.personId === entity.id) ||
         e.authorIds?.includes(entity.id) ||

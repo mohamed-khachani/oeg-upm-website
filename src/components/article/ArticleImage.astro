@@ -1,0 +1,36 @@
+---
+import type { EditorialImage } from '../../lib/editorial';
+import type { Lang } from '../../lib/content';
+const { image, caption, lang } = Astro.props as {
+  image: EditorialImage;
+  caption: string;
+  lang: Lang;
+};
+---
+
+<figure class="article-image">
+  <img
+    src={image.src}
+    alt={image.alt[lang]}
+    loading="lazy"
+    width="1200"
+    height="780"
+    style={`object-position:${image.position || 'center'}`}
+  />
+  <figcaption>
+    <span>{caption}</span>
+    <small>
+      <a href={image.source} target="_blank" rel="noopener noreferrer">
+        {image.credit}
+      </a>{' '}
+      ·{' '}
+      <a
+        href={image.licenseUrl || image.source}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        {image.license}
+      </a>
+    </small>
+  </figcaption>
+</figure>

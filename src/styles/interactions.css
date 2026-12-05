@@ -404,3 +404,32 @@ nav.article-contents {
   overflow-y: auto;
   scrollbar-width: thin;
 }
+
+.related-research .related-thumbnail {
+  width: 110px;
+  min-width: 110px;
+  height: 82px;
+  padding: 0;
+}
+.related-research .related-thumbnail img {
+  object-fit: cover;
+}
+.related-research .related-thumbnail img[src$='ontology-model.webp'] {
+  object-fit: contain;
+  background: #fff;
+  padding: 5px;
+}
+.related-image-credit {
+  display: block;
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 0.6875rem;
+  line-height: 1.4;
+}
+@media (max-width: 480px) {
+  .related-research .related-thumbnail {
+    width: 82px;
+    min-width: 82px;
+    height: 72px;
+  }
+}

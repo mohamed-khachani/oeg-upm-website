@@ -105,7 +105,9 @@ const cover =
             width="1100"
             height="750"
             transition:name={
-              group === 'blog' ? `blog-cover-${e.slug}` : undefined
+              group === 'blog'
+                ? `blog-cover-${e.slug}`
+                : `research-image-${e.id}`
             }
             style={`object-position:${cover.position || 'center'}`}
           />

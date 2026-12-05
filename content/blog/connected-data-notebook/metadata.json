@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "connected-data-notebook",
+  "slug": "connected-data-notebook",
+  "title": {
+    "en": "From data to a connected graph: a practical notebook",
+    "es": "De los datos a un grafo conectado: un cuaderno práctico"
+  },
+  "description": {
+    "en": "A visual guide with diagrams, sample data, RDF, SPARQL, code from Morph-KGC on GitHub and a map of our university setting.",
+    "es": "Una guía visual con diagramas, datos de ejemplo, RDF, SPARQL, código de Morph-KGC en GitHub y un mapa del entorno universitario."
+  },
+  "source": "https://github.com/morph-kgc/morph-kgc",
+  "researchAreaIds": ["data-integration", "semantic-web"],
+  "personIds": [],
+  "projectIds": [],
+  "featured": true,
+  "category": "technical",
+  "status": "published",
+  "publishedAt": "2026-12-05",
+  "sourceDate": null,
+  "authorIds": [],
+  "mentionedPersonIds": [],
+  "photo": "/editorial/iot-sensor.webp",
+  "resourceIds": ["morph-kgc"]
+}

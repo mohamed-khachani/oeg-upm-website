@@ -1,0 +1,35 @@
+---
+const { title, caption, stages } = Astro.props as {
+  title: string;
+  caption: string;
+  stages: { title: string; detail: string }[];
+};
+const width = stages.length * 190 + 20;
+---
+
+<figure class="article-diagram">
+  <div class="diagram-scroll" tabindex="0" role="region" aria-label={title}>
+    <svg viewBox={`0 0 ${width} 220`} role="img" aria-label={title}>
+      <title>{title}</title>
+      <desc>{caption}</desc>
+      {stages.map((stage, i) => (
+        <g transform={`translate(${20 + i * 190},34)`}>
+          {i < stages.length - 1 && (
+            <g class="diagram-connector">
+              <path d="M170 72h20m-7-5 7 5-7 5" />
+            </g>
+          )}
+          <rect class="diagram-node" width="170" height="144" rx="10" />
+          <circle class="diagram-dot" cx="24" cy="28" r="5" />
+          <text class="diagram-title" x="18" y="72">
+            {stage.title}
+          </text>
+          <text class="diagram-detail" x="18" y="102">
+            {stage.detail}
+          </text>
+        </g>
+      ))}
+    </svg>
+  </div>
+  <figcaption>{caption}</figcaption>
+</figure>

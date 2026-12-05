@@ -256,5 +256,12 @@
   "version": "Version",
   "technologies": "Technologies",
   "organization": "Organization",
-  "download": "Download"
+  "download": "Download",
+  "view-on-github": "View on GitHub",
+  "copy-code": "Copy code",
+  "revision": "Revision",
+  "open-google-maps": "Open in Google Maps",
+  "embedded-maps": "Embedded maps",
+  "embedded-map-privacy": "Embedded maps load content from Google Maps as you approach their position in an article. Google’s privacy policy applies.",
+  "google-privacy-policy": "Google privacy policy"
 }

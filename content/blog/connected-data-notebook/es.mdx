@@ -1,0 +1,132 @@
+import { media } from '../../../src/lib/editorial';
+import ArticleImage from '../../../src/components/article/ArticleImage.astro';
+import PipelineDiagram from '../../../src/components/article/PipelineDiagram.astro';
+import GraphDiagram from '../../../src/components/article/GraphDiagram.astro';
+import GitHubCode from '../../../src/components/article/GitHubCode.astro';
+import GoogleMap from '../../../src/components/article/GoogleMap.astro';
+import Callout from '../../../src/components/article/Callout.astro';
+import dataframeCode from './morph-dataframe.py?raw';
+
+Un archivo de datos puede parecer sencillo: un identificador, una fecha y una medición. La dificultad aparece cuando queremos conectarlo con otros archivos, entender sus unidades o reconstruir cómo se obtuvo un resultado. Este cuaderno recorre ese camino con un ejemplo pequeño que se puede inspeccionar de principio a fin.
+
+Trabajaremos con **observaciones ficticias**, creadas para explicar el modelo. Las fotografías ilustran el contexto tecnológico; no documentan un despliegue de sensores de OEG. El objetivo es aprender a separar los datos de entrada, su significado y las consultas que queremos responder.
+
+## Diseñar el recorrido antes de escribir código
+
+Una buena integración empieza con una pregunta concreta: ¿qué sensor produjo cada observación y qué valor registró? Esa pregunta determina las entidades necesarias y evita modelar detalles que todavía no necesitamos.
+
+<PipelineDiagram title="Del archivo a una consulta" caption="Cada paso tiene una responsabilidad: conservar la fuente, declarar el significado, construir relaciones y consultar el resultado." stages={[{ title: 'Datos de entrada', detail: 'CSV · JSON · tablas' }, { title: 'Modelo y mapeo', detail: 'Identificadores · reglas' }, { title: 'Grafo RDF', detail: 'Entidades · relaciones' }, { title: 'Consulta', detail: 'Preguntas · respuestas' }]} />
+
+El mapeo describe la correspondencia entre una estructura de entrada y un modelo compartido. La materialización genera las afirmaciones RDF. La consulta utiliza esas afirmaciones para responder preguntas. Mantener estas responsabilidades separadas facilita encontrar errores: una columna ausente requiere revisar la fuente; una relación incorrecta exige revisar el modelo o el mapeo.
+
+<Callout title="Una regla útil">
+No conviertas una suposición en un dato. Si la fuente no especifica la unidad, la zona horaria o el significado de un identificador, documenta esa incertidumbre antes de integrar el archivo.
+</Callout>
+
+## Un archivo pequeño y un contrato explícito
+
+Nuestro ejemplo tiene dos filas. Los identificadores y las mediciones son sintéticos; no representan una campaña de investigación ni una instalación real.
+
+```csv
+observation_id,sensor_id,temperature_c,observed_at
+obs-001,sensor-A01,21.4,2026-12-01T10:00:00Z
+obs-002,sensor-A02,19.8,2026-12-01T10:05:00Z
+```
+
+[Descargar el CSV del ejemplo](/examples/observations.csv).
+
+| Campo | Qué representa | Comprobación mínima |
+| --- | --- | --- |
+| `observation_id` | Una observación individual | Valor único y no vacío |
+| `sensor_id` | El sensor que realiza la observación | Identificador estable |
+| `temperature_c` | Temperatura en grados Celsius | Número decimal |
+| `observed_at` | Instante de la observación | Fecha ISO 8601 con zona horaria |
+
+Este contrato evita que dos fuentes con columnas parecidas se combinen sin comprobar su significado. Una temperatura en Fahrenheit necesita una conversión explícita; una fecha sin zona horaria necesita contexto adicional. Compartir nombres de columnas no garantiza compartir semántica.
+
+<ArticleImage image={media.research['data-integration']} lang="es" caption="Los dispositivos conectados producen datos; interpretar esos datos exige conocer su contexto y sus unidades." />
+
+## Del registro a las relaciones
+
+Usaremos SOSA, un vocabulario del W3C para describir sensores, observaciones y actuaciones. El siguiente fragmento es un ejemplo educativo simplificado. El prefijo `ex:` identifica términos de nuestro propio ejemplo; la unidad se declara mediante una propiedad local, no mediante una extensión supuesta de SOSA.
+
+```turtle
+@prefix ex: <https://example.org/campus/> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:sensor-A01 a sosa:Sensor .
+ex:obs-001 a sosa:Observation ;
+    sosa:madeBySensor ex:sensor-A01 ;
+    sosa:observedProperty ex:AirTemperature ;
+    sosa:hasSimpleResult 21.4 ;
+    ex:unit "°C" ;
+    sosa:resultTime "2026-12-01T10:00:00Z"^^xsd:dateTime .
+```
+
+<GraphDiagram title="Una observación conectada con su contexto" caption="La observación es una entidad propia: conecta un sensor, una propiedad observada y un resultado. El diagrama resume el ejemplo; no es una visualización de datos reales." labels={['sensor-A01', 'obs-001', 'Temperatura', 'realiza', 'observa', 'resultado']} />
+
+Los identificadores permiten distinguir el dispositivo de sus lecturas. Una nueva medición crea otra observación, no otro sensor. La fecha pertenece a la observación y la unidad acompaña a la interpretación del resultado. Para un sistema real habría que acordar también calibración, calidad, procedencia y política de publicación.
+
+## Código desde GitHub: Morph-KGC
+
+Morph-KGC es una herramienta para construir grafos RDF a partir de fuentes heterogéneas y mapeos. A continuación se incorpora el archivo real `examples/dataframe/kg_generation.py` de su repositorio. **Es un ejemplo independiente**, con datos de usuarios y seguidores, que muestra cómo proporcionar tablas en memoria al motor. No utiliza el CSV de sensores de este cuaderno.
+
+<GitHubCode code={dataframeCode} repository="morph-kgc/morph-kgc" file="examples/dataframe/kg_generation.py" commit="85933595633297adb91c93761699b0f455291f4f" lang="es" attribution="Código de Ioannis Dasoulas y Julián Arenas-Guerrero · Morph-KGC. Se conserva el archivo original y su licencia Apache 2.0." />
+
+El bloque mantiene una revisión fija para que su contenido siga siendo verificable. Puedes copiarlo o abrir el archivo en GitHub. Para ejecutarlo, utiliza también el archivo `mapping.rml.ttl` de esa misma carpeta y sigue las instrucciones de instalación del repositorio. Cambiar solo el código Python sin revisar el mapeo no basta para adaptar el ejemplo a otro dominio.
+
+<details class="article-disclosure">
+<summary>¿Qué conviene revisar en este ejemplo?</summary>
+
+`data_dict` conecta nombres de fuentes con DataFrames. El fichero de configuración señala el mapeo, y `materialize` construye un grafo compatible con RDFLib. Antes de reutilizarlo, comprueba los nombres de las fuentes, las rutas y los identificadores definidos en el mapeo. Conserva la versión de las dependencias en tu propio entorno reproducible.
+
+</details>
+
+## Una consulta que expresa la pregunta
+
+Sobre el pequeño grafo de sensores del apartado anterior, esta consulta recupera el sensor, el resultado y la fecha de cada observación. No se ejecuta en tu navegador ni consulta un servicio de OEG: puedes probarla en un entorno SPARQL con los datos del ejemplo.
+
+```sparql
+PREFIX sosa: <http://www.w3.org/ns/sosa/>
+
+SELECT ?sensor ?value ?time
+WHERE {
+  ?observation a sosa:Observation ;
+    sosa:madeBySensor ?sensor ;
+    sosa:hasSimpleResult ?value ;
+    sosa:resultTime ?time .
+}
+ORDER BY ?time
+```
+
+Con una única observación cargada, obtendrás una fila. Si incorporas la segunda, aparecerá cuando también exista en el grafo con las relaciones necesarias. Un archivo CSV presente en disco no forma parte del grafo hasta que se ha transformado o conectado mediante un mecanismo de acceso.
+
+## Dar contexto al lugar
+
+El contexto geográfico también ayuda a comunicar investigación. El mapa sitúa la Escuela Técnica Superior de Ingenieros Informáticos de la UPM, donde se encuentra OEG. **Es una referencia de ubicación**, no una representación de la localización de los sensores ficticios del ejemplo.
+
+<GoogleMap title="ETSI Informáticos · Campus de Montegancedo" query="Escuela Tecnica Superior de Ingenieros Informaticos UPM Campus de Montegancedo Madrid" lang="es" caption="Mapa de Google Maps integrado en el artículo. Puedes ampliarlo o abrir la ubicación en una pestaña independiente." />
+
+<ArticleImage image={media.about} lang="es" caption="Campus de Montegancedo: el entorno universitario desde el que se desarrolla investigación en ingeniería del conocimiento." />
+
+## Qué conservar para que otro pueda repetirlo
+
+Un resultado reutilizable necesita algo más que un fichero de salida. Guarda el archivo de entrada, el modelo, el mapeo, la configuración, las versiones de las herramientas y una consulta de comprobación. Anota también las licencias y las transformaciones aplicadas a los valores originales.
+
+- Define una pregunta que pueda comprobarse con datos pequeños.
+- Distingue los identificadores de entidades y observaciones.
+- Declara unidades, fechas y supuestos de interpretación.
+- Revisa las relaciones generadas antes de aumentar el volumen.
+- Comparte el código y los archivos necesarios bajo licencias compatibles.
+
+Explora la línea de [Integración de datos e IoT](/es/research/data-integration/) y el [catálogo de recursos](/es/resources/) para conocer herramientas y trabajos relacionados.
+
+## Fuentes y siguientes pasos
+
+- [Repositorio y documentación de Morph-KGC](https://github.com/morph-kgc/morph-kgc).
+- [Ejemplo DataFrame en la revisión utilizada](https://github.com/morph-kgc/morph-kgc/tree/85933595633297adb91c93761699b0f455291f4f/examples/dataframe).
+- [SOSA/SSN: especificación del W3C](https://www.w3.org/TR/vocab-ssn/).
+- [SPARQL 1.1: lenguaje de consulta del W3C](https://www.w3.org/TR/sparql11-query/).
+
+Texto divulgativo original preparado para esta web. Las observaciones son sintéticas y los fragmentos RDF y SPARQL son ejemplos educativos.

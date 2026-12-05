@@ -248,3 +248,97 @@ test('each paper provides a substantial bilingual academic summary', () => {
         p.id + ' ' + lang,
       );
 });
+
+test('refactored detail routes retain biographies, paper summaries and citations', () => {
+  for (const lang of ['en', 'es'] as const) {
+    for (const person of data.people) {
+      const $ = load(
+        readFileSync(`dist/${lang}/people/${person.slug}/index.html`, 'utf8'),
+      );
+      assert.equal($('.profile-biography').length, 1);
+      assert.ok(
+        $('.profile-biography')
+          .text()
+          .includes(person.biography?.[lang]?.[0] || person.description[lang]),
+      );
+      assert.equal($('[data-reading-article]').length, 0);
+    }
+    for (const paper of data.publications) {
+      const $ = load(
+        readFileSync(
+          `dist/${lang}/publications/${paper.slug}/index.html`,
+          'utf8',
+        ),
+      );
+      assert.ok(
+        $('.paper-abstract p')
+          .toArray()
+          .map((p) => $(p).text())
+          .join(' ')
+          .replace(/\s+/g, ' ')
+          .includes(paper.abstract![lang].replace(/\s+/g, ' ')),
+      );
+      assert.equal(
+        $('.publication-actions a[download]').attr('href'),
+        `/citations/${paper.slug}.bib`,
+      );
+      assert.ok($('.paper-authors').text().includes(paper.authors![0]!.name));
+    }
+  }
+});
+
+test('project research relationships display the matching area images and shared transitions', () => {
+  const media = JSON.parse(readFileSync('content/config/media.json', 'utf8'));
+  for (const project of data.projects) {
+    const $ = load(
+      readFileSync(`dist/es/projects/${project.slug}/index.html`, 'utf8'),
+    );
+    for (const id of project.researchAreaIds) {
+      const area = data.research.find((r) => r.id === id)!;
+      const image = $(
+        `.related-research a[href="/es/research/${area.slug}/"] img`,
+      );
+      assert.equal(image.attr('src'), media.research[id].src);
+      assert.ok(image.attr('data-astro-transition-scope'));
+    }
+  }
+});
+
+test('multimedia notebook renders accessible diagrams, a pinned GitHub source and a lazy map in both languages', () => {
+  const source = readFileSync(
+    'content/blog/connected-data-notebook/morph-dataframe.py',
+    'utf8',
+  );
+  for (const lang of ['en', 'es']) {
+    const $ = load(
+      readFileSync(
+        `dist/${lang}/blog/connected-data-notebook/index.html`,
+        'utf8',
+      ),
+    );
+    assert.equal($('.article-diagram svg[role="img"]').length, 2);
+    assert.equal($('.article-image img[alt]').length, 2);
+    assert.equal($('.article-prose table tbody tr').length, 4);
+    assert.equal($('[data-github-embed] pre').text().trim(), source.trim());
+    assert.ok(
+      $('[data-github-embed] a')
+        .first()
+        .attr('href')
+        ?.includes('85933595633297adb91c93761699b0f455291f4f'),
+    );
+    assert.equal(
+      $('[data-github-embed] button[data-copy]').attr('data-copy'),
+      source,
+    );
+    const map = $('[data-map-embed] iframe');
+    assert.equal(new URL(map.attr('src')!).hostname, 'maps.google.com');
+    assert.equal(map.attr('loading'), 'lazy');
+    assert.ok(map.attr('title'));
+    assert.ok($('[data-article-toc] a').length >= 8);
+    assert.equal(
+      $('.article-prose a[href="/examples/observations.csv"]').length,
+      1,
+    );
+    assert.equal($('.related-resources a[href$="/morph-kgc/"]').length, 1);
+  }
+});

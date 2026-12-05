@@ -134,6 +134,7 @@ const { items, group, lang, compact = false, filter = false } = Astro.props;
             <img
               src={cover.src}
               alt={cover.alt[lang]}
+              transition:name={`research-image-${e.id}`}
               width="900"
               height="600"
               loading="lazy"

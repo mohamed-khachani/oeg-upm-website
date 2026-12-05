@@ -1,0 +1,132 @@
+import { media } from '../../../src/lib/editorial';
+import ArticleImage from '../../../src/components/article/ArticleImage.astro';
+import PipelineDiagram from '../../../src/components/article/PipelineDiagram.astro';
+import GraphDiagram from '../../../src/components/article/GraphDiagram.astro';
+import GitHubCode from '../../../src/components/article/GitHubCode.astro';
+import GoogleMap from '../../../src/components/article/GoogleMap.astro';
+import Callout from '../../../src/components/article/Callout.astro';
+import dataframeCode from './morph-dataframe.py?raw';
+
+A data file can look simple: an identifier, a date and a measurement. The difficult part begins when we connect it to other files, interpret its units or reconstruct how a result was produced. This notebook follows that journey with a small example that can be inspected from beginning to end.
+
+We use **fictional observations**, created to explain the model. The photographs illustrate the technological context; they do not document an OEG sensor deployment. The aim is to distinguish the input data, its meaning and the questions we want to answer.
+
+## Design the journey before writing code
+
+Good integration starts with a concrete question: which sensor produced each observation, and what value did it record? That question determines the entities we need and helps avoid modelling details that are not useful yet.
+
+<PipelineDiagram title="From a file to a query" caption="Each step has a responsibility: preserve the source, declare its meaning, construct relationships and query the result." stages={[{ title: 'Input data', detail: 'CSV · JSON · tables' }, { title: 'Model & mapping', detail: 'Identifiers · rules' }, { title: 'RDF graph', detail: 'Entities · relationships' }, { title: 'Query', detail: 'Questions · answers' }]} />
+
+A mapping describes the correspondence between an input structure and a shared model. Materialisation generates RDF statements. A query uses those statements to answer questions. Keeping these responsibilities separate makes errors easier to locate: a missing column requires checking the source, while an incorrect relationship requires checking the model or mapping.
+
+<Callout title="A useful rule">
+Do not turn an assumption into a fact. If the source does not specify a unit, time zone or identifier meaning, document that uncertainty before integrating the file.
+</Callout>
+
+## A small file and an explicit contract
+
+Our example contains two rows. The identifiers and measurements are synthetic; they do not represent a research campaign or a real installation.
+
+```csv
+observation_id,sensor_id,temperature_c,observed_at
+obs-001,sensor-A01,21.4,2026-12-01T10:00:00Z
+obs-002,sensor-A02,19.8,2026-12-01T10:05:00Z
+```
+
+[Download the example CSV](/examples/observations.csv).
+
+| Field | What it represents | Minimum check |
+| --- | --- | --- |
+| `observation_id` | An individual observation | Unique, non-empty value |
+| `sensor_id` | The sensor making the observation | Stable identifier |
+| `temperature_c` | Temperature in degrees Celsius | Decimal number |
+| `observed_at` | Time of the observation | ISO 8601 date with a time zone |
+
+This contract helps prevent combining similar-looking columns without checking their meaning. A Fahrenheit temperature needs an explicit conversion; a timestamp without a time zone needs more context. Sharing column names does not guarantee shared semantics.
+
+<ArticleImage image={media.research['data-integration']} lang="en" caption="Connected devices produce data; interpreting that data requires context and explicit units." />
+
+## From a record to relationships
+
+We use SOSA, a W3C vocabulary for describing sensors, observations and actuations. The following fragment is a simplified educational example. The `ex:` prefix identifies terms belonging to our example; the unit uses a local property rather than an assumed extension of SOSA.
+
+```turtle
+@prefix ex: <https://example.org/campus/> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:sensor-A01 a sosa:Sensor .
+ex:obs-001 a sosa:Observation ;
+    sosa:madeBySensor ex:sensor-A01 ;
+    sosa:observedProperty ex:AirTemperature ;
+    sosa:hasSimpleResult 21.4 ;
+    ex:unit "°C" ;
+    sosa:resultTime "2026-12-01T10:00:00Z"^^xsd:dateTime .
+```
+
+<GraphDiagram title="An observation connected to its context" caption="The observation is an entity in its own right: it connects a sensor, an observed property and a result. The diagram summarises the example; it does not visualise real measurements." labels={['sensor-A01', 'obs-001', 'Air temperature', 'makes', 'observes', 'result']} />
+
+Identifiers distinguish a device from its readings. A new measurement creates another observation, not another sensor. The timestamp belongs to the observation, and the unit informs how the result should be interpreted. A real system would also need agreements about calibration, quality, provenance and publication policy.
+
+## Code from GitHub: Morph-KGC
+
+Morph-KGC constructs RDF graphs from heterogeneous sources and mappings. The block below incorporates the actual `examples/dataframe/kg_generation.py` file from its repository. **This is a separate example**, using users and followers, that shows how to pass in-memory tables to the engine. It does not consume this notebook's sensor CSV.
+
+<GitHubCode code={dataframeCode} repository="morph-kgc/morph-kgc" file="examples/dataframe/kg_generation.py" commit="85933595633297adb91c93761699b0f455291f4f" lang="en" attribution="Code by Ioannis Dasoulas and Julián Arenas-Guerrero · Morph-KGC. The original file and its Apache 2.0 licence are preserved." />
+
+The block uses a pinned revision so its contents remain verifiable. You can copy it or open the source file on GitHub. To run it, also use `mapping.rml.ttl` from the same directory and follow the repository's installation instructions. Changing the Python code without reviewing its mapping is not enough to adapt it to another domain.
+
+<details class="article-disclosure">
+<summary>What should you inspect in this example?</summary>
+
+`data_dict` connects source names to DataFrames. The configuration points to the mapping, and `materialize` constructs an RDFLib-compatible graph. Before reuse, check the source names, paths and identifiers defined in the mapping. Preserve dependency versions in your own reproducible environment.
+
+</details>
+
+## A query that expresses the question
+
+Over the small sensor graph above, this query retrieves the sensor, result and timestamp of each observation. It does not run in your browser or query an OEG service: try it in a SPARQL environment containing the example data.
+
+```sparql
+PREFIX sosa: <http://www.w3.org/ns/sosa/>
+
+SELECT ?sensor ?value ?time
+WHERE {
+  ?observation a sosa:Observation ;
+    sosa:madeBySensor ?sensor ;
+    sosa:hasSimpleResult ?value ;
+    sosa:resultTime ?time .
+}
+ORDER BY ?time
+```
+
+With one observation loaded, the result contains one row. The second observation appears once it has also been represented in the graph with the required relationships. A CSV file on disk does not become part of a graph until it has been transformed or connected through a data access mechanism.
+
+## Put the place in context
+
+Geographic context also helps communicate research. The map locates UPM's School of Computer Engineering, where OEG is based. **It is a location reference**, not a map of the fictional sensors used in this example.
+
+<GoogleMap title="School of Computer Engineering · Montegancedo campus" query="Escuela Tecnica Superior de Ingenieros Informaticos UPM Campus de Montegancedo Madrid" lang="en" caption="Google Maps embedded in the article. Explore the map or open the location in a separate tab." />
+
+<ArticleImage image={media.about} lang="en" caption="Montegancedo campus: the university setting for research in knowledge engineering." />
+
+## Keep what someone else needs to repeat it
+
+A reusable result needs more than an output file. Keep the input, model, mapping, configuration, tool versions and a verification query. Record licences and transformations applied to the original values too.
+
+- Define a question that can be checked with a small dataset.
+- Distinguish entity identifiers from observation identifiers.
+- Declare units, timestamps and interpretation assumptions.
+- Review generated relationships before increasing the volume.
+- Share the necessary code and files under compatible licences.
+
+Explore [Data Integration & IoT](/en/research/data-integration/) and the [resource catalogue](/en/resources/) for related tools and research.
+
+## Sources and next steps
+
+- [Morph-KGC repository and documentation](https://github.com/morph-kgc/morph-kgc).
+- [DataFrame example at the revision used here](https://github.com/morph-kgc/morph-kgc/tree/85933595633297adb91c93761699b0f455291f4f/examples/dataframe).
+- [SOSA/SSN: W3C specification](https://www.w3.org/TR/vocab-ssn/).
+- [SPARQL 1.1: W3C query language](https://www.w3.org/TR/sparql11-query/).
+
+Original educational article prepared for this website. The observations are synthetic, and the RDF and SPARQL fragments are teaching examples.

@@ -217,6 +217,18 @@
       "license": "NASA educational and informational use",
       "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
       "position": "50% 50%"
+    },
+    "connected-data-notebook": {
+      "src": "/editorial/iot-sensor.webp",
+      "alt": {
+        "en": "A connected motion sensor used in a smart-home ecosystem",
+        "es": "Sensor de movimiento conectado para un ecosistema de hogar inteligente"
+      },
+      "credit": "User_Pascal · Unsplash",
+      "source": "https://unsplash.com/photos/a-white-sensor-sits-in-front-of-foliage-3meWgHfd3Dk",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "position": "50% 58%"
     }
   },
   "gallery": [
