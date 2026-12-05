@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "transformingtransport",
+  "slug": "transformingtransport",
+  "title": {
+    "en": "TransformingTransport",
+    "es": "TransformingTransport"
+  },
+  "description": {
+    "en": "Big Data methods for mobility, transport and logistics.",
+    "es": "Métodos de Big Data para movilidad, transporte y logística."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/activeprojects/508-transformingtransport/index.html",
+  "researchAreaIds": [
+    "data-integration"
+  ],
+  "personIds": [
+    "ocorcho"
+  ],
+  "projectIds": [],
+  "featured": false,
+  "status": "historical",
+  "photo": "/media/tt.png",
+  "body": {
+    "en": [
+      "TransformingTransport investigated the use of Big Data in transport and logistics. It brought together transport, logistics and information technology stakeholders to explore how large and diverse data sources can inform a sector with substantial economic and societal impact."
+    ],
+    "es": [
+      "TransformingTransport investigó la aplicación de Big Data al transporte y la logística. Reunió a actores del transporte, la logística y las tecnologías de la información para explorar el valor de fuentes de datos amplias y diversas en un sector de gran impacto económico y social."
+    ]
+  },
+  "objectives": {
+    "en": [
+      "Big Data methods for mobility, transport and logistics."
+    ],
+    "es": [
+      "Métodos de Big Data para movilidad, transporte y logística."
+    ]
+  }
+}

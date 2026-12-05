@@ -21,6 +21,10 @@ export interface Research {
     es: string[];
   };
   leadIds?: string[];
+  body?: {
+    en: string[];
+    es: string[];
+  };
 }
 export interface LocalizedText {
   en: string;

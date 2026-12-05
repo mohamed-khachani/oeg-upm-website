@@ -14,7 +14,18 @@
   "researchAreaIds": [],
   "personIds": [
     "ocorcho",
-    "rgarcia"
+    "rgarcia",
+    "acimmino",
+    "asun",
+    "eamador",
+    "eguardia",
+    "iguillen",
+    "jarenas",
+    "lmvilches",
+    "lsanchez",
+    "marianorico",
+    "mpoveda",
+    "pmchozas"
   ],
   "projectIds": [],
   "featured": true,
@@ -22,5 +33,45 @@
     "Knowledge graphs",
     "Linked Data",
     "RDF"
-  ]
+  ],
+  "body": {
+    "en": [
+      "The Web of Data extends the links between documents to the things those documents describe. People, places, organisations and scientific concepts can be identified, described and connected through shared standards. Knowledge graphs bring those descriptions together so that relationships can be explored across the boundaries of individual datasets.",
+      "We study the methods and technologies needed to publish, connect and use this knowledge. The research spans the transformation of source data into RDF, the use of ontologies to provide shared meaning, and the development of applications that query and combine distributed information. Open standards make those systems easier to integrate and their information easier to reuse.",
+      "A meaningful connection also needs context. Provenance, interpretation and the choice of vocabulary influence how a graph can be used. Our work therefore brings together foundational research, engineering tools and applications in domains such as geospatial information, public data and cultural knowledge."
+    ],
+    "es": [
+      "La Web de Datos amplía los enlaces entre documentos a las entidades que esos documentos describen. Personas, lugares, organizaciones y conceptos científicos pueden identificarse, describirse y conectarse mediante estándares compartidos. Los grafos de conocimiento reúnen esas descripciones para explorar relaciones más allá de los límites de un conjunto de datos.",
+      "Estudiamos los métodos y las tecnologías necesarios para publicar, conectar y utilizar este conocimiento. La investigación abarca la transformación de fuentes de datos a RDF, el uso de ontologías para compartir significado y el desarrollo de aplicaciones capaces de consultar y combinar información distribuida. Los estándares abiertos facilitan la integración de los sistemas y la reutilización de sus datos.",
+      "Una conexión útil también necesita contexto. La procedencia, la interpretación y la elección de vocabulario determinan cómo puede utilizarse un grafo. Por eso nuestro trabajo combina fundamentos, herramientas de ingeniería y aplicaciones en ámbitos como la información geoespacial, los datos públicos y el conocimiento cultural."
+    ]
+  },
+  "objectives": {
+    "en": [
+      "Connect heterogeneous information through shared identifiers and vocabularies.",
+      "Develop methods for publishing and exploiting knowledge graphs.",
+      "Build reusable semantic data technologies and applications."
+    ],
+    "es": [
+      "Conectar información heterogénea mediante identificadores y vocabularios compartidos.",
+      "Desarrollar métodos de publicación y explotación de grafos de conocimiento.",
+      "Construir tecnologías y aplicaciones semánticas reutilizables."
+    ]
+  },
+  "topics": {
+    "en": [
+      "Knowledge graph construction",
+      "Linked Open Data",
+      "RDF and SPARQL",
+      "Semantic interoperability",
+      "Geospatial and public data"
+    ],
+    "es": [
+      "Construcción de grafos de conocimiento",
+      "Datos abiertos enlazados",
+      "RDF y SPARQL",
+      "Interoperabilidad semántica",
+      "Datos geoespaciales y públicos"
+    ]
+  }
 }

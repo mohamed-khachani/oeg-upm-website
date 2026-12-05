@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "lot-framework",
+  "slug": "lot-framework",
+  "title": {
+    "en": "LOT: An industrial oriented ontology engineering framework",
+    "es": "LOT: An industrial oriented ontology engineering framework"
+  },
+  "description": {
+    "en": "LOT provides a lightweight framework for planning ontology development alongside software engineering. It connects requirements, implementation, publication and maintenance, bringing established ontology practices into industrial, academic and research projects.",
+    "es": "LOT propone un marco ligero para planificar el desarrollo de ontologías junto con la ingeniería del software. Conecta requisitos, implementación, publicación y mantenimiento, y adapta prácticas consolidadas a proyectos industriales, académicos y de investigación."
+  },
+  "source": "https://www.sciencedirect.com/science/article/pii/S0952197622000525",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "authors": [
+    {
+      "name": "María Poveda-Villalón",
+      "personId": "mpoveda"
+    },
+    {
+      "name": "Alba Fernández-Izquierdo",
+      "personId": null
+    },
+    {
+      "name": "Mariano Fernández-López",
+      "personId": null
+    },
+    {
+      "name": "Raúl García-Castro",
+      "personId": "rgarcia"
+    }
+  ],
+  "year": 2022,
+  "venue": "Engineering Applications of Artificial Intelligence",
+  "doi": "10.1016/j.engappai.2022.104755",
+  "type": "article",
+  "openAccess": true,
+  "bibtex": "@article{lot-framework2022,\n  title = {LOT: An industrial oriented ontology engineering framework},\n  author = {Poveda-Villalón, María and Fernández-Izquierdo, Alba and Fernández-López, Mariano and García-Castro, Raúl},\n  year = {2022},\n  journal = {Engineering Applications of Artificial Intelligence},\n  volume = {111},\n  pages = {104755},\n  doi = {10.1016/j.engappai.2022.104755},\n  publisher = {Elsevier},\n  url = {https://doi.org/10.1016/j.engappai.2022.104755}\n}",
+  "volume": "111",
+  "pages": "104755",
+  "publisher": "Elsevier",
+  "links": {
+    "paper": "https://doi.org/10.1016/j.engappai.2022.104755",
+    "documentation": "https://lot.linkeddata.es/"
+  }
+}

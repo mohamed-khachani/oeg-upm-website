@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "lider",
+  "slug": "lider",
+  "title": {
+    "en": "LIDER",
+    "es": "LIDER"
+  },
+  "description": {
+    "en": "A Linguistic Linked Data cloud for multilingual content analytics.",
+    "es": "Una nube de datos lingüísticos enlazados para analítica de contenidos multilingües."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/completedprojects/336-lider/index.html",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [
+    "asun",
+    "vrodriguez"
+  ],
+  "projectIds": [],
+  "featured": false,
+  "status": "completed",
+  "photo": "/media/logo.jpg",
+  "body": {
+    "en": [
+      "LIDER investigated the foundations of a Linguistic Linked Data cloud for analysing unstructured multilingual and cross-media content. The project connected reusable language resources with the practical needs of content analytics."
+    ],
+    "es": [
+      "LIDER investigó las bases de una nube de datos lingüísticos enlazados para analizar contenidos no estructurados, multilingües y multimedia. Conectó recursos lingüísticos reutilizables con necesidades prácticas de analítica de contenidos."
+    ]
+  },
+  "objectives": {
+    "en": [
+      "A Linguistic Linked Data cloud for multilingual content analytics."
+    ],
+    "es": [
+      "Una nube de datos lingüísticos enlazados para analítica de contenidos multilingües."
+    ]
+  },
+  "url": "http://www.lider-project.eu"
+}

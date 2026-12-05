@@ -7,21 +7,38 @@
     "es": "Asunción Gómez-Pérez"
   },
   "description": {
-    "en": "Prof. Dr. Asunción Gómez-Pérez is Vice-Rector for Research, Innovation and Doctoral Studies, Fellow of the European Academy of Sciences (EurASc) since 2018 and Full Professor at Universidad Politécnica de Madrid (UPM).  She was Head of the Department of Artificial Intelligence (since 2008), and she is Director of the Ontology Engineering Group (OEG) (since 1995), Academic Director of the Master's Degree in Artificial Intelligence (since 2009) and Coordinator of the PhD Programme in Artificial Intelligence (since 2009) at the same University. Education: Bachelor in Computer Science (1991) and PhD in Computer Science (1993) for the Computer Science School at UPM. Master's Degree in Administration and Business Management (MBA) for the Universidad Pontificia de Comillas ICADE (1994). She realized a postdoctoral stay at the Knowledge Systems Laboratory of the University of Stanford (1994-1995). She was Executive Director of the Laboratory of Artificial Intelligence in the Computer Science School at UPM (1995-1998).",
-    "es": "Asunción Gómez-Pérez es catedrática de la Universidad Politécnica de Madrid. Su perfil institucional recoge su actividad en la dirección del Ontology Engineering Group, su trayectoria en el Departamento de Inteligencia Artificial y su pertenencia a la Academia Europea de Ciencias desde 2018."
+    "en": "Asunción Gómez-Pérez is a Full Professor at Universidad Politécnica de Madrid and Director of the Ontology Engineering Group. Her research connects ontology engineering, knowledge representation and the Semantic Web.",
+    "es": "Asunción Gómez-Pérez es catedrática de la Universidad Politécnica de Madrid y directora del Ontology Engineering Group. Su investigación conecta la ingeniería ontológica, la representación del conocimiento y la Web Semántica."
   },
-  "source": "https://oeg.fi.upm.es/index.php/en/teachers/194-asun/",
-  "researchAreaIds": [],
+  "source": "https://oeg.fi.upm.es/index.php/es/teachers/asun.html",
+  "researchAreaIds": [
+    "ontology-engineering",
+    "semantic-web"
+  ],
   "personIds": [],
   "projectIds": [],
   "featured": false,
   "roles": [
     {
-      "en": "Full Professor",
-      "es": "Catedrático/a"
+      "en": "Full Professor · Director",
+      "es": "Catedrática · Directora"
     }
   ],
-  "photo": "/media/asun_oeg.png",
+  "photo": "/media/asun-portrait.jpg",
   "affiliationId": "upm",
-  "snapshot": true
+  "snapshot": true,
+  "directoryGroup": "leadership",
+  "photoPosition": "50% 35%",
+  "biography": {
+    "en": [
+      "Asunción Gómez-Pérez is a Full Professor at Universidad Politécnica de Madrid and Director of the Ontology Engineering Group. Her research connects ontology engineering, knowledge representation and the Semantic Web."
+    ],
+    "es": [
+      "Asunción Gómez-Pérez es catedrática de la Universidad Politécnica de Madrid y directora del Ontology Engineering Group. Su investigación conecta la ingeniería ontológica, la representación del conocimiento y la Web Semántica."
+    ]
+  },
+  "links": {
+    "googleScholar": "https://scholar.google.es/citations?user=5xmvwXQAAAAJ&hl=es"
+  },
+  "office": "2211"
 }

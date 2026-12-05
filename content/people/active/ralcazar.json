@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "ralcazar",
+  "slug": "ralcazar",
+  "title": {
+    "en": "Raúl Alcázar Valdaracete",
+    "es": "Raúl Alcázar Valdaracete"
+  },
+  "description": {
+    "en": "Raúl Álcazar Valdaracete supports the computing infrastructure behind OEG’s research. His responsibilities include systems administration, project servers and technical support for the group, drawing on previous experience in enterprise infrastructure.",
+    "es": "Raúl Álcazar Valdaracete da soporte a la infraestructura informática que sostiene la investigación de OEG. Se ocupa de la administración de sistemas, servidores de proyectos y asistencia técnica al grupo, con experiencia previa en infraestructura empresarial."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/es/helpers/ralcazar.html",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "roles": [
+    {
+      "en": "Technical Support",
+      "es": "Soporte técnico"
+    }
+  ],
+  "photo": "/media/ralcazar.png",
+  "affiliationId": "upm",
+  "snapshot": true,
+  "directoryGroup": "support",
+  "photoPosition": "50% 25%",
+  "biography": {
+    "en": [
+      "Raúl Álcazar Valdaracete supports the computing infrastructure behind OEG’s research. His responsibilities include systems administration, project servers and technical support for the group, drawing on previous experience in enterprise infrastructure."
+    ],
+    "es": [
+      "Raúl Álcazar Valdaracete da soporte a la infraestructura informática que sostiene la investigación de OEG. Se ocupa de la administración de sistemas, servidores de proyectos y asistencia técnica al grupo, con experiencia previa en infraestructura empresarial."
+    ]
+  },
+  "links": {},
+  "office": "7201"
+}

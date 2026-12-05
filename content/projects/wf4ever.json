@@ -7,10 +7,10 @@
     "es": "Wf4Ever"
   },
   "description": {
-    "en": "Preserving scientific workflows and research objects.",
-    "es": "Preservación de flujos de trabajo científicos y objetos de investigación."
+    "en": "Preserving scientific workflows and the context of research results.",
+    "es": "Preservación de flujos de trabajo científicos y del contexto de los resultados de investigación."
   },
-  "source": "https://oeg.fi.upm.es/index.php/en/completedprojects/136-wf4ever/",
+  "source": "https://oeg.fi.upm.es/index.php/en/completedprojects/136-wf4ever/index.html",
   "researchAreaIds": [
     "semantic-science"
   ],
@@ -22,5 +22,22 @@
   "projectIds": [],
   "featured": true,
   "status": "historical",
-  "photo": "/media/wf4ever.png"
+  "photo": "/media/wf4ever.png",
+  "body": {
+    "en": [
+      "Wf4Ever explored the preservation, retrieval and reuse of scientific workflows. It treated workflows and their associated data, methods and descriptions as complex research objects whose relationships need to remain understandable over time."
+    ],
+    "es": [
+      "Wf4Ever estudió la preservación, recuperación y reutilización de flujos de trabajo científicos. Consideró los flujos y sus datos, métodos y descripciones como objetos de investigación complejos cuyas relaciones deben seguir siendo comprensibles a lo largo del tiempo."
+    ]
+  },
+  "objectives": {
+    "en": [
+      "Preserving scientific workflows and the context of research results."
+    ],
+    "es": [
+      "Preservación de flujos de trabajo científicos y del contexto de los resultados de investigación."
+    ]
+  },
+  "url": "http://www.wf4ever-project.org"
 }

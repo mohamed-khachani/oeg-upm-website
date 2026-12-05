@@ -1,0 +1,33 @@
+A dataset can contain thousands of facts and still leave a simple question unanswered. The information might be split across systems, use different names for the same thing or hide important assumptions in documentation. Knowledge graphs offer a way to make those connections explicit.
+
+## Start with the question
+
+Imagine a researcher looking for the software used to produce a scientific result. A conventional list of publications may identify the paper, but not the version of the tool, the underlying dataset or the project that supported the work. Connecting these entities creates a path through the information.
+
+A useful graph is built around the questions people need to ask. Which datasets describe the same place? Who maintains a particular ontology? Which results can be reused under a compatible licence? These questions help determine what to model and how much detail is necessary.
+
+## Entities, relationships and context
+
+An entity represents something we want to describe: a person, a publication, a dataset or an organisation. A relationship expresses how two entities are connected. In RDF, that statement is written as a triple: subject, predicate and object.
+
+```turtle
+@prefix ex: <https://example.org/> .
+
+ex:article ex:usesSoftware ex:tool .
+ex:tool ex:hasVersion "1.2" .
+ex:tool ex:maintainedBy ex:team .
+```
+
+This small illustrative example connects an article to a tool, a version and a team. Stable identifiers make it possible to connect further information without relying solely on labels. Provenance describes where a statement came from; licences and dates explain how and when it can be used.
+
+## A shared vocabulary
+
+Connections are only useful when their meaning is clear. An ontology helps define the concepts and relationships used in the graph. It can express what counts as a dataset, how a software release differs from a software project, or which relationships have a particular intended interpretation.
+
+Reusing an appropriate vocabulary can reduce ambiguity between systems. It also brings responsibilities: checking scope, understanding modelling choices and documenting any extensions. A graph should not silently turn an uncertain observation into an established fact.
+
+## From representation to use
+
+The result is more than a network diagram. Connected data can support exploration, querying and integration across sources. Its value depends on the quality of identifiers, the clarity of the model and the evidence behind the statements.
+
+Explore OEG’s work on [Semantic Web and Linked Data](/en/research/semantic-web/) and the [research tools](/en/resources/) that help turn these principles into working systems.

@@ -7,23 +7,43 @@
     "es": "Daniel Garijo"
   },
   "description": {
-    "en": "Daniel Garijo is listed as a Distinguished Researcher in the official Ontology Engineering Group directory at Universidad Politécnica de Madrid. His original profile links to his personal page and research projects.",
-    "es": "Daniel Garijo aparece como investigador distinguido en el directorio del Ontology Engineering Group de la Universidad Politécnica de Madrid. Su perfil original enlaza a su página personal y a los proyectos en los que ha participado."
+    "en": "Daniel Garijo researches knowledge representation, scientific workflows and research objects at Universidad Politécnica de Madrid. His work develops methods and tools that make scientific processes easier to understand, describe and reuse.",
+    "es": "Daniel Garijo investiga en representación del conocimiento, flujos de trabajo científicos y objetos de investigación en la Universidad Politécnica de Madrid. Su trabajo desarrolla métodos y herramientas para comprender, describir y reutilizar procesos científicos."
   },
-  "source": "https://oeg.fi.upm.es/index.php/en/teachers/30-dgarijo/",
+  "source": "https://oeg.fi.upm.es/index.php/es/teachers/dgarijo.html",
   "researchAreaIds": [
-    "semantic-science"
+    "semantic-science",
+    "ontology-engineering"
   ],
   "personIds": [],
   "projectIds": [],
   "featured": false,
   "roles": [
     {
-      "en": "Distinguished Researcher",
-      "es": "Investigador distinguido"
+      "en": "Associate Professor",
+      "es": "Profesor Permanente Laboral"
     }
   ],
-  "photo": "/media/dgarijo.png",
+  "photo": "/media/dgarijo-portrait.jpg",
   "affiliationId": "upm",
-  "snapshot": true
+  "snapshot": true,
+  "directoryGroup": "faculty",
+  "photoPosition": "67% 35%",
+  "biography": {
+    "en": [
+      "Daniel Garijo researches knowledge representation, scientific workflows and research objects at Universidad Politécnica de Madrid. His work develops methods and tools that make scientific processes easier to understand, describe and reuse."
+    ],
+    "es": [
+      "Daniel Garijo investiga en representación del conocimiento, flujos de trabajo científicos y objetos de investigación en la Universidad Politécnica de Madrid. Su trabajo desarrolla métodos y herramientas para comprender, describir y reutilizar procesos científicos."
+    ]
+  },
+  "links": {
+    "website": "https://dgarijo.com/",
+    "github": "https://github.com/dgarijo/",
+    "googleScholar": "https://scholar.google.es/citations?user=meb5L6oAAAAJ",
+    "orcid": "https://orcid.org/0000-0003-0454-7145",
+    "dblp": "https://dblp.uni-trier.de/pers/hd/g/Garijo:Daniel.html",
+    "linkedin": "https://es.linkedin.com/pub/daniel-garijo/7/b17/a77"
+  },
+  "office": "3205"
 }

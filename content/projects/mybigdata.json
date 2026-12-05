@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "mybigdata",
+  "slug": "mybigdata",
+  "title": {
+    "en": "myBigData",
+    "es": "myBigData"
+  },
+  "description": {
+    "en": "Ontology-based integration of heterogeneous scientific data.",
+    "es": "Integración basada en ontologías de datos científicos heterogéneos."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/completedprojects/145-mybigdata/index.html",
+  "researchAreaIds": [
+    "data-integration"
+  ],
+  "personIds": [
+    "ocorcho"
+  ],
+  "projectIds": [],
+  "featured": false,
+  "status": "completed",
+  "photo": "/media/mybigdata.png",
+  "body": {
+    "en": [
+      "myBigData investigated methods and tools for integrating scientific data through ontologies. The platform considered established integration approaches alongside new types of data sources, connecting structured scientific information with a wider data landscape."
+    ],
+    "es": [
+      "myBigData investigó métodos y herramientas para integrar datos científicos mediante ontologías. Su plataforma consideró enfoques de integración consolidados junto a nuevos tipos de fuentes, conectando información científica estructurada con un ecosistema de datos más amplio."
+    ]
+  },
+  "objectives": {
+    "en": [
+      "Ontology-based integration of heterogeneous scientific data."
+    ],
+    "es": [
+      "Integración basada en ontologías de datos científicos heterogéneos."
+    ]
+  },
+  "url": "http://www.dlib.org/dlib/january11/starr/01starr.html"
+}

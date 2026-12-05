@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "themis-validation",
+  "slug": "themis-validation",
+  "title": {
+    "en": "Themis: a tool for validating ontologies through requirements",
+    "es": "Themis: a tool for validating ontologies through requirements"
+  },
+  "description": {
+    "en": "Themis checks whether an ontology satisfies the requirements that motivated its development. Inspired by software testing, it expresses expected behaviour as tests and gives domain experts and ontology engineers a practical way to assess completeness.",
+    "es": "Themis comprueba si una ontología satisface los requisitos que motivaron su desarrollo. Inspirada en las pruebas de software, expresa el comportamiento esperado mediante tests y facilita a expertos e ingenieros la evaluación de su completitud."
+  },
+  "source": "https://ksiresearch.org/seke/seke19paper/seke19paper_117.pdf",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "authors": [
+    {
+      "name": "Alba Fernández-Izquierdo",
+      "personId": null
+    },
+    {
+      "name": "Raúl García-Castro",
+      "personId": "rgarcia"
+    }
+  ],
+  "year": 2019,
+  "venue": "31st International Conference on Software Engineering and Knowledge Engineering (SEKE)",
+  "doi": "10.18293/SEKE2019-117",
+  "type": "conference",
+  "openAccess": true,
+  "bibtex": "@inproceedings{themis-validation2019,\n  title = {Themis: a tool for validating ontologies through requirements},\n  author = {Fernández-Izquierdo, Alba and García-Castro, Raúl},\n  year = {2019},\n  booktitle = {31st International Conference on Software Engineering and Knowledge Engineering (SEKE)},\n  pages = {573--578},\n  doi = {10.18293/SEKE2019-117},\n  url = {https://ksiresearch.org/seke/seke19paper/seke19paper_117.pdf}\n}",
+  "pages": "573-578",
+  "links": {
+    "paper": "https://ksiresearch.org/seke/seke19paper/seke19paper_117.pdf"
+  }
+}

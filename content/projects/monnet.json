@@ -7,16 +7,36 @@
     "es": "MONNET"
   },
   "description": {
-    "en": "Multilingual ontologies for networked knowledge.",
-    "es": "Ontologías multilingües para el conocimiento en red."
+    "en": "Multilingual ontologies for access to knowledge across language barriers.",
+    "es": "Ontologías multilingües para acceder al conocimiento más allá de las barreras del idioma."
   },
-  "source": "https://oeg.fi.upm.es/index.php/en/completedprojects/69-monnet/",
+  "source": "https://oeg.fi.upm.es/index.php/en/completedprojects/69-monnet/index.html",
   "researchAreaIds": [
     "natural-language"
   ],
-  "personIds": [],
+  "personIds": [
+    "asun",
+    "emontiel"
+  ],
   "projectIds": [],
   "featured": true,
   "status": "historical",
-  "photo": "/media/monnet.png"
+  "photo": "/media/monnet.png",
+  "body": {
+    "en": [
+      "MONNET investigated how ontologies and linguistic information can support integrated access to multilingual knowledge. The project addressed ontology localisation and the connection between conceptual models and the languages used by different communities."
+    ],
+    "es": [
+      "MONNET investigó cómo las ontologías y la información lingüística facilitan el acceso integrado al conocimiento multilingüe. El proyecto abordó la localización de ontologías y la conexión entre los modelos conceptuales y los idiomas de distintas comunidades."
+    ]
+  },
+  "objectives": {
+    "en": [
+      "Multilingual ontologies for access to knowledge across language barriers."
+    ],
+    "es": [
+      "Ontologías multilingües para acceder al conocimiento más allá de las barreras del idioma."
+    ]
+  },
+  "url": "http://cordis.europa.eu/fp7/ict/language-technologies/project-monnet_en.html"
 }

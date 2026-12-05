@@ -7,21 +7,37 @@
     "es": "Mariano Rico"
   },
   "description": {
-    "en": "Mariano Rico is an Associate Professor at the OEG research group, belonging to the Artificial Intelligence Department at Univ. Politécnica de Madrid. From 2004 to 2020 he was a senior researcher at OEG. From 1992 to 2003 he was a R&D engineer and project manager at private companies. For 8 years he held a teaching assistant position at the Escuela Politécnica Superior (UAM). He is responsible for the Spanish chapter of DBpedia (http://es.dbpedia.org).",
-    "es": "Mariano Rico desarrolla su actividad en el Ontology Engineering Group y el Departamento de Inteligencia Artificial de la UPM. Antes de incorporarse al ámbito académico trabajó en ingeniería de I+D y gestión de proyectos. Su perfil lo identifica como responsable del capítulo español de DBpedia."
+    "en": "Mariano Rico combines a background in fundamental physics and computer engineering with research in semantic technologies. His work includes the Spanish chapter of DBpedia and the publication and use of open, structured knowledge.",
+    "es": "Mariano Rico combina su formación en Física Fundamental e Ingeniería Informática con la investigación en tecnologías semánticas. Su actividad incluye el capítulo español de DBpedia y la publicación y utilización de conocimiento abierto y estructurado."
   },
-  "source": "https://oeg.fi.upm.es/index.php/en/teachers/40-marianorico/",
-  "researchAreaIds": [],
+  "source": "https://oeg.fi.upm.es/index.php/es/teachers/mrico.html",
+  "researchAreaIds": [
+    "semantic-web"
+  ],
   "personIds": [],
   "projectIds": [],
   "featured": false,
   "roles": [
     {
       "en": "Associate Professor",
-      "es": "Profesor/a titular"
+      "es": "Profesor Titular de Universidad"
     }
   ],
   "photo": "/media/m-rico.png",
   "affiliationId": "upm",
-  "snapshot": true
+  "snapshot": true,
+  "directoryGroup": "faculty",
+  "photoPosition": "50% 25%",
+  "biography": {
+    "en": [
+      "Mariano Rico combines a background in fundamental physics and computer engineering with research in semantic technologies. His work includes the Spanish chapter of DBpedia and the publication and use of open, structured knowledge."
+    ],
+    "es": [
+      "Mariano Rico combina su formación en Física Fundamental e Ingeniería Informática con la investigación en tecnologías semánticas. Su actividad incluye el capítulo español de DBpedia y la publicación y utilización de conocimiento abierto y estructurado."
+    ]
+  },
+  "links": {
+    "website": "https://sites.google.com/site/marianorico/Home"
+  },
+  "office": "2110"
 }

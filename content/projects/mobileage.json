@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "mobileage",
+  "slug": "mobileage",
+  "title": {
+    "en": "MobileAge",
+    "es": "MobileAge"
+  },
+  "description": {
+    "en": "Open public data and usable mobile services for older people.",
+    "es": "Datos públicos abiertos y servicios móviles usables para personas mayores."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/activeprojects/501-mobileage/index.html",
+  "researchAreaIds": [
+    "semantic-web"
+  ],
+  "personIds": [
+    "ocorcho"
+  ],
+  "projectIds": [],
+  "featured": false,
+  "status": "historical",
+  "photo": "/media/mobileage.png",
+  "body": {
+    "en": [
+      "MobileAge explored how mobile applications and open government data can help older people use digital public services. The project connected technological development with inclusion and participation in civic life."
+    ],
+    "es": [
+      "MobileAge estudió cómo las aplicaciones móviles y los datos abiertos de las administraciones ayudan a las personas mayores a utilizar los servicios públicos digitales. El proyecto relacionó el desarrollo tecnológico con la inclusión y la participación ciudadana."
+    ]
+  },
+  "objectives": {
+    "en": [
+      "Open public data and usable mobile services for older people."
+    ],
+    "es": [
+      "Datos públicos abiertos y servicios móviles usables para personas mayores."
+    ]
+  },
+  "url": "http://www.mobile-age.eu/"
+}

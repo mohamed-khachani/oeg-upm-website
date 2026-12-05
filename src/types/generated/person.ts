@@ -40,6 +40,12 @@ export interface Person {
   links?: {
     [k: string]: string | null;
   };
+  directoryGroup?: "leadership" | "faculty" | "researchers" | "doctoral" | "engineering" | "support";
+  biography?: {
+    en: string[];
+    es: string[];
+  };
+  photoPosition?: string;
 }
 export interface LocalizedText {
   en: string;

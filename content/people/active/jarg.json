@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "jarg",
+  "slug": "jarg",
+  "title": {
+    "en": "José Ángel Ramos Gargantilla",
+    "es": "José Ángel Ramos Gargantilla"
+  },
+  "description": {
+    "en": "José Ángel Ramos Gargantilla combines research in artificial intelligence with the organisation of scientific events. His work at OEG has included international conferences, summer schools and the coordination of the group’s academic activities.",
+    "es": "José Ángel Ramos Gargantilla combina investigación en inteligencia artificial con la organización de eventos científicos. Su actividad en OEG incluye conferencias internacionales, escuelas de verano y coordinación de actividades académicas del grupo."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/phd/54-jarg/index.html",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "roles": [
+    {
+      "en": "Postdoctoral Researcher",
+      "es": "Investigador posdoctoral"
+    }
+  ],
+  "photo": "/media/jarg.png",
+  "affiliationId": "upm",
+  "snapshot": true,
+  "directoryGroup": "researchers",
+  "photoPosition": "50% 25%",
+  "biography": {
+    "en": [
+      "José Ángel Ramos Gargantilla combines research in artificial intelligence with the organisation of scientific events. His work at OEG has included international conferences, summer schools and the coordination of the group’s academic activities."
+    ],
+    "es": [
+      "José Ángel Ramos Gargantilla combina investigación en inteligencia artificial con la organización de eventos científicos. Su actividad en OEG incluye conferencias internacionales, escuelas de verano y coordinación de actividades académicas del grupo."
+    ]
+  },
+  "links": {},
+  "office": "6104"
+}

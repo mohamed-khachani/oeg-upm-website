@@ -7,18 +7,36 @@
     "es": "STARS4ALL"
   },
   "description": {
-    "en": "A collective awareness platform for promoting dark skies.",
-    "es": "Una plataforma de conciencia colectiva para promover cielos oscuros."
+    "en": "Citizen science and collective awareness for the protection of dark skies.",
+    "es": "Ciencia ciudadana y conciencia colectiva para proteger los cielos oscuros."
   },
-  "source": "https://oeg.fi.upm.es/index.php/en/activeprojects/504-stars4all/",
+  "source": "https://oeg.fi.upm.es/index.php/en/activeprojects/504-stars4all/index.html",
   "researchAreaIds": [
     "semantic-web"
   ],
   "personIds": [
-    "ocorcho"
+    "ocorcho",
+    "eguardia"
   ],
   "projectIds": [],
   "featured": true,
   "status": "historical",
-  "photo": "/media/stars4all.png"
+  "photo": "/media/stars4all.png",
+  "body": {
+    "en": [
+      "STARS4ALL connected citizens, communities and researchers around the effects of artificial light at night. Its activities encouraged people to understand light pollution and take part in initiatives that preserve the darkness of the night sky."
+    ],
+    "es": [
+      "STARS4ALL conectó a ciudadanía, comunidades e investigadores en torno a los efectos de la iluminación artificial nocturna. Sus actividades promovieron la comprensión de la contaminación lumínica y la participación en iniciativas para preservar la oscuridad del cielo nocturno."
+    ]
+  },
+  "objectives": {
+    "en": [
+      "Citizen science and collective awareness for the protection of dark skies."
+    ],
+    "es": [
+      "Ciencia ciudadana y conciencia colectiva para proteger los cielos oscuros."
+    ]
+  },
+  "url": "http://www.stars4all.eu/"
 }

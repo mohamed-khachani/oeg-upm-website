@@ -7,21 +7,39 @@
     "es": "María Poveda Villalón"
   },
   "description": {
-    "en": "María Poveda Villalón is a researcher at the Ontology Engineering Group of Universidad Politécnica de Madrid. Her research focuses on Ontology Engineering, Knowledge Representation and the Semantic Web.",
-    "es": "María Poveda Villalón desarrolla su actividad investigadora en el Ontology Engineering Group de la Universidad Politécnica de Madrid. Sus líneas de trabajo abarcan ingeniería ontológica, representación del conocimiento y Web Semántica."
+    "en": "María Poveda Villalón is an Associate Professor at Universidad Politécnica de Madrid. Her research focuses on ontology engineering, the Semantic Web and Linked Data, with particular attention to methods and tools that support ontology development and evaluation.",
+    "es": "María Poveda Villalón es profesora titular en la Universidad Politécnica de Madrid. Investiga en ingeniería ontológica, Web Semántica y datos enlazados, con especial atención a los métodos y herramientas de desarrollo y evaluación de ontologías."
   },
-  "source": "https://oeg.fi.upm.es/index.php/en/teachers/14-mpoveda/",
-  "researchAreaIds": [],
+  "source": "https://oeg.fi.upm.es/index.php/es/teachers/mpoveda.html",
+  "researchAreaIds": [
+    "ontology-engineering",
+    "semantic-web"
+  ],
   "personIds": [],
   "projectIds": [],
   "featured": false,
   "roles": [
     {
-      "en": "Faculty member",
-      "es": "Personal docente"
+      "en": "Associate Professor",
+      "es": "Profesora Titular de Universidad"
     }
   ],
   "photo": "/media/mpoveda.png",
   "affiliationId": "upm",
-  "snapshot": true
+  "snapshot": true,
+  "directoryGroup": "faculty",
+  "photoPosition": "50% 25%",
+  "biography": {
+    "en": [
+      "María Poveda Villalón is an Associate Professor at Universidad Politécnica de Madrid. Her research focuses on ontology engineering, the Semantic Web and Linked Data, with particular attention to methods and tools that support ontology development and evaluation."
+    ],
+    "es": [
+      "María Poveda Villalón es profesora titular en la Universidad Politécnica de Madrid. Investiga en ingeniería ontológica, Web Semántica y datos enlazados, con especial atención a los métodos y herramientas de desarrollo y evaluación de ontologías."
+    ]
+  },
+  "links": {
+    "website": "https://mariapoveda.github.io/",
+    "linkedin": "https://www.linkedin.com/in/mpovedavillalon"
+  },
+  "office": "3205"
 }

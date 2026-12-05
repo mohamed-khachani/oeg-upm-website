@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "ontoology-support",
+  "slug": "ontoology-support",
+  "title": {
+    "en": "Automating ontology engineering support activities with OnToology",
+    "es": "Automating ontology engineering support activities with OnToology"
+  },
+  "description": {
+    "en": "OnToology connects ontology development to collaborative Git workflows. The approach automates documentation, evaluation, publication and version management, helping teams keep supporting resources aligned with successive ontology releases.",
+    "es": "OnToology conecta el desarrollo de ontologías con flujos colaborativos basados en Git. Automatiza documentación, evaluación, publicación y gestión de versiones para que los recursos de apoyo evolucionen junto con cada nueva versión de la ontología."
+  },
+  "source": "https://portalcientifico.upm.es/en/ipublic/item/5654480",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "authors": [
+    {
+      "name": "Ahmad Alobaid",
+      "personId": null
+    },
+    {
+      "name": "Daniel Garijo",
+      "personId": "dgarijo"
+    },
+    {
+      "name": "María Poveda-Villalón",
+      "personId": "mpoveda"
+    },
+    {
+      "name": "Idafen Santana-Pérez",
+      "personId": null
+    },
+    {
+      "name": "Alba Fernández-Izquierdo",
+      "personId": null
+    },
+    {
+      "name": "Oscar Corcho",
+      "personId": "ocorcho"
+    }
+  ],
+  "year": 2019,
+  "venue": "Journal of Web Semantics",
+  "doi": "10.1016/j.websem.2018.09.003",
+  "type": "article",
+  "openAccess": true,
+  "bibtex": "@article{ontoology-support2019,\n  title = {Automating ontology engineering support activities with OnToology},\n  author = {Alobaid, Ahmad and Garijo, Daniel and Poveda-Villalón, María and Santana-Pérez, Idafen and Fernández-Izquierdo, Alba and Corcho, Oscar},\n  year = {2019},\n  journal = {Journal of Web Semantics},\n  volume = {57},\n  pages = {100472},\n  doi = {10.1016/j.websem.2018.09.003},\n  publisher = {Elsevier},\n  url = {https://doi.org/10.1016/j.websem.2018.09.003}\n}",
+  "volume": "57",
+  "pages": "100472",
+  "publisher": "Elsevier",
+  "links": {
+    "paper": "https://doi.org/10.1016/j.websem.2018.09.003",
+    "pdf": "https://dgarijo.com/papers/JWSsupporting.pdf"
+  }
+}

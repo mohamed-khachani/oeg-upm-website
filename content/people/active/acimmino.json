@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "acimmino",
+  "slug": "acimmino",
+  "title": {
+    "en": "Andrea Cimmino",
+    "es": "Andrea Cimmino"
+  },
+  "description": {
+    "en": "Andrea Cimmino is a faculty member at Universidad Politécnica de Madrid. His research studies data interlinking using genetic programming and semantic interoperability, with the aim of connecting information across heterogeneous sources.",
+    "es": "Andrea Cimmino es profesor de la Universidad Politécnica de Madrid. Investiga en enlazado de datos mediante programación genética e interoperabilidad semántica, con el objetivo de conectar información procedente de fuentes heterogéneas."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/es/teachers/acimmino.html",
+  "researchAreaIds": [
+    "semantic-web",
+    "data-integration"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "roles": [
+    {
+      "en": "Permanent Faculty Member",
+      "es": "Profesor Permanente Laboral"
+    }
+  ],
+  "photo": "/media/acimmino.jpg",
+  "affiliationId": "upm",
+  "snapshot": true,
+  "directoryGroup": "faculty",
+  "photoPosition": "50% 25%",
+  "biography": {
+    "en": [
+      "Andrea Cimmino is a faculty member at Universidad Politécnica de Madrid. His research studies data interlinking using genetic programming and semantic interoperability, with the aim of connecting information across heterogeneous sources."
+    ],
+    "es": [
+      "Andrea Cimmino es profesor de la Universidad Politécnica de Madrid. Investiga en enlazado de datos mediante programación genética e interoperabilidad semántica, con el objetivo de conectar información procedente de fuentes heterogéneas."
+    ]
+  },
+  "links": {
+    "dblp": "https://dblp.uni-trier.de/pers/hd/c/Cimmino:Andrea"
+  },
+  "office": "1101"
+}

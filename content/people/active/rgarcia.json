@@ -7,24 +7,40 @@
     "es": "Raúl García-Castro"
   },
   "description": {
-    "en": "Dr. Raúl García-Castro is Assistant Professor at the Computer Science School at Universidad Politécnica de Madrid (UPM), Spain. After three years as a software engineer, since he graduated in Computer Science (2003) he has been working at UPM in the Ontology Engineering Group in several European and Spanish research projects.",
-    "es": "Raúl García-Castro forma parte del Ontology Engineering Group de la Universidad Politécnica de Madrid. Su investigación se centra en la evaluación comparativa de tecnologías semánticas, la ingeniería ontológica y la integración de aplicaciones. Su trayectoria incluye experiencia en ingeniería de software y proyectos de investigación europeos y españoles."
+    "en": "Raúl García-Castro is a Full Professor at Universidad Politécnica de Madrid. His research focuses on benchmarking semantic technologies, ontology engineering and application integration, connecting software engineering with the evaluation of interoperable systems.",
+    "es": "Raúl García-Castro es catedrático de la Universidad Politécnica de Madrid. Investiga en evaluación comparativa de tecnologías semánticas, ingeniería ontológica e integración de aplicaciones, conectando la ingeniería del software con la evaluación de sistemas interoperables."
   },
-  "source": "https://oeg.fi.upm.es/index.php/en/teachers/12-rgarcia/",
+  "source": "https://oeg.fi.upm.es/index.php/es/teachers/rgarcia.html",
   "researchAreaIds": [
     "semantic-web",
-    "data-integration"
+    "data-integration",
+    "ontology-engineering"
   ],
   "personIds": [],
   "projectIds": [],
   "featured": false,
   "roles": [
     {
-      "en": "Associate Professor",
-      "es": "Profesor/a titular"
+      "en": "Full Professor",
+      "es": "Catedrático de Universidad"
     }
   ],
-  "photo": "/media/r-garcia.png",
+  "photo": "/media/rgarcia-portrait.jpg",
   "affiliationId": "upm",
-  "snapshot": true
+  "snapshot": true,
+  "directoryGroup": "faculty",
+  "photoPosition": "50% 25%",
+  "biography": {
+    "en": [
+      "Raúl García-Castro is a Full Professor at Universidad Politécnica de Madrid. His research focuses on benchmarking semantic technologies, ontology engineering and application integration, connecting software engineering with the evaluation of interoperable systems."
+    ],
+    "es": [
+      "Raúl García-Castro es catedrático de la Universidad Politécnica de Madrid. Investiga en evaluación comparativa de tecnologías semánticas, ingeniería ontológica e integración de aplicaciones, conectando la ingeniería del software con la evaluación de sistemas interoperables."
+    ]
+  },
+  "links": {
+    "website": "http://www.garcia-castro.com/",
+    "scopus": "https://www.scopus.com/authid/detail.uri?authorId=13404965900"
+  },
+  "office": "2110"
 }

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "widoco-documentation",
+  "slug": "widoco-documentation",
+  "title": {
+    "en": "WIDOCO: A Wizard for Documenting Ontologies",
+    "es": "WIDOCO: A Wizard for Documenting Ontologies"
+  },
+  "description": {
+    "en": "WIDOCO guides vocabulary authors through the creation of readable ontology documentation. It brings together term descriptions, diagrams, metadata checks and change summaries in linked HTML pages that developers can extend for their users.",
+    "es": "WIDOCO guía la creación de documentación legible para vocabularios y ontologías. Reúne descripciones de términos, diagramas, comprobaciones de metadatos y resúmenes de cambios en páginas HTML enlazadas que los desarrolladores pueden ampliar."
+  },
+  "source": "https://iswc2017.semanticweb.org/paper-138/",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "authors": [
+    {
+      "name": "Daniel Garijo",
+      "personId": "dgarijo"
+    }
+  ],
+  "year": 2017,
+  "venue": "The Semantic Web – ISWC 2017",
+  "doi": "10.1007/978-3-319-68204-4_9",
+  "type": "conference",
+  "openAccess": true,
+  "bibtex": "@inproceedings{widoco-documentation2017,\n  title = {WIDOCO: A Wizard for Documenting Ontologies},\n  author = {Garijo, Daniel},\n  year = {2017},\n  booktitle = {The Semantic Web – ISWC 2017},\n  pages = {94--102},\n  doi = {10.1007/978-3-319-68204-4_9},\n  publisher = {Springer},\n  url = {https://doi.org/10.1007/978-3-319-68204-4_9}\n}",
+  "pages": "94-102",
+  "publisher": "Springer",
+  "links": {
+    "paper": "https://doi.org/10.1007/978-3-319-68204-4_9",
+    "pdf": "https://dgarijo.com/papers/widoco-iswc2017.pdf",
+    "repository": "https://github.com/dgarijo/Widoco"
+  }
+}

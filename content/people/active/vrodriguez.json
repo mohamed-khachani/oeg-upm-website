@@ -7,8 +7,8 @@
     "es": "Víctor Rodríguez Doncel"
   },
   "description": {
-    "en": "Víctor Rodríguez Doncel is listed as an Associate Professor in the official Ontology Engineering Group directory at Universidad Politécnica de Madrid. His original profile links to his professional blog.",
-    "es": "Víctor Rodríguez Doncel figura como profesor titular en el directorio del Ontology Engineering Group de la Universidad Politécnica de Madrid. Su perfil original enlaza a su blog profesional."
+    "en": "Víctor Rodríguez Doncel is an Associate Professor at Universidad Politécnica de Madrid, working in the Ontology Engineering Group. His academic activity connects artificial intelligence with semantic technologies.",
+    "es": "Víctor Rodríguez Doncel es profesor titular de la Universidad Politécnica de Madrid e investigador del Ontology Engineering Group. Su actividad académica conecta la inteligencia artificial con las tecnologías semánticas."
   },
   "source": "https://oeg.fi.upm.es/index.php/en/teachers/284-vrodriguez/",
   "researchAreaIds": [],
@@ -23,5 +23,17 @@
   ],
   "photo": "/media/vrodriguez.png",
   "affiliationId": "upm",
-  "snapshot": true
+  "snapshot": true,
+  "directoryGroup": "faculty",
+  "biography": {
+    "en": [
+      "Víctor Rodríguez Doncel is an Associate Professor at Universidad Politécnica de Madrid, working in the Ontology Engineering Group. His academic activity connects artificial intelligence with semantic technologies."
+    ],
+    "es": [
+      "Víctor Rodríguez Doncel es profesor titular de la Universidad Politécnica de Madrid e investigador del Ontology Engineering Group. Su actividad académica conecta la inteligencia artificial con las tecnologías semánticas."
+    ]
+  },
+  "links": {
+    "website": "http://www.cosasbuenas.es/blog"
+  }
 }

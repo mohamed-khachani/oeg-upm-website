@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "lmvilches",
+  "slug": "lmvilches",
+  "title": {
+    "en": "Luis M. Vilches Blázquez",
+    "es": "Luis M. Vilches Blázquez"
+  },
+  "description": {
+    "en": "Luis Manuel Vilches Blázquez is a faculty member at the School of Surveying, Geodesy and Cartography of Universidad Politécnica de Madrid. His research interests focus on semantic conflation and the integration of geospatial information.",
+    "es": "Luis Manuel Vilches Blázquez es profesor en la Escuela Técnica Superior de Ingenieros en Topografía, Geodesia y Cartografía de la Universidad Politécnica de Madrid. Sus intereses de investigación se centran en la conflación semántica y la integración de información geoespacial."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/es/teachers/lmvilches.html",
+  "researchAreaIds": [
+    "semantic-web",
+    "data-integration"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "roles": [
+    {
+      "en": "Permanent Faculty Member",
+      "es": "Profesor Permanente Laboral"
+    }
+  ],
+  "photo": null,
+  "affiliationId": "upm",
+  "snapshot": true,
+  "directoryGroup": "faculty",
+  "photoPosition": "50% 25%",
+  "biography": {
+    "en": [
+      "Luis Manuel Vilches Blázquez is a faculty member at the School of Surveying, Geodesy and Cartography of Universidad Politécnica de Madrid. His research interests focus on semantic conflation and the integration of geospatial information."
+    ],
+    "es": [
+      "Luis Manuel Vilches Blázquez es profesor en la Escuela Técnica Superior de Ingenieros en Topografía, Geodesia y Cartografía de la Universidad Politécnica de Madrid. Sus intereses de investigación se centran en la conflación semántica y la integración de información geoespacial."
+    ]
+  },
+  "links": {},
+  "office": "432"
+}

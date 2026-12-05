@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "astrea-shacl",
+  "slug": "astrea-shacl",
+  "title": {
+    "en": "Astrea: Automatic Generation of SHACL Shapes from Ontologies",
+    "es": "Astrea: Automatic Generation of SHACL Shapes from Ontologies"
+  },
+  "description": {
+    "en": "Astrea derives data-validation shapes from the constraints already expressed in ontologies. Its knowledge graph of mappings connects ontology patterns with SHACL patterns, reducing the manual effort needed to create reusable checks for RDF data.",
+    "es": "Astrea obtiene formas de validación a partir de las restricciones expresadas en las ontologías. Su grafo de mapeos relaciona patrones ontológicos con patrones SHACL y reduce el trabajo manual necesario para comprobar la calidad de datos RDF."
+  },
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7250618/",
+  "researchAreaIds": [
+    "ontology-engineering",
+    "data-integration"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "authors": [
+    {
+      "name": "Andrea Cimmino",
+      "personId": null
+    },
+    {
+      "name": "Alba Fernández-Izquierdo",
+      "personId": null
+    },
+    {
+      "name": "Raúl García-Castro",
+      "personId": "rgarcia"
+    }
+  ],
+  "year": 2020,
+  "venue": "The Semantic Web · ESWC 2020",
+  "doi": "10.1007/978-3-030-49461-2_29",
+  "type": "conference",
+  "openAccess": true,
+  "bibtex": "@inproceedings{astrea-shacl2020,\n  title = {Astrea: Automatic Generation of SHACL Shapes from Ontologies},\n  author = {Cimmino, Andrea and Fernández-Izquierdo, Alba and García-Castro, Raúl},\n  year = {2020},\n  booktitle = {The Semantic Web · ESWC 2020},\n  pages = {497--513},\n  doi = {10.1007/978-3-030-49461-2_29},\n  publisher = {Springer},\n  url = {https://doi.org/10.1007/978-3-030-49461-2_29}\n}",
+  "pages": "497-513",
+  "publisher": "Springer",
+  "links": {
+    "paper": "https://doi.org/10.1007/978-3-030-49461-2_29",
+    "repository": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7250618/"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "helio",
+  "slug": "helio",
+  "title": {
+    "en": "Helio",
+    "es": "Helio"
+  },
+  "description": {
+    "en": "Semantic data integration from heterogeneous sources through a common knowledge representation.",
+    "es": "Integración semántica de fuentes heterogéneas mediante una representación común del conocimiento."
+  },
+  "source": "https://www.upm.es/recursosidi/map/ontology-engineering-group/",
+  "researchAreaIds": [
+    "data-integration"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://helio.linkeddata.es/",
+  "photo": null
+}

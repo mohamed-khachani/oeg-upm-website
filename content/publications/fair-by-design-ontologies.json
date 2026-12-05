@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "fair-by-design-ontologies",
+  "slug": "fair-by-design-ontologies",
+  "title": {
+    "en": "Ontology Engineering and the FAIR principles: A Gap Analysis toward a FAIR-by-design methodology",
+    "es": "Ontology Engineering and the FAIR principles: A Gap Analysis toward a FAIR-by-design methodology"
+  },
+  "description": {
+    "en": "Making an ontology FAIR should begin during its design rather than at the end of development. This analysis maps FAIR guidance and assessment methods to ontology engineering activities, showing where the lifecycle still lacks concrete recommendations.",
+    "es": "La aplicación de los principios FAIR puede comenzar durante el diseño de una ontología. Este análisis relaciona las guías y métodos de evaluación FAIR con las actividades de ingeniería ontológica para identificar las fases que todavía necesitan recomendaciones concretas."
+  },
+  "source": "https://ceur-ws.org/Vol-3882/foam-4.pdf",
+  "researchAreaIds": [
+    "ontology-engineering",
+    "semantic-science"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": true,
+  "authors": [
+    {
+      "name": "María Poveda-Villalón",
+      "personId": "mpoveda"
+    },
+    {
+      "name": "Daniel Garijo",
+      "personId": "dgarijo"
+    },
+    {
+      "name": "Alejandra N. Gonzalez-Beltran",
+      "personId": null
+    },
+    {
+      "name": "Clement Jonquet",
+      "personId": null
+    },
+    {
+      "name": "Yann Le Franc",
+      "personId": null
+    }
+  ],
+  "year": 2024,
+  "venue": "Joint Ontology Workshops (JOWO 2024) · FOAM",
+  "doi": null,
+  "type": "conference",
+  "openAccess": true,
+  "bibtex": "@inproceedings{fair-by-design-ontologies2024,\n  title = {Ontology Engineering and the FAIR principles: A Gap Analysis toward a FAIR-by-design methodology},\n  author = {Poveda-Villalón, María and Garijo, Daniel and Gonzalez-Beltran, Alejandra N. and Jonquet, Clement and Le Franc, Yann},\n  year = {2024},\n  booktitle = {Joint Ontology Workshops (JOWO 2024) · FOAM},\n  volume = {3882},\n  publisher = {CEUR-WS.org},\n  url = {https://ceur-ws.org/Vol-3882/foam-4.pdf}\n}",
+  "volume": "3882",
+  "publisher": "CEUR-WS.org",
+  "links": {
+    "paper": "https://ceur-ws.org/Vol-3882/foam-4.pdf"
+  }
+}

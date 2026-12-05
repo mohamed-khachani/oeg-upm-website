@@ -7,10 +7,10 @@
     "es": "Benchmarking Semantic Web technology"
   },
   "description": {
-    "en": "Bibliographic record migrated from the official OEG website. Consult the original source for the full text.",
-    "es": "Registro bibliográfico migrado de la web oficial de OEG. Consulta la fuente original para acceder al texto completo."
+    "en": "A study of how to evaluate and compare Semantic Web technology systematically. The book develops benchmarking methods for semantic software, connecting evaluation criteria, test design and reproducible experiments.",
+    "es": "Un estudio sobre la evaluación y comparación sistemática de tecnologías de la Web Semántica. El libro desarrolla métodos de benchmarking que relacionan criterios de evaluación, diseño de pruebas y experimentos reproducibles."
   },
-  "source": "https://oeg.fi.upm.es/index.php/en/teachers/12-rgarcia/",
+  "source": "https://www.w3.org/2001/sw/wiki/Books",
   "researchAreaIds": [
     "semantic-web"
   ],
@@ -28,5 +28,10 @@
   "doi": null,
   "type": "book",
   "openAccess": false,
-  "bibtex": "@book{benchmarking2010,\n  title = {Benchmarking Semantic Web technology},\n  author = {Raúl García-Castro},\n  year = {2010},\n  publisher = {Studies on the Semantic Web, vol. 3 · AKA Verlag / IOS Press}\n}"
+  "bibtex": "@book{benchmarking2010,\n  title = {Benchmarking Semantic Web technology},\n  author = {García-Castro, Raúl},\n  year = {2010},\n  publisher = {Studies on the Semantic Web, vol. 3 · AKA Verlag / IOS Press},\n  volume = {3},\n  url = {https://www.w3.org/2001/sw/wiki/Books}\n}",
+  "publisher": "AKA Verlag / IOS Press",
+  "volume": "3",
+  "links": {
+    "paper": "https://www.w3.org/2001/sw/wiki/Books"
+  }
 }

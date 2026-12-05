@@ -1,0 +1,394 @@
+{
+  "home": {
+    "src": "/editorial/campus-informatics.webp",
+    "alt": {
+      "en": "School of Computer Engineering, Universidad Politécnica de Madrid, Montegancedo campus",
+      "es": "Escuela Técnica Superior de Ingenieros Informáticos de la UPM, campus de Montegancedo"
+    },
+    "credit": "Santiago Urueña Pascual · Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:UPM-FI--Bloque-5.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "position": "50% 61%"
+  },
+  "about": {
+    "src": "/editorial/campus-montegancedo.webp",
+    "alt": {
+      "en": "Glass façade and gardens at the UPM Computer Science Faculty",
+      "es": "Fachada acristalada y jardines de la Facultad de Informática de la UPM"
+    },
+    "credit": "Santiago Urueña Pascual · Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:UPM-FI--12--Bloque_4.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "position": "50% 50%"
+  },
+  "research": {
+    "ontology-engineering": {
+      "src": "/editorial/computing-circuits.webp",
+      "alt": {
+        "en": "Electronic components and connections on a computer motherboard",
+        "es": "Componentes electrónicos y conexiones en una placa de ordenador"
+      },
+      "credit": "Jakub Pabis · Unsplash",
+      "source": "https://unsplash.com/photos/close-up-of-a-computer-motherboard-with-many-components-i5Ugf0xc22Q",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "position": "50% 50%"
+    },
+    "semantic-web": {
+      "src": "/editorial/data-infrastructure.webp",
+      "alt": {
+        "en": "Rows of server racks in a data centre",
+        "es": "Filas de servidores en un centro de datos"
+      },
+      "credit": "imgix · Unsplash",
+      "source": "https://unsplash.com/photos/server-racks-in-data-center-klWUhr-wPJ8",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "position": "50% 50%"
+    },
+    "natural-language": {
+      "src": "/editorial/language-library.webp",
+      "alt": {
+        "en": "Books in a Bilbao bookshop, illustrating language and shared knowledge",
+        "es": "Libros en una librería de Bilbao: lenguaje y conocimiento compartido"
+      },
+      "credit": "Iñaki del Olmo · Unsplash",
+      "source": "https://unsplash.com/photos/assorted-title-of-books-piled-in-the-shelves-NIJuEQw0RKg",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "position": "50% 50%"
+    },
+    "semantic-science": {
+      "src": "/editorial/earth-at-night.webp",
+      "alt": {
+        "en": "NASA Black Marble composite of the Americas at night",
+        "es": "Composición Black Marble de la NASA: las Américas de noche"
+      },
+      "credit": "NASA Earth Observatory · NOAA / Suomi NPP",
+      "source": "https://science.nasa.gov/earth/earth-observatory/earth-at-night/spheres-and-animations/",
+      "license": "NASA educational and informational use",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "position": "50% 50%"
+    },
+    "data-integration": {
+      "src": "/editorial/computing-circuits.webp",
+      "alt": {
+        "en": "Electronic components and connections on a computer motherboard",
+        "es": "Componentes electrónicos y conexiones en una placa de ordenador"
+      },
+      "credit": "Jakub Pabis · Unsplash",
+      "source": "https://unsplash.com/photos/close-up-of-a-computer-motherboard-with-many-components-i5Ugf0xc22Q",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "position": "50% 50%"
+    }
+  },
+  "blog": {
+    "398-asun-vice-rector-research-innovation-doctoral-studies-upm": {
+      "src": "/editorial/asuncion-gomez-perez.webp",
+      "alt": {
+        "en": "Asunción Gómez-Pérez",
+        "es": "Asunción Gómez-Pérez"
+      },
+      "credit": "OEG · Universidad Politécnica de Madrid",
+      "source": "https://oeg.fi.upm.es/index.php/en/last-news/413-agp-academy-sciences/",
+      "license": "Official OEG website material",
+      "licenseUrl": "https://oeg.fi.upm.es/",
+      "position": "50% 50%"
+    },
+    "403-discurso-asun": {
+      "src": "/editorial/asuncion-gomez-perez.webp",
+      "alt": {
+        "en": "Asunción Gómez-Pérez",
+        "es": "Asunción Gómez-Pérez"
+      },
+      "credit": "OEG · Universidad Politécnica de Madrid",
+      "source": "https://oeg.fi.upm.es/index.php/en/last-news/413-agp-academy-sciences/",
+      "license": "Official OEG website material",
+      "licenseUrl": "https://oeg.fi.upm.es/",
+      "position": "50% 50%"
+    },
+    "407-proyectos-oeg": {
+      "src": "/editorial/aporta-event.webp",
+      "alt": {
+        "en": "Mariano Rico at the Desafío Aporta awards ceremony",
+        "es": "Mariano Rico en el acto del Desafío Aporta"
+      },
+      "credit": "OEG · Universidad Politécnica de Madrid",
+      "source": "https://oeg.fi.upm.es/index.php/en/last-news/408-mariano-rico-galardonado/",
+      "license": "Official OEG website material",
+      "licenseUrl": "https://oeg.fi.upm.es/",
+      "position": "50% 50%"
+    },
+    "408-mariano-rico-galardonado": {
+      "src": "/editorial/aporta-event.webp",
+      "alt": {
+        "en": "Mariano Rico at the Desafío Aporta awards ceremony",
+        "es": "Mariano Rico en el acto del Desafío Aporta"
+      },
+      "credit": "OEG · Universidad Politécnica de Madrid",
+      "source": "https://oeg.fi.upm.es/index.php/en/last-news/408-mariano-rico-galardonado/",
+      "license": "Official OEG website material",
+      "licenseUrl": "https://oeg.fi.upm.es/",
+      "position": "50% 50%"
+    },
+    "412-summer-code-2018": {
+      "src": "/editorial/open-summer-code.webp",
+      "alt": {
+        "en": "Open Summer of Code 2018 community event",
+        "es": "Encuentro de Open Summer of Code 2018"
+      },
+      "credit": "OEG · Universidad Politécnica de Madrid",
+      "source": "https://oeg.fi.upm.es/index.php/en/last-news/412-summer-code-2018/",
+      "license": "Official OEG website material",
+      "licenseUrl": "https://oeg.fi.upm.es/",
+      "position": "50% 50%"
+    },
+    "413-agp-academy-sciences": {
+      "src": "/editorial/asuncion-gomez-perez.webp",
+      "alt": {
+        "en": "Asunción Gómez-Pérez",
+        "es": "Asunción Gómez-Pérez"
+      },
+      "credit": "OEG · Universidad Politécnica de Madrid",
+      "source": "https://oeg.fi.upm.es/index.php/en/last-news/413-agp-academy-sciences/",
+      "license": "Official OEG website material",
+      "licenseUrl": "https://oeg.fi.upm.es/",
+      "position": "50% 50%"
+    },
+    "409-modelo-captura-datos": {
+      "src": "/editorial/research-community.webp",
+      "alt": {
+        "en": "OEG research activity on data capture and video games",
+        "es": "Actividad investigadora de OEG sobre captura de datos y videojuegos"
+      },
+      "credit": "OEG · Universidad Politécnica de Madrid",
+      "source": "https://oeg.fi.upm.es/index.php/en/last-news/409-modelo-captura-datos/",
+      "license": "Official OEG website material",
+      "licenseUrl": "https://oeg.fi.upm.es/",
+      "position": "50% 50%"
+    },
+    "406-acercando-ciencia-ciudadana": {
+      "src": "/editorial/science-community.webp",
+      "alt": {
+        "en": "An OEG outreach classroom session with students",
+        "es": "Sesión de divulgación de OEG con estudiantes"
+      },
+      "credit": "OEG · Universidad Politécnica de Madrid",
+      "source": "https://oeg.fi.upm.es/index.php/es/last-news/406-acercando-ciencia-ciudadana/",
+      "license": "Official OEG website material",
+      "licenseUrl": "https://oeg.fi.upm.es/",
+      "position": "50% 50%"
+    },
+    "knowledge-graphs-in-practice": {
+      "src": "/editorial/data-infrastructure.webp",
+      "alt": {
+        "en": "Rows of server racks in a data centre",
+        "es": "Filas de servidores en un centro de datos"
+      },
+      "credit": "imgix · Unsplash",
+      "source": "https://unsplash.com/photos/server-racks-in-data-center-klWUhr-wPJ8",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "position": "50% 50%"
+    },
+    "ontology-quality-by-design": {
+      "src": "/editorial/computing-circuits.webp",
+      "alt": {
+        "en": "Electronic components and connections on a computer motherboard",
+        "es": "Componentes electrónicos y conexiones en una placa de ordenador"
+      },
+      "credit": "Jakub Pabis · Unsplash",
+      "source": "https://unsplash.com/photos/close-up-of-a-computer-motherboard-with-many-components-i5Ugf0xc22Q",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "position": "50% 50%"
+    },
+    "from-data-to-reusable-science": {
+      "src": "/editorial/earth-at-night.webp",
+      "alt": {
+        "en": "NASA Black Marble composite of the Americas at night",
+        "es": "Composición Black Marble de la NASA: las Américas de noche"
+      },
+      "credit": "NASA Earth Observatory · NOAA / Suomi NPP",
+      "source": "https://science.nasa.gov/earth/earth-observatory/earth-at-night/spheres-and-animations/",
+      "license": "NASA educational and informational use",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "position": "50% 50%"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/editorial/science-community.webp",
+      "alt": {
+        "en": "An OEG outreach classroom session with students",
+        "es": "Sesión de divulgación de OEG con estudiantes"
+      },
+      "credit": "OEG · Universidad Politécnica de Madrid",
+      "source": "https://oeg.fi.upm.es/index.php/es/last-news/406-acercando-ciencia-ciudadana/",
+      "license": "Official OEG website material",
+      "licenseUrl": "https://oeg.fi.upm.es/",
+      "position": "50% 50%"
+    },
+    {
+      "src": "/editorial/open-summer-code.webp",
+      "alt": {
+        "en": "Open Summer of Code 2018 community event",
+        "es": "Encuentro de Open Summer of Code 2018"
+      },
+      "credit": "OEG · Universidad Politécnica de Madrid",
+      "source": "https://oeg.fi.upm.es/index.php/en/last-news/412-summer-code-2018/",
+      "license": "Official OEG website material",
+      "licenseUrl": "https://oeg.fi.upm.es/",
+      "position": "50% 50%"
+    },
+    {
+      "src": "/editorial/research-community.webp",
+      "alt": {
+        "en": "OEG research activity on data capture and video games",
+        "es": "Actividad investigadora de OEG sobre captura de datos y videojuegos"
+      },
+      "credit": "OEG · Universidad Politécnica de Madrid",
+      "source": "https://oeg.fi.upm.es/index.php/en/last-news/409-modelo-captura-datos/",
+      "license": "Official OEG website material",
+      "licenseUrl": "https://oeg.fi.upm.es/",
+      "position": "50% 50%"
+    }
+  ],
+  "editorial": {
+    "campus": {
+      "src": "/editorial/campus-informatics.webp",
+      "alt": {
+        "en": "School of Computer Engineering, Universidad Politécnica de Madrid, Montegancedo campus",
+        "es": "Escuela Técnica Superior de Ingenieros Informáticos de la UPM, campus de Montegancedo"
+      },
+      "credit": "Santiago Urueña Pascual · Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:UPM-FI--Bloque-5.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "position": "50% 61%"
+    },
+    "campusGlass": {
+      "src": "/editorial/campus-montegancedo.webp",
+      "alt": {
+        "en": "Glass façade and gardens at the UPM Computer Science Faculty",
+        "es": "Fachada acristalada y jardines de la Facultad de Informática de la UPM"
+      },
+      "credit": "Santiago Urueña Pascual · Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:UPM-FI--12--Bloque_4.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "position": "50% 50%"
+    },
+    "servers": {
+      "src": "/editorial/data-infrastructure.webp",
+      "alt": {
+        "en": "Rows of server racks in a data centre",
+        "es": "Filas de servidores en un centro de datos"
+      },
+      "credit": "imgix · Unsplash",
+      "source": "https://unsplash.com/photos/server-racks-in-data-center-klWUhr-wPJ8",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "position": "50% 50%"
+    },
+    "circuits": {
+      "src": "/editorial/computing-circuits.webp",
+      "alt": {
+        "en": "Electronic components and connections on a computer motherboard",
+        "es": "Componentes electrónicos y conexiones en una placa de ordenador"
+      },
+      "credit": "Jakub Pabis · Unsplash",
+      "source": "https://unsplash.com/photos/close-up-of-a-computer-motherboard-with-many-components-i5Ugf0xc22Q",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "position": "50% 50%"
+    },
+    "library": {
+      "src": "/editorial/language-library.webp",
+      "alt": {
+        "en": "Books in a Bilbao bookshop, illustrating language and shared knowledge",
+        "es": "Libros en una librería de Bilbao: lenguaje y conocimiento compartido"
+      },
+      "credit": "Iñaki del Olmo · Unsplash",
+      "source": "https://unsplash.com/photos/assorted-title-of-books-piled-in-the-shelves-NIJuEQw0RKg",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "position": "50% 50%"
+    },
+    "earth": {
+      "src": "/editorial/earth-at-night.webp",
+      "alt": {
+        "en": "NASA Black Marble composite of the Americas at night",
+        "es": "Composición Black Marble de la NASA: las Américas de noche"
+      },
+      "credit": "NASA Earth Observatory · NOAA / Suomi NPP",
+      "source": "https://science.nasa.gov/earth/earth-observatory/earth-at-night/spheres-and-animations/",
+      "license": "NASA educational and informational use",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "position": "50% 50%"
+    },
+    "asun": {
+      "src": "/editorial/asuncion-gomez-perez.webp",
+      "alt": {
+        "en": "Asunción Gómez-Pérez",
+        "es": "Asunción Gómez-Pérez"
+      },
+      "credit": "OEG · Universidad Politécnica de Madrid",
+      "source": "https://oeg.fi.upm.es/index.php/en/last-news/413-agp-academy-sciences/",
+      "license": "Official OEG website material",
+      "licenseUrl": "https://oeg.fi.upm.es/",
+      "position": "50% 50%"
+    },
+    "aporta": {
+      "src": "/editorial/aporta-event.webp",
+      "alt": {
+        "en": "Mariano Rico at the Desafío Aporta awards ceremony",
+        "es": "Mariano Rico en el acto del Desafío Aporta"
+      },
+      "credit": "OEG · Universidad Politécnica de Madrid",
+      "source": "https://oeg.fi.upm.es/index.php/en/last-news/408-mariano-rico-galardonado/",
+      "license": "Official OEG website material",
+      "licenseUrl": "https://oeg.fi.upm.es/",
+      "position": "50% 50%"
+    },
+    "summer": {
+      "src": "/editorial/open-summer-code.webp",
+      "alt": {
+        "en": "Open Summer of Code 2018 community event",
+        "es": "Encuentro de Open Summer of Code 2018"
+      },
+      "credit": "OEG · Universidad Politécnica de Madrid",
+      "source": "https://oeg.fi.upm.es/index.php/en/last-news/412-summer-code-2018/",
+      "license": "Official OEG website material",
+      "licenseUrl": "https://oeg.fi.upm.es/",
+      "position": "50% 50%"
+    },
+    "researchCommunity": {
+      "src": "/editorial/research-community.webp",
+      "alt": {
+        "en": "OEG research activity on data capture and video games",
+        "es": "Actividad investigadora de OEG sobre captura de datos y videojuegos"
+      },
+      "credit": "OEG · Universidad Politécnica de Madrid",
+      "source": "https://oeg.fi.upm.es/index.php/en/last-news/409-modelo-captura-datos/",
+      "license": "Official OEG website material",
+      "licenseUrl": "https://oeg.fi.upm.es/",
+      "position": "50% 50%"
+    },
+    "science": {
+      "src": "/editorial/science-community.webp",
+      "alt": {
+        "en": "An OEG outreach classroom session with students",
+        "es": "Sesión de divulgación de OEG con estudiantes"
+      },
+      "credit": "OEG · Universidad Politécnica de Madrid",
+      "source": "https://oeg.fi.upm.es/index.php/es/last-news/406-acercando-ciencia-ciudadana/",
+      "license": "Official OEG website material",
+      "licenseUrl": "https://oeg.fi.upm.es/",
+      "position": "50% 50%"
+    }
+  }
+}

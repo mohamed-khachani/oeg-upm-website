@@ -7,10 +7,10 @@
     "es": "VICINITY"
   },
   "description": {
-    "en": "Interoperability for connected Internet of Things ecosystems.",
-    "es": "Interoperabilidad para ecosistemas conectados del Internet de las Cosas."
+    "en": "Semantic interoperability between Internet of Things platforms.",
+    "es": "Interoperabilidad semántica entre plataformas del Internet de las Cosas."
   },
-  "source": "https://oeg.fi.upm.es/index.php/en/activeprojects/505-vicinity/",
+  "source": "https://oeg.fi.upm.es/index.php/en/activeprojects/505-vicinity/index.html",
   "researchAreaIds": [
     "data-integration"
   ],
@@ -18,5 +18,22 @@
   "projectIds": [],
   "featured": true,
   "status": "historical",
-  "photo": "/media/vicinity.png"
+  "photo": "/media/vicinity.png",
+  "body": {
+    "en": [
+      "VICINITY addressed the fragmentation of IoT systems across disciplines, vendors and standards. Its research sought ways to connect isolated ecosystems while supporting the exchange and interpretation of information across their boundaries."
+    ],
+    "es": [
+      "VICINITY abordó la fragmentación de los sistemas IoT entre disciplinas, proveedores y estándares. Estudió formas de conectar ecosistemas aislados y facilitar el intercambio y la interpretación de información entre ellos."
+    ]
+  },
+  "objectives": {
+    "en": [
+      "Semantic interoperability between Internet of Things platforms."
+    ],
+    "es": [
+      "Interoperabilidad semántica entre plataformas del Internet de las Cosas."
+    ]
+  },
+  "url": "http://www.vicinity-h2020.eu/vicinity/"
 }

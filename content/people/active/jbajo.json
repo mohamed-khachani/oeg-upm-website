@@ -23,5 +23,15 @@
   ],
   "photo": "/media/jbajo.jpg",
   "affiliationId": "upm",
-  "snapshot": true
+  "snapshot": true,
+  "directoryGroup": "faculty",
+  "biography": {
+    "en": [
+      "Javier Bajo is Full Professor at the ETS Ingenieros Informáticos - Universidad Politécnica de Madrid (UPM). He is currently Coordinator of the Research Master in Artificial Intelligence at UPM. Previously, he hold the position of Associate Professor at the Universidad Pontificia de Salamanca (2003 to 2012) and Director of the Data Center in the same University (2010-2012). He obtained a PhD in computer sciences from the Universidad de Salamanca (with honours) (2007) and a Master in E-Commerce in the same University (2006). He obtained a bachelor in computer sciences at the Universidad de Valladolid (2001) and a MsC in computer sciences at the Universidad Pontificia de Salamanca (2003)."
+    ],
+    "es": [
+      "Javier Bajo es catedrático de la Escuela Técnica Superior de Ingenieros Informáticos de la UPM. Su perfil recoge su trayectoria en la Universidad Pontificia de Salamanca y su doctorado en Informática por la Universidad de Salamanca. Su investigación aborda sistemas multiagente, computación social e inteligencia ambiental."
+    ]
+  },
+  "links": {}
 }

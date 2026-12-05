@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "eguardia",
+  "slug": "eguardia",
+  "title": {
+    "en": "Esteban González Guardia",
+    "es": "Esteban González Guardia"
+  },
+  "description": {
+    "en": "Esteban González Guardia is a software engineer whose work connects research platforms and citizen science. He has participated in GLORIA, an open network of robotic telescopes, and in the STARS4ALL initiative on light pollution.",
+    "es": "Esteban González Guardia es ingeniero de software y trabaja en plataformas de investigación y ciencia ciudadana. Ha participado en GLORIA, una red abierta de telescopios robóticos, y en la iniciativa STARS4ALL sobre contaminación lumínica."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/es/phdstudents/egonzalez.html",
+  "researchAreaIds": [
+    "semantic-science",
+    "semantic-web"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "roles": [
+    {
+      "en": "Research Software Engineer",
+      "es": "Ingeniero de software"
+    }
+  ],
+  "photo": "/media/eguardia.png",
+  "affiliationId": "upm",
+  "snapshot": true,
+  "directoryGroup": "engineering",
+  "photoPosition": "50% 25%",
+  "biography": {
+    "en": [
+      "Esteban González Guardia is a software engineer whose work connects research platforms and citizen science. He has participated in GLORIA, an open network of robotic telescopes, and in the STARS4ALL initiative on light pollution."
+    ],
+    "es": [
+      "Esteban González Guardia es ingeniero de software y trabaja en plataformas de investigación y ciencia ciudadana. Ha participado en GLORIA, una red abierta de telescopios robóticos, y en la iniciativa STARS4ALL sobre contaminación lumínica."
+    ]
+  },
+  "links": {},
+  "office": "7201"
+}

@@ -7,10 +7,10 @@
     "es": "The SSN ontology of the W3C semantic sensor network incubator group"
   },
   "description": {
-    "en": "Bibliographic record migrated from the official OEG website. Consult the original source for the full text.",
-    "es": "Registro bibliográfico migrado de la web oficial de OEG. Consulta la fuente original para acceder al texto completo."
+    "en": "The SSN ontology gives sensors, observations and deployments a shared semantic model. The paper explains its OWL 2 representation of sensing capabilities and measurement processes, and illustrates how it supports interoperable sensor information.",
+    "es": "La ontología SSN proporciona un modelo semántico compartido para sensores, observaciones y despliegues. El artículo explica su representación en OWL 2 de capacidades y procesos de medida, y muestra su aplicación a la interoperabilidad de información de sensores."
   },
-  "source": "https://oeg.fi.upm.es/index.php/en/teachers/12-rgarcia/",
+  "source": "https://www.sciencedirect.com/science/article/pii/S1570826812000571",
   "researchAreaIds": [
     "data-integration"
   ],
@@ -108,9 +108,16 @@
     }
   ],
   "year": 2012,
-  "venue": "Web Semantics: Science, Services and Agents on the World Wide Web",
+  "venue": "Journal of Web Semantics",
   "doi": "10.1016/j.websem.2012.05.003",
   "type": "article",
-  "openAccess": false,
-  "bibtex": "@article{ssn2012,\n  title = {The SSN ontology of the W3C semantic sensor network incubator group},\n  author = {Michael Compton and Payam Barnaghi and Luis Bermudez and Raúl García-Castro and Oscar Corcho and Simon Cox and John Graybeal and Manfred Hauswirth and Cory Henson and Arthur Herzog and Vincent Huang and Krzysztof Janowicz and W. David Kelsey and Danh Le Phuoc and Laurent Lefort and Myriam Leggieri and Holger Neuhaus and Andriy Nikolov and Kevin Page and Alexandre Passant and Amit Sheth and Kerry Taylor},\n  year = {2012},\n  journal = {Web Semantics: Science, Services and Agents on the World Wide Web},\n  doi = {10.1016/j.websem.2012.05.003}\n}"
+  "openAccess": true,
+  "bibtex": "@article{ssn2012,\n  title = {The SSN ontology of the W3C semantic sensor network incubator group},\n  author = {Compton, Michael and Barnaghi, Payam and Bermudez, Luis and García-Castro, Raúl and Corcho, Oscar and Cox, Simon and Graybeal, John and Hauswirth, Manfred and Henson, Cory and Herzog, Arthur and Huang, Vincent and Janowicz, Krzysztof and Kelsey, W. David and Le Phuoc, Danh and Lefort, Laurent and Leggieri, Myriam and Neuhaus, Holger and Nikolov, Andriy and Page, Kevin and Passant, Alexandre and Sheth, Amit and Taylor, Kerry},\n  year = {2012},\n  journal = {Journal of Web Semantics},\n  volume = {17},\n  pages = {25--32},\n  doi = {10.1016/j.websem.2012.05.003},\n  publisher = {Elsevier},\n  url = {https://doi.org/10.1016/j.websem.2012.05.003}\n}",
+  "volume": "17",
+  "pages": "25-32",
+  "publisher": "Elsevier",
+  "links": {
+    "paper": "https://doi.org/10.1016/j.websem.2012.05.003",
+    "pdf": "https://people.geog.ucsb.edu/~jano/SSN-XG_SensorOntology.pdf"
+  }
 }

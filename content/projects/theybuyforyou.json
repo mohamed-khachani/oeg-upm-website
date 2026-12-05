@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "theybuyforyou",
+  "slug": "theybuyforyou",
+  "title": {
+    "en": "TheyBuyForYou",
+    "es": "TheyBuyForYou"
+  },
+  "description": {
+    "en": "Knowledge graphs and analytics for public and private procurement.",
+    "es": "Grafos de conocimiento y analítica para contratación pública y privada."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/activeprojects/509-TBFY/index.html",
+  "researchAreaIds": [
+    "semantic-web"
+  ],
+  "personIds": [
+    "ocorcho"
+  ],
+  "projectIds": [],
+  "featured": false,
+  "status": "historical",
+  "photo": "/media/TBFY.jpg",
+  "body": {
+    "en": [
+      "TheyBuyForYou explored decision support for procurement and complex supply chains. Its work connected data and analytics with the needs of buyers, suppliers and organisations that need to interpret business transactions and purchasing information."
+    ],
+    "es": [
+      "TheyBuyForYou estudió el apoyo a la toma de decisiones en contratación y cadenas de suministro complejas. Conectó datos y analítica con las necesidades de compradores, proveedores y organizaciones que deben interpretar transacciones e información de compra."
+    ]
+  },
+  "objectives": {
+    "en": [
+      "Knowledge graphs and analytics for public and private procurement."
+    ],
+    "es": [
+      "Grafos de conocimiento y analítica para contratación pública y privada."
+    ]
+  },
+  "url": "http://theybuyforyou.eu/"
+}

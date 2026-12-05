@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "oasis",
+  "slug": "oasis",
+  "title": {
+    "en": "OASIS",
+    "es": "OASIS"
+  },
+  "description": {
+    "en": "Opening and reusing public data for urban services.",
+    "es": "Apertura y reutilización de datos públicos para servicios urbanos."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/activeprojects/506-oasis/index.html",
+  "researchAreaIds": [
+    "semantic-web"
+  ],
+  "personIds": [
+    "ocorcho"
+  ],
+  "projectIds": [],
+  "featured": false,
+  "status": "historical",
+  "photo": "/media/oasis.png",
+  "body": {
+    "en": [
+      "CEF-OASIS brought together organisations in Belgium and Spain to work on the opening and reuse of data. OEG participated alongside the Consorcio Regional de Transportes de Madrid, connecting semantic technologies with public information and urban applications."
+    ],
+    "es": [
+      "CEF-OASIS reunió a organizaciones de Bélgica y España para trabajar en la apertura y reutilización de datos. OEG participó junto al Consorcio Regional de Transportes de Madrid, conectando tecnologías semánticas, información pública y aplicaciones urbanas."
+    ]
+  },
+  "objectives": {
+    "en": [
+      "Opening and reusing public data for urban services."
+    ],
+    "es": [
+      "Apertura y reutilización de datos públicos para servicios urbanos."
+    ]
+  },
+  "url": "https://oasis.team/"
+}

@@ -109,6 +109,30 @@
         "pattern": "^[a-zA-Z0-9][a-zA-Z0-9-]*$"
       },
       "uniqueItems": true
+    },
+    "body": {
+      "type": "object",
+      "properties": {
+        "en": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "es": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "en",
+        "es"
+      ],
+      "additionalProperties": false
     }
   },
   "required": [

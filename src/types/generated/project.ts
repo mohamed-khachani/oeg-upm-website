@@ -32,6 +32,10 @@ export interface Project {
   links?: {
     [k: string]: string | null;
   };
+  body?: {
+    en: string[];
+    es: string[];
+  };
 }
 export interface LocalizedText {
   en: string;

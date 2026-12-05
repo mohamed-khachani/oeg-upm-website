@@ -14,7 +14,14 @@
   "researchAreaIds": [],
   "personIds": [
     "ocorcho",
-    "rgarcia"
+    "rgarcia",
+    "acimmino",
+    "cbadenes",
+    "dconde",
+    "eamador",
+    "iguillen",
+    "jarenas",
+    "lmvilches"
   ],
   "projectIds": [],
   "featured": true,
@@ -22,5 +29,45 @@
     "IoT",
     "Data integration",
     "Sensors"
-  ]
+  ],
+  "body": {
+    "en": [
+      "Useful information rarely lives in a single system. Databases, sensors, web services and data streams describe overlapping parts of the world using different structures and vocabularies. Combining them requires more than a technical connection: their meaning and the relationships between their concepts must also be aligned.",
+      "Our research investigates semantic methods for accessing and integrating heterogeneous data. Mappings connect source structures with shared models, making it possible to query information through a common representation. This includes approaches that transform data into RDF as well as virtual access techniques that interpret queries over the original sources.",
+      "The Internet of Things adds scale, diversity and time to this challenge. Sensor observations and connected devices produce changing information that must be interpreted alongside more stable data. Semantic descriptions support the integration of these sources and the development of applications that use their context, rather than treating each system as an isolated island."
+    ],
+    "es": [
+      "La información útil rara vez reside en un único sistema. Las bases de datos, los sensores, los servicios web y los flujos de datos describen partes de una misma realidad mediante estructuras y vocabularios diferentes. Combinarlos exige algo más que una conexión técnica: también deben alinearse el significado y las relaciones entre sus conceptos.",
+      "Nuestra investigación estudia métodos semánticos para acceder a datos heterogéneos e integrarlos. Los mapeos conectan las estructuras originales con modelos compartidos y permiten consultar la información mediante una representación común. Este trabajo incluye tanto la transformación a RDF como el acceso virtual, que interpreta las consultas sobre las fuentes originales.",
+      "El Internet de las Cosas añade escala, diversidad y tiempo a este reto. Las observaciones de sensores y los dispositivos conectados generan información cambiante que debe interpretarse junto a datos más estables. Las descripciones semánticas facilitan la integración de esas fuentes y la creación de aplicaciones que aprovechan su contexto, en lugar de tratar cada sistema como una isla."
+    ]
+  },
+  "objectives": {
+    "en": [
+      "Integrate heterogeneous sources through semantic mappings.",
+      "Develop efficient access to relational, streaming and sensor data.",
+      "Support interoperability across connected systems and IoT ecosystems."
+    ],
+    "es": [
+      "Integrar fuentes heterogéneas mediante mapeos semánticos.",
+      "Desarrollar acceso eficiente a datos relacionales, flujos y sensores.",
+      "Facilitar la interoperabilidad entre sistemas conectados y ecosistemas IoT."
+    ]
+  },
+  "topics": {
+    "en": [
+      "Ontology-based data access",
+      "Semantic mappings",
+      "Virtual knowledge graphs",
+      "Sensor data and streams",
+      "IoT interoperability"
+    ],
+    "es": [
+      "Acceso a datos basado en ontologías",
+      "Mapeos semánticos",
+      "Grafos de conocimiento virtuales",
+      "Datos y flujos de sensores",
+      "Interoperabilidad IoT"
+    ]
+  }
 }

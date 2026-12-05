@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "llm-ontology-review",
+  "slug": "llm-ontology-review",
+  "title": {
+    "en": "Large Language Models for Ontology Engineering: A Systematic Literature Review",
+    "es": "Large Language Models for Ontology Engineering: A Systematic Literature Review"
+  },
+  "description": {
+    "en": "A systematic review of how language models support ontology development, from requirements to maintenance. The study examines task definitions, model roles, human involvement and evaluation practices, identifying the need for more consistent benchmarks and reproducible experiments.",
+    "es": "Una revisión sistemática del uso de modelos de lenguaje en el desarrollo de ontologías, desde los requisitos hasta el mantenimiento. El estudio analiza tareas, funciones de los modelos, participación humana y evaluación, y destaca la necesidad de benchmarks coherentes y experimentos reproducibles."
+  },
+  "source": "https://journals.sagepub.com/doi/10.1177/22104968261465514",
+  "researchAreaIds": [
+    "ontology-engineering",
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": true,
+  "authors": [
+    {
+      "name": "Jiayi Li",
+      "personId": null
+    },
+    {
+      "name": "Daniel Garijo",
+      "personId": "dgarijo"
+    },
+    {
+      "name": "María Poveda-Villalón",
+      "personId": "mpoveda"
+    }
+  ],
+  "year": 2026,
+  "venue": "Semantic Web",
+  "doi": "10.1177/22104968261465514",
+  "type": "article",
+  "openAccess": true,
+  "bibtex": "@article{llm-ontology-review2026,\n  title = {Large Language Models for Ontology Engineering: A Systematic Literature Review},\n  author = {Li, Jiayi and Garijo, Daniel and Poveda-Villalón, María},\n  year = {2026},\n  journal = {Semantic Web},\n  doi = {10.1177/22104968261465514},\n  url = {https://doi.org/10.1177/22104968261465514}\n}",
+  "publicationDate": "2026-07-13",
+  "links": {
+    "paper": "https://doi.org/10.1177/22104968261465514",
+    "repository": "https://github.com/oeg-upm/llm4oe-slr"
+  },
+  "keywords": {
+    "en": [
+      "Large Language Models",
+      "Ontology Engineering",
+      "Systematic Review"
+    ],
+    "es": [
+      "Modelos de lenguaje",
+      "Ingeniería ontológica",
+      "Revisión sistemática"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "hcommonk",
+  "slug": "hcommonk",
+  "title": {
+    "en": "HcommonK",
+    "es": "HcommonK"
+  },
+  "description": {
+    "en": "Text analytics and semantic knowledge for the Spanish language.",
+    "es": "Analítica de textos y conocimiento semántico para el español."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/activeprojects/510-hcommonk/index.html",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "status": "historical",
+  "photo": "/media/hcommonk.jpg",
+  "body": {
+    "en": [
+      "HcommonK worked on text analytics services for the exploitation of Spanish DBpedia. The project connected structured knowledge with the analysis of language, building on resources from the Spanish Web of Data."
+    ],
+    "es": [
+      "HcommonK trabajó en servicios de analítica de textos para la explotación de DBpedia en español. Conectó conocimiento estructurado y análisis del lenguaje a partir de recursos de la Web de Datos en español."
+    ]
+  },
+  "objectives": {
+    "en": [
+      "Text analytics and semantic knowledge for the Spanish language."
+    ],
+    "es": [
+      "Analítica de textos y conocimiento semántico para el español."
+    ]
+  },
+  "url": "http://www.idi.mineco.gob.es/portal/site/MICINN/menuitem.dbc68b34d11ccbd5d52ffeb801432ea0/?vgnextoid=6030ce7e72a32510VgnVCM1000001d04140aRCRD&vgnextchannel=33f85656ecfee310VgnVCM1000001d04140aRCRD"
+}

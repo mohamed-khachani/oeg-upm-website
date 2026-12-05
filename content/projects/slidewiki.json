@@ -7,10 +7,10 @@
     "es": "SlideWiki"
   },
   "description": {
-    "en": "Open, collaborative educational content authoring.",
-    "es": "Creación abierta y colaborativa de contenidos educativos."
+    "en": "Open and collaborative creation of structured educational content.",
+    "es": "Creación abierta y colaborativa de contenidos educativos estructurados."
   },
-  "source": "https://oeg.fi.upm.es/index.php/en/activeprojects/500-slidewiki/",
+  "source": "https://oeg.fi.upm.es/index.php/en/activeprojects/500-slidewiki/index.html",
   "researchAreaIds": [
     "semantic-web"
   ],
@@ -21,5 +21,22 @@
   "projectIds": [],
   "featured": true,
   "status": "historical",
-  "photo": "/media/slidewiki.png"
+  "photo": "/media/slidewiki.png",
+  "body": {
+    "en": [
+      "SlideWiki applies collaborative authoring to educational material. Slides, diagrams, assessments and course structures can be created, revised and organised by a community, making it easier to share and adapt learning resources."
+    ],
+    "es": [
+      "SlideWiki aplica la creación colaborativa a los materiales educativos. Una comunidad puede crear, revisar y organizar presentaciones, diagramas, evaluaciones y estructuras de cursos para compartir y adaptar recursos de aprendizaje."
+    ]
+  },
+  "objectives": {
+    "en": [
+      "Open and collaborative creation of structured educational content."
+    ],
+    "es": [
+      "Creación abierta y colaborativa de contenidos educativos estructurados."
+    ]
+  },
+  "url": "http://www.slidewiki.org/"
 }

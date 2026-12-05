@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "foops-fair",
+  "slug": "foops-fair",
+  "title": {
+    "en": "FOOPS!: An Ontology Pitfall Scanner for the FAIR Principles",
+    "es": "FOOPS!: An Ontology Pitfall Scanner for the FAIR Principles"
+  },
+  "description": {
+    "en": "FOOPS! turns FAIR guidance for ontologies into actionable checks. The service examines how vocabularies are identified, published, connected and documented, explaining failed checks and suggesting ways to improve the accessibility and reuse of semantic resources.",
+    "es": "FOOPS! convierte las recomendaciones FAIR para ontologías en comprobaciones prácticas. El servicio examina identificación, publicación, conexiones y documentación de los vocabularios, explica los problemas detectados y sugiere mejoras para facilitar su acceso y reutilización."
+  },
+  "source": "https://ceur-ws.org/Vol-2980/paper321.pdf",
+  "researchAreaIds": [
+    "ontology-engineering",
+    "semantic-science"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "authors": [
+    {
+      "name": "Daniel Garijo",
+      "personId": "dgarijo"
+    },
+    {
+      "name": "Oscar Corcho",
+      "personId": "ocorcho"
+    },
+    {
+      "name": "María Poveda-Villalón",
+      "personId": "mpoveda"
+    }
+  ],
+  "year": 2021,
+  "venue": "ISWC 2021 Posters, Demos, and Industry Tracks",
+  "doi": null,
+  "type": "conference",
+  "openAccess": true,
+  "bibtex": "@inproceedings{foops-fair2021,\n  title = {FOOPS!: An Ontology Pitfall Scanner for the FAIR Principles},\n  author = {Garijo, Daniel and Corcho, Oscar and Poveda-Villalón, María},\n  year = {2021},\n  booktitle = {ISWC 2021 Posters, Demos, and Industry Tracks},\n  volume = {2980},\n  publisher = {CEUR-WS.org},\n  url = {https://ceur-ws.org/Vol-2980/paper321.pdf}\n}",
+  "volume": "2980",
+  "publisher": "CEUR-WS.org",
+  "links": {
+    "paper": "https://ceur-ws.org/Vol-2980/paper321.pdf",
+    "documentation": "https://w3id.org/foops"
+  }
+}

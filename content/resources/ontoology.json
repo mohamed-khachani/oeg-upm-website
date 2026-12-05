@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "ontoology",
+  "slug": "ontoology",
+  "title": {
+    "en": "OnToology",
+    "es": "OnToology"
+  },
+  "description": {
+    "en": "Continuous integration for ontology development in GitHub repositories, connecting documentation, evaluation and publishing.",
+    "es": "Integración continua para desarrollar ontologías en repositorios GitHub, conectando documentación, evaluación y publicación."
+  },
+  "source": "https://www.upm.es/recursosidi/map/ontology-engineering-group/",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://ontoology.linkeddata.es/",
+  "photo": null
+}

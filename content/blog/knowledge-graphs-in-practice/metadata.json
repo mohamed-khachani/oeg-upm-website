@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "knowledge-graphs-in-practice",
+  "slug": "knowledge-graphs-in-practice",
+  "title": {
+    "en": "Knowledge graphs: making connections that matter",
+    "es": "Grafos de conocimiento: conexiones que importan"
+  },
+  "description": {
+    "en": "From isolated records to connected meaning: a practical introduction to entities, relationships and the questions they help us answer.",
+    "es": "De los registros aislados al significado conectado: una introducción a las entidades, las relaciones y las preguntas que nos ayudan a responder."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/researchareaslink/",
+  "researchAreaIds": [
+    "semantic-web"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": true,
+  "category": "technical",
+  "status": "published",
+  "publishedAt": "2026-12-05",
+  "sourceDate": null,
+  "authorIds": [],
+  "mentionedPersonIds": [],
+  "photo": "/editorial/data-infrastructure.webp"
+}

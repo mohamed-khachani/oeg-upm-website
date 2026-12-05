@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "llm-ontology-landscape",
+  "slug": "llm-ontology-landscape",
+  "title": {
+    "en": "LLMs for Ontology Engineering: A landscape of Tasks and Benchmarking challenges",
+    "es": "LLMs for Ontology Engineering: A landscape of Tasks and Benchmarking challenges"
+  },
+  "description": {
+    "en": "Which ontology engineering tasks can language models help with, and how should that help be evaluated? This landscape maps existing approaches to the LOT lifecycle, distinguishes their inputs and outputs, and identifies gaps in evaluation, documentation and maintenance.",
+    "es": "¿En qué tareas de ingeniería ontológica pueden ayudar los modelos de lenguaje y cómo debe evaluarse esa ayuda? Este panorama organiza los enfoques según el ciclo LOT, distingue sus entradas y salidas e identifica carencias en evaluación, documentación y mantenimiento."
+  },
+  "source": "https://ceur-ws.org/Vol-3953/364.pdf",
+  "researchAreaIds": [
+    "ontology-engineering",
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": true,
+  "authors": [
+    {
+      "name": "Daniel Garijo",
+      "personId": "dgarijo"
+    },
+    {
+      "name": "María Poveda-Villalón",
+      "personId": "mpoveda"
+    },
+    {
+      "name": "Elvira Amador-Domínguez",
+      "personId": null
+    },
+    {
+      "name": "Ziyuan Wang",
+      "personId": null
+    },
+    {
+      "name": "Raúl García-Castro",
+      "personId": "rgarcia"
+    },
+    {
+      "name": "Oscar Corcho",
+      "personId": "ocorcho"
+    }
+  ],
+  "year": 2025,
+  "venue": "ISWC 2024 Special Session on Harmonising Generative AI and Semantic Web Technologies",
+  "doi": null,
+  "type": "conference",
+  "openAccess": true,
+  "bibtex": "@inproceedings{llm-ontology-landscape2025,\n  title = {LLMs for Ontology Engineering: A landscape of Tasks and Benchmarking challenges},\n  author = {Garijo, Daniel and Poveda-Villalón, María and Amador-Domínguez, Elvira and Wang, Ziyuan and García-Castro, Raúl and Corcho, Oscar},\n  year = {2025},\n  booktitle = {ISWC 2024 Special Session on Harmonising Generative AI and Semantic Web Technologies},\n  volume = {3953},\n  publisher = {CEUR-WS.org},\n  url = {https://ceur-ws.org/Vol-3953/364.pdf}\n}",
+  "volume": "3953",
+  "publisher": "CEUR-WS.org",
+  "publicationDate": "2025-04-23",
+  "links": {
+    "paper": "https://ceur-ws.org/Vol-3953/364.pdf"
+  }
+}

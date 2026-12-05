@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "jarenas",
+  "slug": "jarenas",
+  "title": {
+    "en": "Julián Arenas Guerrero",
+    "es": "Julián Arenas Guerrero"
+  },
+  "description": {
+    "en": "Julián Arenas Guerrero researches knowledge graphs, data integration and the Semantic Web. He earned his PhD in Computer Science at Universidad Politécnica de Madrid in 2025 and brings previous experience as a data scientist.",
+    "es": "Julián Arenas Guerrero investiga en grafos de conocimiento, integración de datos y Web Semántica. Es doctor en Informática por la Universidad Politécnica de Madrid desde 2025 y cuenta con experiencia previa como científico de datos."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/es/teachers/jarenas.html",
+  "researchAreaIds": [
+    "semantic-web",
+    "data-integration"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "roles": [
+    {
+      "en": "Assistant Professor",
+      "es": "Profesor Ayudante"
+    }
+  ],
+  "photo": "/media/jarenas.jpeg",
+  "affiliationId": "upm",
+  "snapshot": true,
+  "directoryGroup": "faculty",
+  "photoPosition": "50% 25%",
+  "biography": {
+    "en": [
+      "Julián Arenas Guerrero researches knowledge graphs, data integration and the Semantic Web. He earned his PhD in Computer Science at Universidad Politécnica de Madrid in 2025 and brings previous experience as a data scientist."
+    ],
+    "es": [
+      "Julián Arenas Guerrero investiga en grafos de conocimiento, integración de datos y Web Semántica. Es doctor en Informática por la Universidad Politécnica de Madrid desde 2025 y cuenta con experiencia previa como científico de datos."
+    ]
+  },
+  "links": {},
+  "office": "4204"
+}

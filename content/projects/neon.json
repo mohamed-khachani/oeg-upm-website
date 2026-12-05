@@ -7,19 +7,38 @@
     "es": "NeOn"
   },
   "description": {
-    "en": "Lifecycle support for networked ontologies.",
-    "es": "Soporte al ciclo de vida de redes de ontologías."
+    "en": "Methodologies and tools for the lifecycle of networked ontologies.",
+    "es": "Metodologías y herramientas para el ciclo de vida de redes de ontologías."
   },
-  "source": "https://oeg.fi.upm.es/index.php/en/completedprojects/8-neon/",
+  "source": "https://oeg.fi.upm.es/index.php/en/completedprojects/8-neon/index.html",
   "researchAreaIds": [
     "ontology-engineering"
   ],
   "personIds": [
     "rgarcia",
-    "mcsuarez"
+    "mcsuarez",
+    "asun",
+    "emontiel"
   ],
   "projectIds": [],
   "featured": true,
   "status": "historical",
-  "photo": "/media/neon.png"
+  "photo": "/media/neon.png",
+  "body": {
+    "en": [
+      "The NeOn project developed methodological and technological support for semantic applications that use networks of ontologies. Its work considered how models can be built, reused and managed in an open, distributed environment."
+    ],
+    "es": [
+      "El proyecto NeOn desarrolló soporte metodológico y tecnológico para aplicaciones semánticas basadas en redes de ontologías. Abordó la construcción, reutilización y gestión de modelos en entornos abiertos y distribuidos."
+    ]
+  },
+  "objectives": {
+    "en": [
+      "Methodologies and tools for the lifecycle of networked ontologies."
+    ],
+    "es": [
+      "Metodologías y herramientas para el ciclo de vida de redes de ontologías."
+    ]
+  },
+  "url": "http://www.neon-project.org"
 }

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "pcalleja",
+  "slug": "pcalleja",
+  "title": {
+    "en": "Pablo Calleja",
+    "es": "Pablo Calleja"
+  },
+  "description": {
+    "en": "Pablo Calleja researches natural language processing and mappings between medical terminologies. His background in software development and computer engineering supports the use of semantic technologies to connect specialist language and structured knowledge.",
+    "es": "Pablo Calleja investiga en procesamiento del lenguaje natural y correspondencias entre terminologías médicas. Su experiencia en desarrollo de software e ingeniería informática apoya el uso de tecnologías semánticas para conectar lenguaje especializado y conocimiento estructurado."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/es/teachers/pcalleja.html",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "roles": [
+    {
+      "en": "Permanent Faculty Member",
+      "es": "Profesor Permanente Laboral"
+    }
+  ],
+  "photo": "/media/pcalleja.png",
+  "affiliationId": "upm",
+  "snapshot": true,
+  "directoryGroup": "faculty",
+  "photoPosition": "50% 25%",
+  "biography": {
+    "en": [
+      "Pablo Calleja researches natural language processing and mappings between medical terminologies. His background in software development and computer engineering supports the use of semantic technologies to connect specialist language and structured knowledge."
+    ],
+    "es": [
+      "Pablo Calleja investiga en procesamiento del lenguaje natural y correspondencias entre terminologías médicas. Su experiencia en desarrollo de software e ingeniería informática apoya el uso de tecnologías semánticas para conectar lenguaje especializado y conocimiento estructurado."
+    ]
+  },
+  "links": {},
+  "office": "3205"
+}

@@ -147,6 +147,43 @@
         ],
         "format": "uri"
       }
+    },
+    "directoryGroup": {
+      "enum": [
+        "leadership",
+        "faculty",
+        "researchers",
+        "doctoral",
+        "engineering",
+        "support"
+      ]
+    },
+    "biography": {
+      "type": "object",
+      "properties": {
+        "en": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "es": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "en",
+        "es"
+      ],
+      "additionalProperties": false
+    },
+    "photoPosition": {
+      "type": "string"
     }
   },
   "required": [

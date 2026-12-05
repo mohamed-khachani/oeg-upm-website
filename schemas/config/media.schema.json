@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "home": {
+      "$ref": "#/$defs/image"
+    },
+    "about": {
+      "$ref": "#/$defs/image"
+    },
+    "research": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/image"
+      }
+    },
+    "blog": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/image"
+      }
+    },
+    "gallery": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/image"
+      }
+    },
+    "editorial": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/image"
+      }
+    }
+  },
+  "required": [
+    "home",
+    "about",
+    "research",
+    "blog",
+    "gallery",
+    "editorial"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "image": {
+      "type": "object",
+      "properties": {
+        "src": {
+          "type": "string",
+          "pattern": "^/editorial/[^/]+\\.webp$"
+        },
+        "alt": {
+          "type": "object",
+          "properties": {
+            "en": {
+              "type": "string",
+              "minLength": 1
+            },
+            "es": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "en",
+            "es"
+          ],
+          "additionalProperties": false
+        },
+        "credit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source": {
+          "type": "string",
+          "format": "uri"
+        },
+        "license": {
+          "type": "string",
+          "minLength": 1
+        },
+        "licenseUrl": {
+          "type": "string",
+          "format": "uri"
+        },
+        "position": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "src",
+        "alt",
+        "credit",
+        "source",
+        "license",
+        "licenseUrl",
+        "position"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

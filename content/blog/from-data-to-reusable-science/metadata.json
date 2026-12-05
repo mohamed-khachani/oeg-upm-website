@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "from-data-to-reusable-science",
+  "slug": "from-data-to-reusable-science",
+  "title": {
+    "en": "Open science needs connections, not just files",
+    "es": "La ciencia abierta necesita conexiones, además de archivos"
+  },
+  "description": {
+    "en": "Data, methods, software and provenance belong together. Connecting them makes scientific work easier to understand, assess and reuse.",
+    "es": "Los datos, métodos, programas y su procedencia forman un conjunto. Conectarlos facilita comprender, evaluar y reutilizar el trabajo científico."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/researchareaslink/",
+  "researchAreaIds": [
+    "semantic-science"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": true,
+  "category": "technical",
+  "status": "published",
+  "publishedAt": "2026-12-05",
+  "sourceDate": null,
+  "authorIds": [],
+  "mentionedPersonIds": [],
+  "photo": "/editorial/earth-at-night.webp"
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "pmchozas",
+  "slug": "pmchozas",
+  "title": {
+    "en": "Patricia Martín Chozas",
+    "es": "Patricia Martín Chozas"
+  },
+  "description": {
+    "en": "Patricia Martín Chozas works on Linguistic Linked Data at Universidad Politécnica de Madrid. With a background in English and German translation, localisation and translation technologies, her research connects multilingual language resources with the Web of Data.",
+    "es": "Patricia Martín Chozas trabaja en Datos Lingüísticos Enlazados en la Universidad Politécnica de Madrid. Su formación en traducción de inglés y alemán, localización y tecnologías de la traducción conecta los recursos lingüísticos multilingües con la Web de Datos."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/es/teachers/pmartin.html",
+  "researchAreaIds": [
+    "natural-language",
+    "semantic-web"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "roles": [
+    {
+      "en": "Assistant Professor",
+      "es": "Profesora Ayudante Doctora"
+    }
+  ],
+  "photo": "/media/pmchozas.png",
+  "affiliationId": "upm",
+  "snapshot": true,
+  "directoryGroup": "faculty",
+  "photoPosition": "50% 25%",
+  "biography": {
+    "en": [
+      "Patricia Martín Chozas works on Linguistic Linked Data at Universidad Politécnica de Madrid. With a background in English and German translation, localisation and translation technologies, her research connects multilingual language resources with the Web of Data."
+    ],
+    "es": [
+      "Patricia Martín Chozas trabaja en Datos Lingüísticos Enlazados en la Universidad Politécnica de Madrid. Su formación en traducción de inglés y alemán, localización y tecnologías de la traducción conecta los recursos lingüísticos multilingües con la Web de Datos."
+    ]
+  },
+  "links": {},
+  "office": "6204"
+}

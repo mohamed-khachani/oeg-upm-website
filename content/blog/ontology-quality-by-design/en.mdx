@@ -1,0 +1,25 @@
+An ontology makes commitments about how a domain is described. Those commitments become part of the systems that use it, so evaluating quality means looking beyond whether a file can be parsed. The starting point is understanding what the ontology is intended to do.
+
+## Write down the purpose
+
+Who will use the model? Which questions should it help answer? What information is deliberately outside its scope? Answering these questions early makes later decisions easier to explain and test.
+
+Competency questions turn requirements into concrete examples. A question such as “Which sensor produced this observation?” helps identify the concepts and relationships that need to exist. It can also reveal whether time, location or provenance must be represented explicitly.
+
+## Reuse with care
+
+Existing vocabularies can provide a useful foundation. Reuse should involve more than copying a familiar term: check its definition, licence, maintenance and intended domain. Two similar labels do not necessarily describe the same concept.
+
+Documenting why a vocabulary was selected helps future maintainers understand the model. When an extension is necessary, describe how it relates to the reused concepts and which assumptions it introduces.
+
+## Test more than syntax
+
+Different checks answer different questions. Syntax validation asks whether the document is well formed. Reasoning can reveal logical inconsistencies. Pitfall detection can flag common modelling problems. Requirement-based tests check whether the intended questions can be expressed and answered.
+
+A useful review combines automated checks with domain expertise. An automatic warning is a reason to investigate, not proof that the model is wrong. Likewise, passing a tool does not establish that the ontology is complete or suitable for every application.
+
+## Make change understandable
+
+Examples, human-readable documentation, version identifiers and a clear change history make an ontology easier to use responsibly. They explain how it works today and help users assess the consequences of an update.
+
+Explore [Ontology Engineering at OEG](/en/research/ontology-engineering/) and tools such as [OOPS!](/en/resources/oops/). Research methods and practical tooling are most useful when they reinforce each other throughout the development process.

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "seals",
+  "slug": "seals",
+  "title": {
+    "en": "SEALS",
+    "es": "SEALS"
+  },
+  "description": {
+    "en": "An open infrastructure for the evaluation of semantic technologies.",
+    "es": "Una infraestructura abierta para evaluar tecnologías semánticas."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/completedprojects/88-seals/index.html",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [
+    "asun",
+    "rgarcia"
+  ],
+  "projectIds": [],
+  "featured": false,
+  "status": "completed",
+  "photo": "/media/seals.jpg",
+  "body": {
+    "en": [
+      "SEALS developed an infrastructure for the remote evaluation of semantic technologies. By supporting objective comparisons, the platform aimed to help researchers and developers understand the capabilities and behaviour of different tools."
+    ],
+    "es": [
+      "SEALS desarrolló una infraestructura de evaluación remota de tecnologías semánticas. Mediante comparaciones objetivas, la plataforma buscó ayudar a investigadores y desarrolladores a comprender las capacidades y el comportamiento de distintas herramientas."
+    ]
+  },
+  "objectives": {
+    "en": [
+      "An open infrastructure for the evaluation of semantic technologies."
+    ],
+    "es": [
+      "Una infraestructura abierta para evaluar tecnologías semánticas."
+    ]
+  }
+}

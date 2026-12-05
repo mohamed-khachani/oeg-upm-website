@@ -1,0 +1,33 @@
+Un conjunto de datos puede contener miles de hechos y dejar sin respuesta una pregunta sencilla. La información puede estar repartida entre sistemas, usar nombres diferentes para una misma cosa u ocultar supuestos importantes en su documentación. Los grafos de conocimiento permiten hacer explícitas esas conexiones.
+
+## Empezar por la pregunta
+
+Imagina que una investigadora busca el software utilizado para obtener un resultado científico. Una lista convencional de publicaciones puede identificar el artículo, pero no la versión de la herramienta, los datos utilizados o el proyecto que apoyó el trabajo. Conectar esas entidades permite recorrer la información.
+
+Un grafo útil se construye alrededor de las preguntas que las personas necesitan responder. ¿Qué datos describen el mismo lugar? ¿Quién mantiene una ontología? ¿Qué resultados pueden reutilizarse con una licencia compatible? Estas preguntas ayudan a decidir qué modelar y con qué nivel de detalle.
+
+## Entidades, relaciones y contexto
+
+Una entidad representa algo que queremos describir: una persona, una publicación, unos datos o una organización. Una relación expresa cómo se conectan dos entidades. En RDF, esa afirmación se escribe como una tripleta: sujeto, predicado y objeto.
+
+```turtle
+@prefix ex: <https://example.org/> .
+
+ex:articulo ex:utilizaSoftware ex:herramienta .
+ex:herramienta ex:tieneVersion "1.2" .
+ex:herramienta ex:mantenidaPor ex:equipo .
+```
+
+Este pequeño ejemplo ilustrativo conecta un artículo con una herramienta, una versión y un equipo. Los identificadores estables permiten enlazar más información sin depender únicamente de las etiquetas. La procedencia explica de dónde viene una afirmación; las licencias y las fechas aclaran cómo y cuándo puede utilizarse.
+
+## Un vocabulario compartido
+
+Las conexiones solo son útiles si su significado está claro. Una ontología ayuda a definir los conceptos y las relaciones del grafo. Puede expresar qué entendemos por conjunto de datos, cómo se distingue una versión de software de su proyecto o qué interpretación tiene una relación.
+
+Reutilizar un vocabulario adecuado puede reducir la ambigüedad entre sistemas. También exige comprobar su alcance, entender las decisiones de modelado y documentar las extensiones. Un grafo no debería convertir de forma silenciosa una observación incierta en un hecho establecido.
+
+## De la representación al uso
+
+El resultado es más que un diagrama de red. Los datos conectados pueden facilitar la exploración, las consultas y la integración entre fuentes. Su valor depende de la calidad de los identificadores, la claridad del modelo y las evidencias que respaldan las afirmaciones.
+
+Explora el trabajo de OEG en [Web Semántica y Linked Data](/es/research/semantic-web/) y sus [herramientas de investigación](/es/resources/) para llevar estos principios a la práctica.

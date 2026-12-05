@@ -13,7 +13,15 @@
   "source": "https://oeg.fi.upm.es/index.php/en/researchareas/6-naturallanguageprocessing/",
   "researchAreaIds": [],
   "personIds": [
-    "mcsuarez"
+    "mcsuarez",
+    "cbadenes",
+    "dconde",
+    "emontiel",
+    "idiab",
+    "jarg",
+    "lsanchez",
+    "pcalleja",
+    "pmchozas"
   ],
   "projectIds": [],
   "featured": true,
@@ -21,5 +29,45 @@
     "NLP",
     "Multilingualism",
     "Terminology"
-  ]
+  ],
+  "body": {
+    "en": [
+      "Language is the bridge between the way people describe a domain and the way a computer represents it. Terminology, documents and multilingual resources contain valuable knowledge, but their meaning depends on context, specialist usage and the language in which they are expressed.",
+      "Our research connects natural language processing with ontologies and linked linguistic data. We investigate how knowledge can be extracted from text, how linguistic information can enrich conceptual models, and how terminology and resources can be connected across languages. Ontology localisation is a central challenge: a domain model should remain coherent while becoming useful to different linguistic and cultural communities.",
+      "The work brings together linguistics and computer science, with applications in specialist terminology, information access and the analysis of domain-specific texts. It also examines how language technologies and knowledge representation can support clearer, more accessible information."
+    ],
+    "es": [
+      "El lenguaje conecta la forma en que las personas describen un dominio con la manera en que lo representa un ordenador. La terminología, los documentos y los recursos multilingües contienen conocimiento valioso, pero su significado depende del contexto, del uso especializado y del idioma en que se expresan.",
+      "Nuestra investigación relaciona el procesamiento del lenguaje natural con las ontologías y los datos lingüísticos enlazados. Estudiamos cómo extraer conocimiento de los textos, cómo enriquecer modelos conceptuales con información lingüística y cómo conectar terminologías y recursos entre idiomas. La localización de ontologías plantea un reto central: mantener la coherencia de un modelo de dominio y hacerlo útil para distintas comunidades lingüísticas y culturales.",
+      "El trabajo reúne lingüística e informática, con aplicaciones en terminología especializada, acceso a la información y análisis de textos de dominio. También estudia cómo las tecnologías del lenguaje y la representación del conocimiento pueden contribuir a una información más clara y accesible."
+    ]
+  },
+  "objectives": {
+    "en": [
+      "Connect linguistic resources, terminology and conceptual models.",
+      "Support multilingual access to structured knowledge.",
+      "Extract and represent information from specialist texts."
+    ],
+    "es": [
+      "Conectar recursos lingüísticos, terminologías y modelos conceptuales.",
+      "Facilitar el acceso multilingüe al conocimiento estructurado.",
+      "Extraer y representar información de textos especializados."
+    ]
+  },
+  "topics": {
+    "en": [
+      "Linguistic Linked Data",
+      "Multilingual ontologies",
+      "Terminology and localisation",
+      "Information extraction",
+      "Accessible language"
+    ],
+    "es": [
+      "Datos lingüísticos enlazados",
+      "Ontologías multilingües",
+      "Terminología y localización",
+      "Extracción de información",
+      "Lenguaje accesible"
+    ]
+  }
 }

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "research-software-metadata",
+  "slug": "research-software-metadata",
+  "title": {
+    "en": "Good practice versus reality: A landscape analysis of Research Software metadata adoption in European Open Science Clusters",
+    "es": "Good practice versus reality: A landscape analysis of Research Software metadata adoption in European Open Science Clusters"
+  },
+  "description": {
+    "en": "An empirical examination of how research communities describe and preserve their software. The analysis considers documentation, licensing, citation, versioning and archival services across European science clusters, revealing where practical metadata adoption falls short of FAIR recommendations.",
+    "es": "Un análisis empírico de cómo las comunidades científicas describen y preservan su software. El trabajo examina documentación, licencias, citas, versiones y servicios de archivo en clústeres europeos de ciencia, e identifica diferencias entre las prácticas reales y las recomendaciones FAIR."
+  },
+  "source": "https://dgarijo.com/papers/El_Hounsri_MSR_2025_landscape_analysis_CR.pdf",
+  "researchAreaIds": [
+    "semantic-science"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": true,
+  "authors": [
+    {
+      "name": "Anas El Hounsri",
+      "personId": null
+    },
+    {
+      "name": "Daniel Garijo",
+      "personId": "dgarijo"
+    }
+  ],
+  "year": 2025,
+  "venue": "2025 IEEE/ACM 22nd International Conference on Mining Software Repositories (MSR)",
+  "doi": "10.1109/MSR66628.2025.00028",
+  "type": "conference",
+  "openAccess": true,
+  "bibtex": "@inproceedings{research-software-metadata2025,\n  title = {Good practice versus reality: A landscape analysis of Research Software metadata adoption in European Open Science Clusters},\n  author = {El Hounsri, Anas and Garijo, Daniel},\n  year = {2025},\n  booktitle = {2025 IEEE/ACM 22nd International Conference on Mining Software Repositories (MSR)},\n  pages = {116--128},\n  doi = {10.1109/MSR66628.2025.00028},\n  url = {https://doi.org/10.1109/MSR66628.2025.00028}\n}",
+  "pages": "116-128",
+  "links": {
+    "paper": "https://doi.org/10.1109/MSR66628.2025.00028",
+    "pdf": "https://dgarijo.com/papers/El_Hounsri_MSR_2025_landscape_analysis_CR.pdf"
+  }
+}

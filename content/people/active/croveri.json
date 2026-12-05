@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "croveri",
+  "slug": "croveri",
+  "title": {
+    "en": "Camilla Roveri",
+    "es": "Camilla Roveri"
+  },
+  "description": {
+    "en": "Camilla Roveri works with the AI4Gov project and the ecosystem of artificial intelligence for public services. Her background combines international cooperation and sustainable development with international affairs and diplomacy.",
+    "es": "Camilla Roveri trabaja en el proyecto AI4Gov y en el ecosistema de inteligencia artificial para los servicios públicos. Su formación combina cooperación internacional y desarrollo sostenible con ciencias internacionales y diplomacia."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/es/phdstudents/croveri.html",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "roles": [
+    {
+      "en": "Project Coordination",
+      "es": "Coordinación de proyectos"
+    }
+  ],
+  "photo": "/media/croveri.png",
+  "affiliationId": "upm",
+  "snapshot": true,
+  "directoryGroup": "support",
+  "photoPosition": "50% 25%",
+  "biography": {
+    "en": [
+      "Camilla Roveri works with the AI4Gov project and the ecosystem of artificial intelligence for public services. Her background combines international cooperation and sustainable development with international affairs and diplomacy."
+    ],
+    "es": [
+      "Camilla Roveri trabaja en el proyecto AI4Gov y en el ecosistema de inteligencia artificial para los servicios públicos. Su formación combina cooperación internacional y desarrollo sostenible con ciencias internacionales y diplomacia."
+    ]
+  },
+  "links": {},
+  "office": "7201"
+}

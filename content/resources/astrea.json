@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "astrea",
+  "slug": "astrea",
+  "title": {
+    "en": "Astrea",
+    "es": "Astrea"
+  },
+  "description": {
+    "en": "Generation of SHACL shapes to support the validation of RDF data.",
+    "es": "Generación de formas SHACL para facilitar la validación de datos RDF."
+  },
+  "source": "https://www.upm.es/recursosidi/map/ontology-engineering-group/",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://astrea.linkeddata.es/",
+  "photo": null
+}

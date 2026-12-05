@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "idiab",
+  "slug": "idiab",
+  "title": {
+    "en": "Isam Diab Lozano",
+    "es": "Isam Diab Lozano"
+  },
+  "description": {
+    "en": "Isam Diab Lozano researches cognitive accessibility and computational linguistics. His background in Hispanic Philology and Cognitive Science and Language informs work on Easy-to-Read methods and natural language understanding.",
+    "es": "Isam Diab Lozano investiga en accesibilidad cognitiva y lingüística computacional. Su formación en Filología Hispánica y Ciencia Cognitiva y Lenguaje contribuye a su trabajo sobre metodología de Lectura Fácil y comprensión del lenguaje natural."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/es/phdstudents/idiab.html",
+  "researchAreaIds": [
+    "natural-language",
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "roles": [
+    {
+      "en": "Doctoral Researcher",
+      "es": "Investigador predoctoral"
+    }
+  ],
+  "photo": "/media/idiab.png",
+  "affiliationId": "upm",
+  "snapshot": true,
+  "directoryGroup": "doctoral",
+  "photoPosition": "50% 25%",
+  "biography": {
+    "en": [
+      "Isam Diab Lozano researches cognitive accessibility and computational linguistics. His background in Hispanic Philology and Cognitive Science and Language informs work on Easy-to-Read methods and natural language understanding."
+    ],
+    "es": [
+      "Isam Diab Lozano investiga en accesibilidad cognitiva y lingüística computacional. Su formación en Filología Hispánica y Ciencia Cognitiva y Lenguaje contribuye a su trabajo sobre metodología de Lectura Fácil y comprensión del lenguaje natural."
+    ]
+  },
+  "links": {},
+  "office": "7201"
+}

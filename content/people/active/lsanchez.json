@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "lsanchez",
+  "slug": "lsanchez",
+  "title": {
+    "en": "Lucía Sánchez González",
+    "es": "Lucía Sánchez González"
+  },
+  "description": {
+    "en": "Lucía Sánchez González brings together biochemistry, bioinformatics and computational biology. Her work in OEG includes the semantic annotation of Spanish clinical texts and research on the governance of data.",
+    "es": "Lucía Sánchez González combina formación en bioquímica, bioinformática y biología computacional. Su trabajo en OEG incluye la anotación semántica de textos clínicos en español y la investigación sobre gobernanza de datos."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/es/phdstudents/lsanchez.html",
+  "researchAreaIds": [
+    "natural-language",
+    "semantic-web"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "roles": [
+    {
+      "en": "Doctoral Researcher",
+      "es": "Investigadora predoctoral"
+    }
+  ],
+  "photo": "/media/lsanchez.png",
+  "affiliationId": "upm",
+  "snapshot": true,
+  "directoryGroup": "doctoral",
+  "photoPosition": "50% 25%",
+  "biography": {
+    "en": [
+      "Lucía Sánchez González brings together biochemistry, bioinformatics and computational biology. Her work in OEG includes the semantic annotation of Spanish clinical texts and research on the governance of data."
+    ],
+    "es": [
+      "Lucía Sánchez González combina formación en bioquímica, bioinformática y biología computacional. Su trabajo en OEG incluye la anotación semántica de textos clínicos en español y la investigación sobre gobernanza de datos."
+    ]
+  },
+  "links": {},
+  "office": "7201"
+}

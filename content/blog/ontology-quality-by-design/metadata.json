@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "ontology-quality-by-design",
+  "slug": "ontology-quality-by-design",
+  "title": {
+    "en": "Ontology quality starts before the first class",
+    "es": "La calidad de una ontología empieza antes de la primera clase"
+  },
+  "description": {
+    "en": "Good modelling combines purpose, reusable vocabularies, explicit tests and documentation. Quality is a process, not a final checkbox.",
+    "es": "Un buen modelo combina propósito, vocabularios reutilizables, pruebas explícitas y documentación. La calidad es un proceso, no una casilla final."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/researchareaslink/",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": true,
+  "category": "technical",
+  "status": "published",
+  "publishedAt": "2026-12-05",
+  "sourceDate": null,
+  "authorIds": [],
+  "mentionedPersonIds": [],
+  "photo": "/editorial/computing-circuits.webp"
+}

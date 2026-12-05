@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "estextanalytics",
+  "slug": "estextanalytics",
+  "title": {
+    "en": "esTextAnalytics",
+    "es": "esTextAnalytics"
+  },
+  "description": {
+    "en": "Text analytics services built on Spanish DBpedia.",
+    "es": "Servicios de analítica de textos basados en DBpedia en español."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/activeprojects/507-esTextAnalytics/index.html",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "status": "historical",
+  "photo": "/media/logo-estextanalytics.png",
+  "body": {
+    "en": [
+      "esTextAnalytics investigated services for the commercial use of Spanish DBpedia. Its research linked text processing with open structured knowledge, supported through the Spanish research and innovation programme and European regional development funding."
+    ],
+    "es": [
+      "esTextAnalytics investigó servicios para la explotación comercial de DBpedia en español. Relacionó el procesamiento de textos con conocimiento abierto y estructurado, con apoyo del programa estatal de investigación e innovación y financiación europea de desarrollo regional."
+    ]
+  },
+  "objectives": {
+    "en": [
+      "Text analytics services built on Spanish DBpedia."
+    ],
+    "es": [
+      "Servicios de analítica de textos basados en DBpedia en español."
+    ]
+  },
+  "url": "http://www.idi.mineco.gob.es/portal/site/MICINN/menuitem.dbc68b34d11ccbd5d52ffeb801432ea0/?vgnextoid=6030ce7e72a32510VgnVCM1000001d04140aRCRD&vgnextchannel=33f85656ecfee310VgnVCM1000001d04140aRCRD"
+}

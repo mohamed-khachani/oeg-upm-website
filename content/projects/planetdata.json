@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "planetdata",
+  "slug": "planetdata",
+  "title": {
+    "en": "PlanetData",
+    "es": "PlanetData"
+  },
+  "description": {
+    "en": "A research community for publishing and making sense of data.",
+    "es": "Una comunidad de investigación para publicar datos y comprenderlos."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/completedprojects/58-planetdata/index.html",
+  "researchAreaIds": [
+    "data-integration"
+  ],
+  "personIds": [
+    "ocorcho"
+  ],
+  "projectIds": [],
+  "featured": false,
+  "status": "completed",
+  "photo": "/media/planetdata.png",
+  "body": {
+    "en": [
+      "PlanetData brought together a European research community around the publication and use of data. Its work addressed how organisations can expose information in useful ways and make sense of the increasing volume of available data."
+    ],
+    "es": [
+      "PlanetData reunió a una comunidad europea de investigación en torno a la publicación y utilización de datos. Abordó cómo las organizaciones pueden exponer información de forma útil y comprender un volumen creciente de datos disponibles."
+    ]
+  },
+  "objectives": {
+    "en": [
+      "A research community for publishing and making sense of data."
+    ],
+    "es": [
+      "Una comunidad de investigación para publicar datos y comprenderlos."
+    ]
+  },
+  "url": "http://www.planet-data.eu"
+}

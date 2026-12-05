@@ -7,10 +7,10 @@
     "es": "Ontology Localization"
   },
   "description": {
-    "en": "Bibliographic record migrated from the official OEG website. Consult the original source for the full text.",
-    "es": "Registro bibliográfico migrado de la web oficial de OEG. Consulta la fuente original para acceder al texto completo."
+    "en": "Ontology localization adapts a shared knowledge model for different linguistic communities. This work proposes a methodology and supporting tool for the localization process and evaluates their use, addressing the cost of developing multilingual ontologies.",
+    "es": "La localización de ontologías adapta un modelo de conocimiento a distintas comunidades lingüísticas. El trabajo propone y evalúa una metodología y una herramienta de apoyo al proceso, abordando el coste de desarrollar ontologías multilingües."
   },
-  "source": "https://oeg.fi.upm.es/index.php/en/teachers/12-rgarcia/",
+  "source": "https://investigacion.ucuenca.edu.ec/en/publications/ontology-localization-3/",
   "researchAreaIds": [
     "natural-language"
   ],
@@ -33,8 +33,13 @@
   ],
   "year": 2009,
   "venue": "Proceedings of the Fifth International Conference on Knowledge Capture (K-CAP)",
-  "doi": null,
-  "type": "article",
+  "doi": "10.1145/1597735.1597742",
+  "type": "conference",
   "openAccess": false,
-  "bibtex": "@article{ontology-localization2009,\n  title = {Ontology Localization},\n  author = {Mauricio Espinoza and Elena Montiel-Ponsoda and Asunción Gómez-Pérez},\n  year = {2009},\n  journal = {Proceedings of the Fifth International Conference on Knowledge Capture (K-CAP)}\n}"
+  "bibtex": "@inproceedings{ontology-localization2009,\n  title = {Ontology Localization},\n  author = {Espinoza, Mauricio and Montiel-Ponsoda, Elena and Gómez-Pérez, Asunción},\n  year = {2009},\n  booktitle = {Proceedings of the Fifth International Conference on Knowledge Capture (K-CAP)},\n  pages = {33--40},\n  doi = {10.1145/1597735.1597742},\n  publisher = {Association for Computing Machinery},\n  url = {https://doi.org/10.1145/1597735.1597742}\n}",
+  "pages": "33-40",
+  "publisher": "Association for Computing Machinery",
+  "links": {
+    "paper": "https://doi.org/10.1145/1597735.1597742"
+  }
 }

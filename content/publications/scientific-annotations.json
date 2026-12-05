@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific-annotations",
+  "slug": "scientific-annotations",
+  "title": {
+    "en": "Are Scientific Annotations Consistently Represented across Science Knowledge Graphs?",
+    "es": "Are Scientific Annotations Consistently Represented across Science Knowledge Graphs?"
+  },
+  "description": {
+    "en": "The same research paper can receive quite different annotations in different scholarly knowledge graphs. This comparative study examines coverage, granularity and semantic agreement across ORKG, OpenAlex, OpenAIRE and Papers with Code, using a curated set of AI publications.",
+    "es": "Una misma publicación puede recibir anotaciones diferentes en distintos grafos científicos. Este estudio compara cobertura, granularidad y concordancia semántica entre ORKG, OpenAlex, OpenAIRE y Papers with Code a partir de un conjunto curado de trabajos de inteligencia artificial."
+  },
+  "source": "https://ceur-ws.org/Vol-4065/paper02.pdf",
+  "researchAreaIds": [
+    "semantic-science",
+    "semantic-web"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": true,
+  "authors": [
+    {
+      "name": "Jenifer Tabita Ciuciu-Kiss",
+      "personId": null
+    },
+    {
+      "name": "Daniel Garijo",
+      "personId": "dgarijo"
+    }
+  ],
+  "year": 2025,
+  "venue": "Scientific Knowledge: Representation, Discovery, and Assessment (Sci-K 2025)",
+  "doi": null,
+  "type": "conference",
+  "openAccess": true,
+  "bibtex": "@inproceedings{scientific-annotations2025,\n  title = {Are Scientific Annotations Consistently Represented across Science Knowledge Graphs?},\n  author = {Ciuciu-Kiss, Jenifer Tabita and Garijo, Daniel},\n  year = {2025},\n  booktitle = {Scientific Knowledge: Representation, Discovery, and Assessment (Sci-K 2025)},\n  volume = {4065},\n  pages = {14--28},\n  publisher = {CEUR-WS.org},\n  url = {https://ceur-ws.org/Vol-4065/paper02.pdf}\n}",
+  "volume": "4065",
+  "pages": "14-28",
+  "publisher": "CEUR-WS.org",
+  "links": {
+    "paper": "https://ceur-ws.org/Vol-4065/paper02.pdf"
+  },
+  "keywords": {
+    "en": [
+      "Scientific Knowledge Graphs",
+      "Metadata Quality"
+    ],
+    "es": [
+      "Grafos de conocimiento científico",
+      "Calidad de metadatos"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "cbadenes",
+  "slug": "cbadenes",
+  "title": {
+    "en": "Carlos Badenes-Olmedo",
+    "es": "Carlos Badenes-Olmedo"
+  },
+  "description": {
+    "en": "Carlos Badenes-Olmedo is a faculty member at Universidad Politécnica de Madrid. His background brings together software architecture, large-scale real-time data and machine-to-machine communications, alongside research in knowledge extraction and text analysis.",
+    "es": "Carlos Badenes-Olmedo es profesor de la Universidad Politécnica de Madrid. Su trayectoria reúne arquitectura de software, datos masivos en tiempo real y comunicaciones máquina a máquina, junto con investigación en extracción de conocimiento y análisis de textos."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/es/teachers/cbadenes.html",
+  "researchAreaIds": [
+    "natural-language",
+    "data-integration"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "roles": [
+    {
+      "en": "Permanent Faculty Member",
+      "es": "Profesor Permanente Laboral"
+    }
+  ],
+  "photo": "/media/c-badenes.png",
+  "affiliationId": "upm",
+  "snapshot": true,
+  "directoryGroup": "faculty",
+  "photoPosition": "50% 25%",
+  "biography": {
+    "en": [
+      "Carlos Badenes-Olmedo is a faculty member at Universidad Politécnica de Madrid. His background brings together software architecture, large-scale real-time data and machine-to-machine communications, alongside research in knowledge extraction and text analysis."
+    ],
+    "es": [
+      "Carlos Badenes-Olmedo es profesor de la Universidad Politécnica de Madrid. Su trayectoria reúne arquitectura de software, datos masivos en tiempo real y comunicaciones máquina a máquina, junto con investigación en extracción de conocimiento y análisis de textos."
+    ]
+  },
+  "links": {
+    "website": "https://about.me/cbadenes"
+  },
+  "office": "1101"
+}

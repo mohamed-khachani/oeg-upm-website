@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "clarity",
+  "slug": "clarity",
+  "title": {
+    "en": "CLARITY",
+    "es": "CLARITY"
+  },
+  "description": {
+    "en": "Trust, transparency and efficiency in open digital government.",
+    "es": "Confianza, transparencia y eficiencia en el gobierno digital abierto."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/activeprojects/502-clarity/index.html",
+  "researchAreaIds": [
+    "semantic-web"
+  ],
+  "personIds": [
+    "ocorcho"
+  ],
+  "projectIds": [],
+  "featured": false,
+  "status": "historical",
+  "photo": "/media/clarity.jpg",
+  "body": {
+    "en": [
+      "CLARITY supported work on open eGovernment in European Union member states. Its focus was on understanding how digital government initiatives can improve trust, transparency and efficiency in public services."
+    ],
+    "es": [
+      "CLARITY apoyó iniciativas de gobierno electrónico abierto en los estados miembros de la Unión Europea. Se centró en comprender cómo estas iniciativas pueden mejorar la confianza, la transparencia y la eficiencia de los servicios públicos."
+    ]
+  },
+  "objectives": {
+    "en": [
+      "Trust, transparency and efficiency in open digital government."
+    ],
+    "es": [
+      "Confianza, transparencia y eficiencia en el gobierno digital abierto."
+    ]
+  },
+  "url": "http://clarity-csa.eu/"
+}

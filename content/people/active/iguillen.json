@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "iguillen",
+  "slug": "iguillen",
+  "title": {
+    "en": "Ibai Guillén Pacho",
+    "es": "Ibai Guillén Pacho"
+  },
+  "description": {
+    "en": "Ibai Guillén Pacho is a doctoral researcher in OEG. He studied Computer Science and Digital Business Transformation at Universidad de Deusto and Artificial Intelligence at UPM, with previous research experience in open data auditing at MORElab.",
+    "es": "Ibai Guillén Pacho es investigador predoctoral en OEG. Estudió Ingeniería Informática y Transformación Digital de la Empresa en la Universidad de Deusto e Inteligencia Artificial en la UPM, con experiencia investigadora previa en auditoría de datos abiertos en MORElab."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/es/phdstudents/iguillen.html",
+  "researchAreaIds": [
+    "semantic-web",
+    "data-integration"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "roles": [
+    {
+      "en": "Doctoral Researcher",
+      "es": "Investigador predoctoral"
+    }
+  ],
+  "photo": "/media/iguillen.jpg",
+  "affiliationId": "upm",
+  "snapshot": true,
+  "directoryGroup": "doctoral",
+  "photoPosition": "50% 25%",
+  "biography": {
+    "en": [
+      "Ibai Guillén Pacho is a doctoral researcher in OEG. He studied Computer Science and Digital Business Transformation at Universidad de Deusto and Artificial Intelligence at UPM, with previous research experience in open data auditing at MORElab."
+    ],
+    "es": [
+      "Ibai Guillén Pacho es investigador predoctoral en OEG. Estudió Ingeniería Informática y Transformación Digital de la Empresa en la Universidad de Deusto e Inteligencia Artificial en la UPM, con experiencia investigadora previa en auditoría de datos abiertos en MORElab."
+    ]
+  },
+  "links": {},
+  "office": "7201"
+}

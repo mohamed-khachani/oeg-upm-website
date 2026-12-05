@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "doctorinventor",
+  "slug": "doctorinventor",
+  "title": {
+    "en": "Doctor Inventor",
+    "es": "Doctor Inventor"
+  },
+  "description": {
+    "en": "Supporting scientific creativity through computational analysis.",
+    "es": "Apoyo a la creatividad científica mediante análisis computacional."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/completedprojects/329-doctorinventor/index.html",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [
+    "ocorcho"
+  ],
+  "projectIds": [],
+  "featured": false,
+  "status": "completed",
+  "photo": "/media/doctorinventor.jpg",
+  "body": {
+    "en": [
+      "Dr Inventor explored how computational technologies can complement human creativity in science. The project considered ways to support the discovery and interpretation of scientific ideas, recognising the challenges researchers face when navigating large bodies of knowledge."
+    ],
+    "es": [
+      "Dr Inventor estudió cómo las tecnologías computacionales pueden complementar la creatividad humana en la ciencia. Consideró formas de apoyar el descubrimiento y la interpretación de ideas científicas ante las dificultades de navegar grandes volúmenes de conocimiento."
+    ]
+  },
+  "objectives": {
+    "en": [
+      "Supporting scientific creativity through computational analysis."
+    ],
+    "es": [
+      "Apoyo a la creatividad científica mediante análisis computacional."
+    ]
+  }
+}

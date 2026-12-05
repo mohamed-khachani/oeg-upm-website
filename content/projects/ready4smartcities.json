@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "ready4smartcities",
+  "slug": "ready4smartcities",
+  "title": {
+    "en": "READY4SmartCities",
+    "es": "READY4SmartCities"
+  },
+  "description": {
+    "en": "Semantic interoperability for energy-aware smart cities.",
+    "es": "Interoperabilidad semántica para ciudades inteligentes eficientes energéticamente."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/completedprojects/332-ready4smartcities/index.html",
+  "researchAreaIds": [
+    "data-integration"
+  ],
+  "personIds": [
+    "asun",
+    "mpoveda",
+    "rgarcia"
+  ],
+  "projectIds": [],
+  "featured": false,
+  "status": "completed",
+  "photo": "/media/logo-r4sc.jpg",
+  "body": {
+    "en": [
+      "READY4SmartCities investigated the adoption of ICT and semantic technologies in energy systems. It focused on awareness and interoperability as foundations for reducing energy consumption and carbon emissions at the level of smart city communities."
+    ],
+    "es": [
+      "READY4SmartCities estudió la adopción de tecnologías TIC y semánticas en sistemas energéticos. Se centró en la concienciación y la interoperabilidad como bases para reducir consumo energético y emisiones en comunidades de ciudades inteligentes."
+    ]
+  },
+  "objectives": {
+    "en": [
+      "Semantic interoperability for energy-aware smart cities."
+    ],
+    "es": [
+      "Interoperabilidad semántica para ciudades inteligentes eficientes energéticamente."
+    ]
+  },
+  "url": "http://www.ready4smartcities.eu/"
+}

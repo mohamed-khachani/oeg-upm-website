@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "dconde",
+  "slug": "dconde",
+  "title": {
+    "en": "Diego Conde Herreros",
+    "es": "Diego Conde Herreros"
+  },
+  "description": {
+    "en": "Diego Conde Herreros is a doctoral researcher in OEG. His work focuses on natural language processing and data integration using semantic technologies, building on his Computer Science degree and Master’s in Artificial Intelligence at UPM.",
+    "es": "Diego Conde Herreros es investigador predoctoral en OEG. Su trabajo se centra en el procesamiento del lenguaje natural y la integración de datos mediante tecnologías semánticas, tras estudiar Ingeniería Informática y el Máster en Inteligencia Artificial en la UPM."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/es/phdstudents/dconde.html",
+  "researchAreaIds": [
+    "natural-language",
+    "data-integration"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "roles": [
+    {
+      "en": "Doctoral Researcher",
+      "es": "Investigador predoctoral"
+    }
+  ],
+  "photo": "/media/dconde.jpg",
+  "affiliationId": "upm",
+  "snapshot": true,
+  "directoryGroup": "doctoral",
+  "photoPosition": "50% 25%",
+  "biography": {
+    "en": [
+      "Diego Conde Herreros is a doctoral researcher in OEG. His work focuses on natural language processing and data integration using semantic technologies, building on his Computer Science degree and Master’s in Artificial Intelligence at UPM."
+    ],
+    "es": [
+      "Diego Conde Herreros es investigador predoctoral en OEG. Su trabajo se centra en el procesamiento del lenguaje natural y la integración de datos mediante tecnologías semánticas, tras estudiar Ingeniería Informática y el Máster en Inteligencia Artificial en la UPM."
+    ]
+  },
+  "links": {},
+  "office": "7201"
+}

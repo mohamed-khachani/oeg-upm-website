@@ -14,7 +14,8 @@
   "researchAreaIds": [],
   "personIds": [
     "ocorcho",
-    "dgarijo"
+    "dgarijo",
+    "eguardia"
   ],
   "projectIds": [],
   "featured": true,
@@ -22,5 +23,45 @@
     "Open science",
     "Provenance",
     "FAIR"
-  ]
+  ],
+  "body": {
+    "en": [
+      "Scientific knowledge is built from more than the final publication. Data, software, workflows, methods and the relationships between them are essential for understanding how a result was obtained and how it can be reused. Making those research objects explicit is a foundation for more open and connected science.",
+      "We investigate semantic approaches to describe scientific resources, capture their provenance and connect the steps of an experiment or analysis. Shared representations help researchers discover relevant material, interpret its context and understand the dependencies of a scientific process. Workflow descriptions and research objects provide a way to preserve that context alongside the result.",
+      "This line connects knowledge engineering with data-intensive research and open science. The emphasis is on reusable descriptions, interoperable infrastructure and the practical needs of scientific communities: finding data, understanding methods and building on previous work without losing its meaning."
+    ],
+    "es": [
+      "El conocimiento científico no se limita a la publicación final. Los datos, el software, los flujos de trabajo, los métodos y las relaciones entre ellos resultan esenciales para comprender cómo se obtuvo un resultado y cómo puede reutilizarse. Hacer explícitos estos objetos de investigación es una base para una ciencia más abierta y conectada.",
+      "Investigamos enfoques semánticos para describir recursos científicos, registrar su procedencia y conectar las etapas de un experimento o análisis. Las representaciones compartidas permiten descubrir materiales relevantes, interpretar su contexto y comprender las dependencias de un proceso científico. Las descripciones de flujos de trabajo y los objetos de investigación ayudan a conservar ese contexto junto al resultado.",
+      "Esta línea relaciona la ingeniería del conocimiento con la investigación intensiva en datos y la ciencia abierta. Se centra en descripciones reutilizables, infraestructuras interoperables y necesidades reales de las comunidades científicas: encontrar datos, entender métodos y continuar trabajos previos sin perder su significado."
+    ]
+  },
+  "objectives": {
+    "en": [
+      "Represent scientific workflows, methods and research objects.",
+      "Preserve provenance and the context of scientific results.",
+      "Support discovery, interoperability and reuse in open science."
+    ],
+    "es": [
+      "Representar flujos de trabajo, métodos y objetos de investigación.",
+      "Conservar la procedencia y el contexto de los resultados científicos.",
+      "Facilitar descubrimiento, interoperabilidad y reutilización en ciencia abierta."
+    ]
+  },
+  "topics": {
+    "en": [
+      "Scientific workflows",
+      "Research objects",
+      "Provenance",
+      "Reproducibility",
+      "Open science infrastructure"
+    ],
+    "es": [
+      "Flujos de trabajo científicos",
+      "Objetos de investigación",
+      "Procedencia",
+      "Reproducibilidad",
+      "Infraestructura de ciencia abierta"
+    ]
+  }
 }

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "rdf-star-generation",
+  "slug": "rdf-star-generation",
+  "title": {
+    "en": "Declarative generation of RDF-star graphs from heterogeneous data",
+    "es": "Declarative generation of RDF-star graphs from heterogeneous data"
+  },
+  "description": {
+    "en": "Morph-KGCstar extends declarative knowledge graph construction to statements about statements. Using RML-star mappings, the approach generates RDF-star datasets from heterogeneous sources and evaluates their construction in biomedical and open-science scenarios.",
+    "es": "Morph-KGCstar amplía la construcción declarativa de grafos para representar información sobre las propias afirmaciones. Mediante mapeos RML-star genera conjuntos RDF-star desde fuentes heterogéneas y evalúa su aplicación en escenarios biomédicos y de ciencia abierta."
+  },
+  "source": "https://journals.sagepub.com/doi/10.3233/SW-243602",
+  "researchAreaIds": [
+    "data-integration",
+    "semantic-web"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": true,
+  "authors": [
+    {
+      "name": "Julián Arenas-Guerrero",
+      "personId": null
+    },
+    {
+      "name": "Ana Iglesias-Molina",
+      "personId": null
+    },
+    {
+      "name": "David Chaves-Fraga",
+      "personId": null
+    },
+    {
+      "name": "Daniel Garijo",
+      "personId": "dgarijo"
+    },
+    {
+      "name": "Oscar Corcho",
+      "personId": "ocorcho"
+    },
+    {
+      "name": "Anastasia Dimou",
+      "personId": null
+    }
+  ],
+  "year": 2025,
+  "venue": "Semantic Web",
+  "doi": "10.3233/SW-243602",
+  "type": "article",
+  "openAccess": true,
+  "bibtex": "@article{rdf-star-generation2025,\n  title = {Declarative generation of RDF-star graphs from heterogeneous data},\n  author = {Arenas-Guerrero, Julián and Iglesias-Molina, Ana and Chaves-Fraga, David and Garijo, Daniel and Corcho, Oscar and Dimou, Anastasia},\n  year = {2025},\n  journal = {Semantic Web},\n  volume = {16},\n  number = {2},\n  pages = {1--19},\n  doi = {10.3233/SW-243602},\n  url = {https://doi.org/10.3233/SW-243602}\n}",
+  "volume": "16",
+  "issue": "2",
+  "pages": "1-19",
+  "links": {
+    "paper": "https://doi.org/10.3233/SW-243602",
+    "pdf": "https://lirias.kuleuven.be/retrieve/e0e35748-290c-427d-b95a-4d5f2a869e59"
+  }
+}

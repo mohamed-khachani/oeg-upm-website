@@ -13,7 +13,13 @@
   "source": "https://oeg.fi.upm.es/index.php/en/researchareas/2-ontologicalengineering/",
   "researchAreaIds": [],
   "personIds": [
-    "mcsuarez"
+    "mcsuarez",
+    "asun",
+    "dgarijo",
+    "idiab",
+    "mpoveda",
+    "ocorcho",
+    "rgarcia"
   ],
   "projectIds": [],
   "featured": true,
@@ -21,5 +27,45 @@
     "OWL",
     "RDF",
     "Ontology design"
-  ]
+  ],
+  "body": {
+    "en": [
+      "An ontology makes the concepts of a domain and the relationships between them explicit. This shared model gives people and software a common reference for describing information, interpreting data and checking that they are using the same concepts. Its value lies in the agreement it supports, as much as in its formal representation.",
+      "Our research considers the complete ontology development lifecycle: understanding the domain, defining requirements, selecting and reusing existing vocabularies, modelling concepts and relationships, and evaluating the result. Methodological guidance and software support help turn these steps into a process that can be documented, reviewed and maintained.",
+      "This work connects formal foundations with practical engineering. Competency questions clarify what a model should be able to express; evaluation identifies design pitfalls and inconsistent assumptions; documentation and governance make it easier for a community to adopt and evolve the model. The resulting ontologies support interoperable systems across research and application domains."
+    ],
+    "es": [
+      "Una ontología hace explícitos los conceptos de un dominio y las relaciones que existen entre ellos. Este modelo compartido proporciona a las personas y al software una referencia común para describir información, interpretar datos y comprobar que utilizan los mismos conceptos. Su valor está tanto en el acuerdo que facilita como en su representación formal.",
+      "Nuestra investigación contempla el ciclo completo de desarrollo de una ontología: comprender el dominio, definir requisitos, seleccionar y reutilizar vocabularios existentes, modelar conceptos y relaciones y evaluar el resultado. Las guías metodológicas y el soporte tecnológico ayudan a convertir estas tareas en un proceso documentable, revisable y mantenible.",
+      "Este trabajo conecta los fundamentos formales con la práctica de la ingeniería. Las preguntas de competencia aclaran lo que debe expresar un modelo; la evaluación identifica errores de diseño y supuestos inconsistentes; la documentación y la gobernanza facilitan su adopción y evolución por una comunidad. Las ontologías resultantes favorecen la interoperabilidad entre sistemas y dominios de aplicación."
+    ]
+  },
+  "objectives": {
+    "en": [
+      "Develop reusable methods for creating and maintaining ontology networks.",
+      "Support ontology evaluation, documentation and quality assurance.",
+      "Connect ontology requirements with practical semantic applications."
+    ],
+    "es": [
+      "Desarrollar métodos reutilizables para crear y mantener redes de ontologías.",
+      "Facilitar la evaluación, documentación y garantía de calidad de las ontologías.",
+      "Conectar los requisitos de las ontologías con aplicaciones semánticas."
+    ]
+  },
+  "topics": {
+    "en": [
+      "Ontology development methodologies",
+      "Ontology reuse and modularity",
+      "Evaluation and quality",
+      "Knowledge representation",
+      "Vocabulary documentation"
+    ],
+    "es": [
+      "Metodologías de desarrollo de ontologías",
+      "Reutilización y modularidad",
+      "Evaluación y calidad",
+      "Representación del conocimiento",
+      "Documentación de vocabularios"
+    ]
+  }
 }

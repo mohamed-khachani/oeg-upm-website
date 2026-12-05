@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "eamador",
+  "slug": "eamador",
+  "title": {
+    "en": "Elvira Amador Domínguez",
+    "es": "Elvira Amador Domínguez"
+  },
+  "description": {
+    "en": "Elvira Amador Domínguez is an Assistant Professor at Universidad Politécnica de Madrid. Her work studies and applies machine learning techniques, bringing together a background in computer vision, artificial intelligence and data science education.",
+    "es": "Elvira Amador Domínguez es profesora ayudante doctora en la Universidad Politécnica de Madrid. Su trabajo estudia y aplica técnicas de aprendizaje automático, con una trayectoria que reúne visión por computador, inteligencia artificial y enseñanza de ciencia de datos."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/es/teachers/eamador.html",
+  "researchAreaIds": [
+    "data-integration",
+    "semantic-web"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "roles": [
+    {
+      "en": "Assistant Professor",
+      "es": "Profesora Ayudante Doctora"
+    }
+  ],
+  "photo": "/media/eamador.jpg",
+  "affiliationId": "upm",
+  "snapshot": true,
+  "directoryGroup": "faculty",
+  "photoPosition": "50% 25%",
+  "biography": {
+    "en": [
+      "Elvira Amador Domínguez is an Assistant Professor at Universidad Politécnica de Madrid. Her work studies and applies machine learning techniques, bringing together a background in computer vision, artificial intelligence and data science education."
+    ],
+    "es": [
+      "Elvira Amador Domínguez es profesora ayudante doctora en la Universidad Politécnica de Madrid. Su trabajo estudia y aplica técnicas de aprendizaje automático, con una trayectoria que reúne visión por computador, inteligencia artificial y enseñanza de ciencia de datos."
+    ]
+  },
+  "links": {},
+  "office": "1306"
+}
