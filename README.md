@@ -32,7 +32,7 @@ Astro muestra la URL y el puerto elegidos. Versiones fijadas mediante `package-l
 
 ## Contenidos y estado de la migración
 
-La copia del 3 de diciembre de 2026 contiene material de distintas épocas. El catálogo incluye cinco líneas de investigación, veintisiete perfiles, diecinueve proyectos, dieciséis publicaciones científicas, nueve recursos y seis artículos/noticias. No se afirma que estas sean todas las personas o publicaciones actuales del grupo. El catálogo completo restante está identificado en `docs/migration-inventory.json`. El grupo debe confirmar miembros y roles vigentes, completar la bibliografía y revisar el contenido antes de sustituir la web institucional. Los enlaces a las fuentes se conservan en cada entidad.
+La copia del 3 de diciembre de 2026 contiene material de distintas épocas. El catálogo incluye cinco líneas de investigación, veintisiete perfiles, diecinueve proyectos, dieciséis publicaciones científicas, 331 recursos y seis artículos/noticias. No se afirma que estas sean todas las personas o publicaciones actuales del grupo. El catálogo completo restante está identificado en `docs/migration-inventory.json`. El grupo debe confirmar miembros y roles vigentes, completar la bibliografía y revisar el contenido antes de sustituir la web institucional. Los enlaces a las fuentes se conservan en cada entidad.
 
 Las biografías inglesas proceden de la fuente; las españolas son resúmenes identificables del perfil institucional, sin atribuir logros no verificados. Las noticias cuyo original solo estaba en español tienen un resumen editorial en inglés. Se añadieron tres artículos divulgativos originales bilingües. No se inventan abstracts, fechas, puestos abiertos, presupuestos ni indicadores de impacto. Los contadores se calculan sobre los archivos migrados y se presentan como tales.
 
@@ -61,7 +61,7 @@ Las relaciones se escriben una sola vez en la entidad correspondiente; los perfi
 
 `npm run build` regenera tipos, valida datos y relaciones, comprueba TypeScript y genera las rutas. Falla ante traducciones estructuradas ausentes, identificadores o slugs duplicados, referencias inválidas, imágenes ausentes, artículos MDX incompletos, fechas de oferta incoherentes y archivos de personas archivadas sin fecha de salida.
 
-Los nueve tests comprueban relevancia de búsqueda, límites de publicación, relaciones científicas, ausencia de archivos privados, enlaces e imágenes locales, jerarquía del directorio, miniaturas de relaciones y nombres de transición compartidos del blog. Ejecutarlos después del build. No se han certificado puntuaciones Lighthouse.
+Los 16 tests comprueban relevancia de búsqueda, límites de publicación, relaciones científicas, ausencia de archivos privados, enlaces e imágenes locales, jerarquía del directorio, miniaturas de relaciones y nombres de transición compartidos del blog. Ejecutarlos después del build. No se han certificado puntuaciones Lighthouse.
 
 ## Internacionalización y temas
 
@@ -102,7 +102,7 @@ Website designed and developed by Mohamed Khachani.
 
 ## Segunda versión: identidad editorial y contenido ampliado
 
-El catálogo actual contiene **27 personas, 19 proyectos, 16 publicaciones, 9 recursos, 5 líneas de investigación y 6 artículos/noticias**. Se priorizó el directorio español actualizado de la copia local y se contrastaron retratos, enlaces y bibliografía con páginas institucionales, personales y editoriales. Las fuentes permanecen en los JSON; la interfaz pública presenta el contenido académico sin mensajes técnicos de migración.
+El catálogo actual contiene **27 personas, 19 proyectos, 16 publicaciones, 331 recursos, 5 líneas de investigación y 6 artículos/noticias**. Se priorizó el directorio español actualizado de la copia local y se contrastaron retratos, enlaces y bibliografía con páginas institucionales, personales y editoriales. Las fuentes permanecen en los JSON; la interfaz pública presenta el contenido académico sin mensajes técnicos de migración.
 
 El directorio se organiza en Dirección, Profesorado, Investigación, Doctorado, Ingeniería y Coordinación. La configuración de secciones está en `content/config/directory.json`. Los retratos conservan su color y usan el punto focal configurado en `photoPosition`. Los perfiles muestran enlaces reales a sitios personales, Scholar, ORCID, GitHub, LinkedIn y otros servicios cuando están disponibles; no se generan cuentas supuestas.
 
@@ -115,3 +115,11 @@ Astro ClientRouter ofrece navegación con transiciones y portadas compartidas en
 Los filtros de publicaciones separan búsqueda, filtros frecuentes y filtros avanzados, con chips de selección y limpieza. El directorio filtra dentro de sus categorías y oculta las categorías sin coincidencias. Contacto muestra vías académicas utilizables; solo presenta el formulario cuando su endpoint está habilitado. Nunca simula un envío correcto.
 
 Se inicializó Git en `main`. El primer commit conserva la versión inicial; los siguientes separan ampliación de contenidos y rediseño. No se ha creado un repositorio remoto ni un servidor Git, conforme a la aclaración del usuario.
+
+## Interacción y catálogo de software
+
+Se integran los 327 registros del catálogo oficial de GitHub, deduplicados con los recursos existentes: 331 fichas en total. El importador, los campos y la versión de procedencia están documentados en [docs/software-catalog.md](docs/software-catalog.md). Las imágenes disponibles se sirven localmente; las fichas muestran licencia, versión, lenguajes y enlaces cuando existen.
+
+La búsqueda del directorio y de actualidad empieza plegada y se abre desde Buscar. Ordenar permanece visible; Más filtros solo aparece en publicaciones, donde despliega controles reales. Las pestañas de investigación conservan la altura de su panel más largo. La navegación cambia la posición de scroll de forma inmediata y mantiene las transiciones compartidas de retratos, portadas y logos. El cambio de tema usa una única captura circular de toda la página.
+
+Los artículos incluyen índice con sección activa, alternativa desplegable en móvil y progreso de lectura. Las fechas se muestran sin hora; cuando solo existe una fecha de acto o un año histórico se identifica ese dato sin inventar una fecha de publicación. Las 16 publicaciones incorporan resúmenes académicos bilingües originales basados en las fuentes de los artículos, diferenciados de los abstracts de sus autores.
