@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "cogito-resources-ontology",
+  "slug": "cogito-resources-ontology",
+  "title": {
+    "en": "cogito-resources-ontology",
+    "es": "cogito-resources-ontology"
+  },
+  "description": {
+    "en": "A COGITO semantic vocabulary describing resources.",
+    "es": "Un vocabulario semántico de COGITO para describir recursos."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/cogito-resources-ontology",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/cogito-resources-ontology",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "cogito-resources-ontology",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 1,
+  "repositoryReleases": 1,
+  "keywords": [
+    "ontology"
+  ],
+  "repositoryUpdatedAt": "2024-05-02",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/cogito-resources-ontology/tree/master/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/cogito-resources-ontology/releases"
+}

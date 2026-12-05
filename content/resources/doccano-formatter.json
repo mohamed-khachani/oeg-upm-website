@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "doccano-formatter",
+  "slug": "doccano-formatter",
+  "title": {
+    "en": "doccano_formatter",
+    "es": "doccano_formatter"
+  },
+  "description": {
+    "en": "Research utilities for converting annotation exports from Doccano.",
+    "es": "Utilidades de investigación para convertir exportaciones de anotaciones de Doccano."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/doccano_formatter",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/doccano_formatter",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "doccano_formatter",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "license": "GNU General Public License v3.0",
+  "repositoryUpdatedAt": "2021-08-31",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/doccano_formatter/tree/main/README.md"
+}

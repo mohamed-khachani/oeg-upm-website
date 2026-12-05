@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "massive-ros-creator",
+  "slug": "massive-ros-creator",
+  "title": {
+    "en": "Massive-ROs-Creator",
+    "es": "Massive-ROs-Creator"
+  },
+  "description": {
+    "en": "Research-object creation from searches in the Norwegian research data archive.",
+    "es": "Creación de objetos de investigación desde búsquedas en el archivo noruego de datos científicos."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "semantic-science"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/Massive-ROs-Creator",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/Massive-ROs-Creator",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "Massive-ROs-Creator",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "scss",
+    "css",
+    "javascript"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python",
+    "scss",
+    "css",
+    "javascript"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2022-02-14",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/Massive-ROs-Creator/tree/master/README.md"
+}

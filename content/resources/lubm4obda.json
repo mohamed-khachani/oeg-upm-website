@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "lubm4obda",
+  "slug": "lubm4obda",
+  "title": {
+    "en": "lubm4obda",
+    "es": "lubm4obda"
+  },
+  "description": {
+    "en": "Benchmark resources for inference and metaknowledge in ontology-based data access.",
+    "es": "Recursos de evaluación de inferencia y metaconocimiento en acceso a datos basado en ontologías."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/lubm4obda",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/lubm4obda",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "lubm4obda",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "dockerfile"
+  ],
+  "repositoryStars": 5,
+  "repositoryReleases": 1,
+  "keywords": [
+    "software",
+    "python",
+    "dockerfile"
+  ],
+  "license": "MIT License",
+  "repositoryUpdatedAt": "2026-05-28",
+  "repositoryStatus": null,
+  "version": "1.0",
+  "documentationUrl": "https://github.com/oeg-upm/lubm4obda/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/lubm4obda/releases"
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "smart-protocols",
+  "slug": "smart-protocols",
+  "title": {
+    "en": "SMART-Protocols",
+    "es": "SMART-Protocols"
+  },
+  "description": {
+    "en": "An ontology for representing experimental protocols and their structure.",
+    "es": "Una ontología para representar protocolos experimentales y su estructura."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/SMART-Protocols",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/SMART-Protocols",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "SMART-Protocols",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "ontology"
+  ],
+  "repositoryUpdatedAt": "2014-12-03",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/SMART-Protocols/tree/master/README.md"
+}

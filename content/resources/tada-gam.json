@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "tada-gam",
+  "slug": "tada-gam",
+  "title": {
+    "en": "tada-gam",
+    "es": "tada-gam"
+  },
+  "description": {
+    "en": "Scalable components for scoring and combining semantic annotations of table columns.",
+    "es": "Componentes escalables para puntuar y combinar anotaciones semánticas de columnas de tablas."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/tada-gam",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/tada-gam",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "tada-gam",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "html",
+    "shell"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 1,
+  "keywords": [
+    "software",
+    "python",
+    "html",
+    "shell"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2019-11-18",
+  "repositoryStatus": null,
+  "version": "v1.0",
+  "documentationUrl": "https://github.com/oeg-upm/tada-gam/tree/master/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/tada-gam/releases"
+}

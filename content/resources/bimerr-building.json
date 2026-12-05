@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "bimerr-building",
+  "slug": "bimerr-building",
+  "title": {
+    "en": "bimerr-building",
+    "es": "bimerr-building"
+  },
+  "description": {
+    "en": "A BIMERR semantic vocabulary describing buildings.",
+    "es": "Un vocabulario semántico de BIMERR para describir edificios."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/bimerr-building",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/bimerr-building",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "bimerr-building",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 3,
+  "keywords": [
+    "ontology"
+  ],
+  "repositoryUpdatedAt": "2021-11-02",
+  "repositoryStatus": null,
+  "version": "v0.1.0",
+  "documentationUrl": "https://github.com/oeg-upm/bimerr-building/tree/master/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/bimerr-building/releases"
+}

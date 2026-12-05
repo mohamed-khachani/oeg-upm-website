@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "inelod-catalogue",
+  "slug": "inelod-catalogue",
+  "title": {
+    "en": "INELOD-Catalogue",
+    "es": "INELOD-Catalogue"
+  },
+  "description": {
+    "en": "Catalogue resources associated with the INE Linked Open Data initiative.",
+    "es": "Recursos de catálogo asociados a la iniciativa de datos abiertos enlazados del INE."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/INELOD-Catalogue",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/INELOD-Catalogue",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "INELOD-Catalogue",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html",
+    "javascript",
+    "css"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "html",
+    "javascript",
+    "css"
+  ],
+  "repositoryUpdatedAt": "2026-07-27",
+  "repositoryStatus": null
+}

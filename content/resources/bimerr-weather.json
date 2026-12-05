@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "bimerr-weather",
+  "slug": "bimerr-weather",
+  "title": {
+    "en": "bimerr-weather",
+    "es": "bimerr-weather"
+  },
+  "description": {
+    "en": "A BIMERR semantic vocabulary describing weather observations.",
+    "es": "Un vocabulario semántico de BIMERR para describir observaciones meteorológicas."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/bimerr-weather",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/bimerr-weather",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "bimerr-weather",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "shell"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "ontology",
+    "shell"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2021-10-22",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/bimerr-weather/tree/master/README.md"
+}

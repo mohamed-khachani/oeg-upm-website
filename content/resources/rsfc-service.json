@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "rsfc-service",
+  "slug": "rsfc-service",
+  "title": {
+    "en": "rsfc-service",
+    "es": "rsfc-service"
+  },
+  "description": {
+    "en": "A service interface for Research Software FAIRness Checks.",
+    "es": "Una interfaz de servicio para Research Software FAIRness Checks."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "semantic-science"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/rsfc-service",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/rsfc-service",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "rsfc-service",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "jinja"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python",
+    "jinja"
+  ],
+  "license": "MIT License",
+  "repositoryUpdatedAt": "2026-08-20",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/rsfc-service/tree/main/README.md"
+}

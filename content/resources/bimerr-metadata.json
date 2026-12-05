@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bimerr-metadata",
+  "slug": "bimerr-metadata",
+  "title": {
+    "en": "bimerr-metadata",
+    "es": "bimerr-metadata"
+  },
+  "description": {
+    "en": "A BIMERR semantic vocabulary describing metadata.",
+    "es": "Un vocabulario semántico de BIMERR para describir metadatos."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/bimerr-metadata",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/bimerr-metadata",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "bimerr-metadata",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "ontology"
+  ],
+  "repositoryUpdatedAt": "2021-10-22",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/bimerr-metadata/tree/master/README.md"
+}

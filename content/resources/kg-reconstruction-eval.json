@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "kg-reconstruction-eval",
+  "slug": "kg-reconstruction-eval",
+  "title": {
+    "en": "kg-reconstruction-eval",
+    "es": "kg-reconstruction-eval"
+  },
+  "description": {
+    "en": "Research materials for evaluating reconstruction of RDF reification.",
+    "es": "Materiales de investigación para evaluar la reconstrucción de reificación RDF."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "semantic-web"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/kg-reconstruction-eval",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/kg-reconstruction-eval",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "kg-reconstruction-eval",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "jupyter notebook",
+    "python"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 1,
+  "keywords": [
+    "software",
+    "jupyter notebook",
+    "python"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2023-11-05",
+  "repositoryStatus": null,
+  "version": "v1.0.0",
+  "documentationUrl": "https://github.com/oeg-upm/kg-reconstruction-eval/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/kg-reconstruction-eval/releases"
+}

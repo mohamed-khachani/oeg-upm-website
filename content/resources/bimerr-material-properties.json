@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "bimerr-material-properties",
+  "slug": "bimerr-material-properties",
+  "title": {
+    "en": "bimerr-material-properties",
+    "es": "bimerr-material-properties"
+  },
+  "description": {
+    "en": "A BIMERR semantic vocabulary describing material properties.",
+    "es": "Un vocabulario semántico de BIMERR para describir propiedades de materiales."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/bimerr-material-properties",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/bimerr-material-properties",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "bimerr-material-properties",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 3,
+  "keywords": [
+    "ontology"
+  ],
+  "repositoryUpdatedAt": "2021-10-22",
+  "repositoryStatus": null,
+  "version": "v0.1.0",
+  "documentationUrl": "https://github.com/oeg-upm/bimerr-material-properties/tree/master/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/bimerr-material-properties/releases"
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "astrearun",
+  "slug": "astrearun",
+  "title": {
+    "en": "AstreaRun",
+    "es": "AstreaRun"
+  },
+  "description": {
+    "en": "Execution-related resources associated with Astrea.",
+    "es": "Recursos de ejecución asociados a Astrea."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/AstreaRun",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/AstreaRun",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "AstreaRun",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "powershell",
+    "shell"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python",
+    "powershell",
+    "shell"
+  ],
+  "repositoryUpdatedAt": "2021-04-22",
+  "repositoryStatus": null
+}

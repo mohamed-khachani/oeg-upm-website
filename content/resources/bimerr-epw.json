@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "bimerr-epw",
+  "slug": "bimerr-epw",
+  "title": {
+    "en": "bimerr-epw",
+    "es": "bimerr-epw"
+  },
+  "description": {
+    "en": "Weather-data processing components associated with BIMERR EPW resources.",
+    "es": "Componentes de procesamiento meteorológico asociados a recursos EPW de BIMERR."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "data-integration"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/bimerr-epw",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/bimerr-epw",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "bimerr-epw",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "javascript",
+    "python",
+    "css",
+    "html"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "javascript",
+    "python",
+    "css",
+    "html"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2021-06-28",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/bimerr-epw/tree/master/README.md"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "conceptual-mapping",
+  "slug": "conceptual-mapping",
+  "title": {
+    "en": "Conceptual-Mapping",
+    "es": "Conceptual-Mapping"
+  },
+  "description": {
+    "en": "A vocabulary for describing conceptual mappings and their components.",
+    "es": "Un vocabulario para describir mapeos conceptuales y sus componentes."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/Conceptual-Mapping",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/Conceptual-Mapping",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "Conceptual-Mapping",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html"
+  ],
+  "repositoryStars": 5,
+  "repositoryReleases": 3,
+  "keywords": [
+    "software",
+    "html"
+  ],
+  "repositoryUpdatedAt": "2025-04-24",
+  "repositoryStatus": null,
+  "version": "v1.1.1",
+  "documentationUrl": "https://github.com/oeg-upm/Conceptual-Mapping/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/Conceptual-Mapping/releases"
+}

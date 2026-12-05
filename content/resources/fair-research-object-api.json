@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "fair-research-object-api",
+  "slug": "fair-research-object-api",
+  "title": {
+    "en": "FAIR-Research-Object-API",
+    "es": "FAIR-Research-Object-API"
+  },
+  "description": {
+    "en": "An API for assessing FAIR characteristics of research objects.",
+    "es": "Una API para evaluar las características FAIR de objetos de investigación."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "semantic-science"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/FAIR-Research-Object-API",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/FAIR-Research-Object-API",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "FAIR-Research-Object-API",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2022-09-28",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/FAIR-Research-Object-API/tree/main/README.md"
+}

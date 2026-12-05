@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bimerr-health-security",
+  "slug": "bimerr-health-security",
+  "title": {
+    "en": "bimerr-health-security",
+    "es": "bimerr-health-security"
+  },
+  "description": {
+    "en": "A BIMERR semantic vocabulary describing health and safety.",
+    "es": "Un vocabulario semántico de BIMERR para describir salud y seguridad."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/bimerr-health-security",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/bimerr-health-security",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "bimerr-health-security",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "ontology"
+  ],
+  "repositoryUpdatedAt": "2020-04-22",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/bimerr-health-security/tree/master/README.md"
+}

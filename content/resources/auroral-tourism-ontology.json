@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "auroral-tourism-ontology",
+  "slug": "auroral-tourism-ontology",
+  "title": {
+    "en": "auroral-tourism-ontology",
+    "es": "auroral-tourism-ontology"
+  },
+  "description": {
+    "en": "A AURORAL semantic vocabulary describing tourism.",
+    "es": "Un vocabulario semántico de AURORAL para describir turismo."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/auroral-tourism-ontology",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/auroral-tourism-ontology",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "auroral-tourism-ontology",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 3,
+  "repositoryReleases": 2,
+  "keywords": [
+    "ontology"
+  ],
+  "repositoryUpdatedAt": "2024-05-06",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/auroral-tourism-ontology/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/auroral-tourism-ontology/releases"
+}

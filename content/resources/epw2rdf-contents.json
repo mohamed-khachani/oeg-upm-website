@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "epw2rdf-contents",
+  "slug": "epw2rdf-contents",
+  "title": {
+    "en": "epw2rdf-contents",
+    "es": "epw2rdf-contents"
+  },
+  "description": {
+    "en": "Example content and supporting resources for EPW-to-RDF conversion.",
+    "es": "Contenidos de ejemplo y recursos de apoyo a la conversión de EPW a RDF."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "data-integration"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/epw2rdf-contents",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/epw2rdf-contents",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "epw2rdf-contents",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "javascript",
+    "python",
+    "css",
+    "html"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "javascript",
+    "python",
+    "css",
+    "html"
+  ],
+  "license": "MIT License",
+  "repositoryUpdatedAt": "2021-03-18",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/epw2rdf-contents/tree/master/README.md"
+}

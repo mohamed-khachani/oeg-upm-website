@@ -25,6 +25,8 @@ export interface BlogPost {
     en: string[];
     es: string[];
   };
+  eventDate?: string | null;
+  referenceYear?: number | null;
 }
 export interface LocalizedText {
   en: string;

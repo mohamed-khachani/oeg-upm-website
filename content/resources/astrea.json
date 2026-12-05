@@ -7,10 +7,10 @@
     "es": "Astrea"
   },
   "description": {
-    "en": "Generation of SHACL shapes to support the validation of RDF data.",
-    "es": "Generación de formas SHACL para facilitar la validación de datos RDF."
+    "en": "Generation of SHACL shapes from OWL ontologies using declarative equivalence rules.",
+    "es": "Generación de formas SHACL desde ontologías OWL mediante reglas declarativas de equivalencia."
   },
-  "source": "https://www.upm.es/recursosidi/map/ontology-engineering-group/",
+  "source": "https://github.com/oeg-upm/software_catalog",
   "researchAreaIds": [
     "ontology-engineering"
   ],
@@ -19,5 +19,27 @@
   "featured": false,
   "type": "software",
   "url": "https://astrea.linkeddata.es/",
-  "photo": null
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/astrea",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "astrea",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "java",
+    "shell"
+  ],
+  "repositoryStars": 20,
+  "repositoryReleases": 4,
+  "keywords": [
+    "software",
+    "java",
+    "shell"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2026-09-29",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/astrea/tree/master/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/astrea/releases"
 }

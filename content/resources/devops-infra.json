@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "devops-infra",
+  "slug": "devops-infra",
+  "title": {
+    "en": "devops-infra",
+    "es": "devops-infra"
+  },
+  "description": {
+    "en": "An ontology network for describing infrastructure in DevOps environments.",
+    "es": "Una red de ontologías para describir infraestructura en entornos DevOps."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/devops-infra",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/devops-infra",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "devops-infra",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html",
+    "css",
+    "javascript"
+  ],
+  "repositoryStars": 13,
+  "repositoryReleases": 1,
+  "keywords": [
+    "software",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "repositoryUpdatedAt": "2026-07-17",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/devops-infra/tree/master/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/devops-infra/releases"
+}

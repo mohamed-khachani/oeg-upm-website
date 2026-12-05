@@ -11,7 +11,7 @@ export interface Resource {
   personIds: string[];
   projectIds: string[];
   featured: boolean;
-  type: "dataset" | "software" | "ontology" | "api" | "tool";
+  type: "dataset" | "software" | "ontology" | "api" | "tool" | "website";
   url: string;
   photo: string | null;
   maintainerIds?: string[];
@@ -22,6 +22,17 @@ export interface Resource {
   repositoryUrl?: string | null;
   downloadUrl?: string | null;
   publicationIds?: string[];
+  catalogRepository?: string;
+  catalogCommit?: string;
+  catalogUpdatedAt?: string;
+  catalogName?: string;
+  programmingLanguages?: string[];
+  repositoryOwner?: string;
+  repositoryStars?: number;
+  repositoryReleases?: number;
+  repositoryUpdatedAt?: string | null;
+  repositoryStatus?: string | null;
+  keywords?: string[];
 }
 export interface LocalizedText {
   en: string;

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "mi-urba-corpus",
+  "slug": "mi-urba-corpus",
+  "title": {
+    "en": "mi-urba-corpus",
+    "es": "mi-urba-corpus"
+  },
+  "description": {
+    "en": "Synthetic complaint datasets for research on property and community management.",
+    "es": "Conjuntos de quejas sintéticas para investigar administración de fincas y comunidades."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/mi-urba-corpus",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/mi-urba-corpus",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "mi-urba-corpus",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software"
+  ],
+  "license": "MIT License",
+  "repositoryUpdatedAt": "2026-11-26",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/mi-urba-corpus/tree/main/README.md"
+}

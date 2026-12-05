@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "solidity-abi-ontology",
+  "slug": "solidity-abi-ontology",
+  "title": {
+    "en": "Solidity-ABI-ontology",
+    "es": "Solidity-ABI-ontology"
+  },
+  "description": {
+    "en": "A semantic vocabulary associated with Solidity ABI.",
+    "es": "Un vocabulario semántico asociado a Solidity ABI."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/Solidity-ABI-ontology",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/Solidity-ABI-ontology",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "Solidity-ABI-ontology",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 2,
+  "repositoryReleases": 0,
+  "keywords": [
+    "ontology"
+  ],
+  "license": "MIT License",
+  "repositoryUpdatedAt": "2025-12-03",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/Solidity-ABI-ontology/tree/main/README.md"
+}

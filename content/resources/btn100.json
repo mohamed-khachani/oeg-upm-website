@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "btn100",
+  "slug": "btn100",
+  "title": {
+    "en": "btn100",
+    "es": "btn100"
+  },
+  "description": {
+    "en": "Geographic data resources associated with Spain’s BTN100 base map.",
+    "es": "Recursos de datos geográficos asociados a la base cartográfica BTN100 de España."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/btn100",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/btn100",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "btn100",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2018-04-06",
+  "repositoryStatus": null
+}

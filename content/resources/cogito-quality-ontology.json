@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "cogito-quality-ontology",
+  "slug": "cogito-quality-ontology",
+  "title": {
+    "en": "cogito-quality-ontology",
+    "es": "cogito-quality-ontology"
+  },
+  "description": {
+    "en": "A COGITO semantic vocabulary describing quality.",
+    "es": "Un vocabulario semántico de COGITO para describir calidad."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/cogito-quality-ontology",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/cogito-quality-ontology",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "cogito-quality-ontology",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "ontology"
+  ],
+  "repositoryUpdatedAt": "2021-12-17",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/cogito-quality-ontology/tree/main/README.md"
+}

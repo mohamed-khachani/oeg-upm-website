@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "easytv-semantic-annotator",
+  "slug": "easytv-semantic-annotator",
+  "title": {
+    "en": "easytv-semantic-annotator",
+    "es": "easytv-semantic-annotator"
+  },
+  "description": {
+    "en": "Semantic annotation components for sign-language knowledge in EASYTV.",
+    "es": "Componentes de anotación semántica del conocimiento de lengua de signos en EASYTV."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/easytv-semantic-annotator",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/easytv-semantic-annotator",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "easytv-semantic-annotator",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "java",
+    "perl",
+    "shell",
+    "batchfile"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "java",
+    "perl",
+    "shell",
+    "batchfile"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2022-01-05",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/easytv-semantic-annotator/tree/main/README.md"
+}

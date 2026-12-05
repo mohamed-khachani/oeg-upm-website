@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "auroral-celltower-ontology",
+  "slug": "auroral-celltower-ontology",
+  "title": {
+    "en": "auroral-cellTower-ontology",
+    "es": "auroral-cellTower-ontology"
+  },
+  "description": {
+    "en": "A AURORAL semantic vocabulary describing cell towers.",
+    "es": "Un vocabulario semántico de AURORAL para describir torres de telecomunicaciones."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/auroral-cellTower-ontology",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/auroral-cellTower-ontology",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "auroral-cellTower-ontology",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 1,
+  "keywords": [
+    "ontology"
+  ],
+  "repositoryUpdatedAt": "2023-03-02",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/auroral-cellTower-ontology/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/auroral-cellTower-ontology/releases"
+}

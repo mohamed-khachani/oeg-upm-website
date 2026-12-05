@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "vocab-linkeddata-es",
+  "slug": "vocab-linkeddata-es",
+  "title": {
+    "en": "vocab.linkeddata.es",
+    "es": "vocab.linkeddata.es"
+  },
+  "description": {
+    "en": "Tools and content for publishing a catalogue of semantic vocabularies.",
+    "es": "Herramientas y contenidos para publicar un catálogo de vocabularios semánticos."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/vocab.linkeddata.es",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/vocab.linkeddata.es",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "vocab.linkeddata.es",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html",
+    "java",
+    "javascript",
+    "css"
+  ],
+  "repositoryStars": 5,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "html",
+    "java",
+    "javascript",
+    "css"
+  ],
+  "repositoryUpdatedAt": "2025-03-26",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/vocab.linkeddata.es/tree/master/README.md"
+}

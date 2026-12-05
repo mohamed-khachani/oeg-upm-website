@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "hola-si-protocol",
+  "slug": "hola-si-protocol",
+  "title": {
+    "en": "hola-si-protocol",
+    "es": "hola-si-protocol"
+  },
+  "description": {
+    "en": "Resources for the HOLA semantic interoperability protocol.",
+    "es": "Recursos del protocolo HOLA de interoperabilidad semántica."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/hola-si-protocol",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/hola-si-protocol",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "hola-si-protocol",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "java",
+    "python"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "java",
+    "python"
+  ],
+  "repositoryUpdatedAt": "2022-09-23",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/hola-si-protocol/tree/main/README.md"
+}

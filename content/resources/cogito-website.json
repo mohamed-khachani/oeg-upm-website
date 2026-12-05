@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "cogito-website",
+  "slug": "cogito-website",
+  "title": {
+    "en": "cogito-website",
+    "es": "cogito-website"
+  },
+  "description": {
+    "en": "Website development materials associated with COGITO.",
+    "es": "Materiales de desarrollo web asociados a COGITO."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/cogito-website",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/cogito-website",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "cogito-website",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html",
+    "javascript",
+    "jupyter notebook",
+    "css"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "html",
+    "javascript",
+    "jupyter notebook",
+    "css"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2024-05-16",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/cogito-website/tree/main/README.md"
+}

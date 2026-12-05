@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bimerr-renovation-process",
+  "slug": "bimerr-renovation-process",
+  "title": {
+    "en": "bimerr-renovation-process",
+    "es": "bimerr-renovation-process"
+  },
+  "description": {
+    "en": "A BIMERR semantic vocabulary describing renovation processes.",
+    "es": "Un vocabulario semántico de BIMERR para describir procesos de renovación."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/bimerr-renovation-process",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/bimerr-renovation-process",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "bimerr-renovation-process",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "ontology"
+  ],
+  "repositoryUpdatedAt": "2023-08-04",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/bimerr-renovation-process/tree/main/README.md"
+}

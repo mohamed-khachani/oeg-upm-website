@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "terminology-extractor-incibe",
+  "slug": "terminology-extractor-incibe",
+  "title": {
+    "en": "terminology-extractor-incibe",
+    "es": "terminology-extractor-incibe"
+  },
+  "description": {
+    "en": "Cybersecurity terminology extraction based on JATE.",
+    "es": "Extracción de terminología de ciberseguridad basada en JATE."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/terminology-extractor-incibe",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/terminology-extractor-incibe",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "terminology-extractor-incibe",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html",
+    "javascript",
+    "css",
+    "xslt",
+    "shell",
+    "batchfile",
+    "java",
+    "python",
+    "ampl"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "html",
+    "javascript",
+    "css",
+    "xslt",
+    "shell",
+    "batchfile",
+    "java",
+    "python",
+    "ampl"
+  ],
+  "repositoryUpdatedAt": "2023-07-17",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/terminology-extractor-incibe/tree/master/README.md"
+}

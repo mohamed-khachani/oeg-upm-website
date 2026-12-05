@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "vkg-tutorial-eswc2019",
+  "slug": "vkg-tutorial-eswc2019",
+  "title": {
+    "en": "vkg-tutorial-eswc2019",
+    "es": "vkg-tutorial-eswc2019"
+  },
+  "description": {
+    "en": "Hands-on materials for the ESWC 2019 virtual knowledge-graphs tutorial.",
+    "es": "Materiales prácticos del tutorial de grafos de conocimiento virtuales de ESWC 2019."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/vkg-tutorial-eswc2019",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/vkg-tutorial-eswc2019",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "vkg-tutorial-eswc2019",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "shell"
+  ],
+  "repositoryStars": 5,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "shell"
+  ],
+  "license": "MIT License",
+  "repositoryUpdatedAt": "2020-06-12",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/vkg-tutorial-eswc2019/tree/master/README.md"
+}

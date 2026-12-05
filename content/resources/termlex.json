@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "termlex",
+  "slug": "termlex",
+  "title": {
+    "en": "termlex",
+    "es": "termlex"
+  },
+  "description": {
+    "en": "Resources supporting the Termlex extension of the OntoLex-lemon model.",
+    "es": "Recursos de apoyo a la extensión Termlex del modelo OntoLex-lemon."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/termlex",
+  "photo": "/media/software-catalog/termlex.png",
+  "repositoryUrl": "https://github.com/oeg-upm/termlex",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "termlex",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software"
+  ],
+  "repositoryUpdatedAt": "2022-01-13",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/termlex/tree/main/README.md"
+}

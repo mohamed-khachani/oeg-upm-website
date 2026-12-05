@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "software-catalog",
+  "slug": "software-catalog",
+  "title": {
+    "en": "software_catalog",
+    "es": "software_catalog"
+  },
+  "description": {
+    "en": "The official catalogue of software repositories associated with OEG.",
+    "es": "El catálogo oficial de repositorios de software asociados a OEG."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/software_catalog",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/software_catalog",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "software_catalog",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html",
+    "javascript",
+    "css",
+    "shell"
+  ],
+  "repositoryStars": 2,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "html",
+    "javascript",
+    "css",
+    "shell"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2022-04-12",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/software_catalog/tree/main/README.md"
+}

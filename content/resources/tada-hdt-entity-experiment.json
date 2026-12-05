@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "tada-hdt-entity-experiment",
+  "slug": "tada-hdt-entity-experiment",
+  "title": {
+    "en": "tada-hdt-entity-experiment",
+    "es": "tada-hdt-entity-experiment"
+  },
+  "description": {
+    "en": "Experimental workflows using the TADA HDT entity library.",
+    "es": "Procesos experimentales con la biblioteca TADA de entidades HDT."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/tada-hdt-entity-experiment",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/tada-hdt-entity-experiment",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "tada-hdt-entity-experiment",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "c++",
+    "python",
+    "makefile",
+    "shell",
+    "dockerfile"
+  ],
+  "repositoryStars": 2,
+  "repositoryReleases": 3,
+  "keywords": [
+    "software",
+    "c++",
+    "python",
+    "makefile",
+    "shell",
+    "dockerfile"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2021-08-26",
+  "repositoryStatus": null,
+  "version": "v1.2.0",
+  "documentationUrl": "https://github.com/oeg-upm/tada-hdt-entity-experiment/tree/master/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/tada-hdt-entity-experiment/releases"
+}

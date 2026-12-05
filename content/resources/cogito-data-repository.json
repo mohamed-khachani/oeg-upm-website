@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "cogito-data-repository",
+  "slug": "cogito-data-repository",
+  "title": {
+    "en": "cogito_data_repository",
+    "es": "cogito_data_repository"
+  },
+  "description": {
+    "en": "Demonstration datasets and supporting resources for COGITO.",
+    "es": "Conjuntos de datos de demostración y recursos de apoyo de COGITO."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/cogito_data_repository",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/cogito_data_repository",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "cogito_data_repository",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "jupyter notebook",
+    "freemarker"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "jupyter notebook",
+    "freemarker"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2023-09-22",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/cogito_data_repository/tree/main/README.md"
+}

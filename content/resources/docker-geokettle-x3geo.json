@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "docker-geokettle-x3geo",
+  "slug": "docker-geokettle-x3geo",
+  "title": {
+    "en": "docker-geokettle-x3geo",
+    "es": "docker-geokettle-x3geo"
+  },
+  "description": {
+    "en": "A container environment for GeoKettle and the TripleGeoKettle extension.",
+    "es": "Un entorno en contenedor para GeoKettle y la extensión TripleGeoKettle."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/docker-geokettle-x3geo",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/docker-geokettle-x3geo",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "docker-geokettle-x3geo",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software"
+  ],
+  "repositoryUpdatedAt": "2018-01-15",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/docker-geokettle-x3geo/tree/master/README.md"
+}

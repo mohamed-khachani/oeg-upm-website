@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "morph-kgc",
+  "slug": "morph-kgc",
+  "title": {
+    "en": "morph-kgc",
+    "es": "morph-kgc"
+  },
+  "description": {
+    "en": "Construction of RDF knowledge graphs from heterogeneous sources using RML mappings.",
+    "es": "Construcción de grafos de conocimiento RDF desde fuentes heterogéneas mediante mapeos RML."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/morph-kgc/morph-kgc",
+  "photo": null,
+  "repositoryUrl": "https://github.com/morph-kgc/morph-kgc",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "morph-kgc",
+  "repositoryOwner": "morph-kgc",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 307,
+  "repositoryReleases": 37,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2026-12-02",
+  "repositoryStatus": null,
+  "version": "2.10.0",
+  "documentationUrl": "https://morph-kgc.readthedocs.io/",
+  "downloadUrl": "https://github.com/morph-kgc/morph-kgc/releases"
+}

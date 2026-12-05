@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "ainn-request",
+  "slug": "ainn-request",
+  "title": {
+    "en": "ainn-request",
+    "es": "ainn-request"
+  },
+  "description": {
+    "en": "Request-and-response components for mappings in AI.nnotation.",
+    "es": "Componentes de solicitudes y respuestas para mapeos en AI.nnotation."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "data-integration"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/ainn-request",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/ainn-request",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "ainn-request",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 2,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2019-08-22",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/ainn-request/tree/master/README.md"
+}

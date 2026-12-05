@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "tada-qq",
+  "slug": "tada-qq",
+  "title": {
+    "en": "tada-qq",
+    "es": "tada-qq"
+  },
+  "description": {
+    "en": "Statistical annotation of numerical table columns using their distributions.",
+    "es": "Anotación estadística de columnas numéricas mediante sus distribuciones."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/tada-qq",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/tada-qq",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "tada-qq",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "shell"
+  ],
+  "repositoryStars": 2,
+  "repositoryReleases": 8,
+  "keywords": [
+    "software",
+    "python",
+    "shell"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2023-01-16",
+  "repositoryStatus": null,
+  "version": "v2.3.1",
+  "documentationUrl": "https://github.com/oeg-upm/tada-qq/tree/master/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/tada-qq/releases"
+}

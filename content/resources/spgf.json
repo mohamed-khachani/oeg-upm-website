@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "spgf",
+  "slug": "spgf",
+  "title": {
+    "en": "spgf",
+    "es": "spgf"
+  },
+  "description": {
+    "en": "Development resources for SPGF in OEG’s public software catalogue.",
+    "es": "Recursos de desarrollo de SPGF en el catálogo público de software OEG."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/spgf",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/spgf",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "spgf",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2026-02-13",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/spgf/tree/main/README.md"
+}

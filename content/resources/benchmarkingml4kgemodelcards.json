@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "benchmarkingml4kgemodelcards",
+  "slug": "benchmarkingml4kgemodelcards",
+  "title": {
+    "en": "BenchmarkingML4KGEmodelcards",
+    "es": "BenchmarkingML4KGEmodelcards"
+  },
+  "description": {
+    "en": "Benchmark materials for machine-learning knowledge-graph embedding model cards.",
+    "es": "Materiales de evaluación para fichas de modelos de embeddings de grafos de conocimiento."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/BenchmarkingML4KGEmodelcards",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/BenchmarkingML4KGEmodelcards",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "BenchmarkingML4KGEmodelcards",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2026-06-01",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/BenchmarkingML4KGEmodelcards/tree/main/README.md"
+}

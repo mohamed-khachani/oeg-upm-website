@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "auroral-cow-ontology",
+  "slug": "auroral-cow-ontology",
+  "title": {
+    "en": "auroral-cow-ontology",
+    "es": "auroral-cow-ontology"
+  },
+  "description": {
+    "en": "A AURORAL semantic vocabulary describing livestock.",
+    "es": "Un vocabulario semántico de AURORAL para describir ganadería."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/auroral-cow-ontology",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/auroral-cow-ontology",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "auroral-cow-ontology",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 1,
+  "keywords": [
+    "ontology",
+    "html"
+  ],
+  "repositoryUpdatedAt": "2025-01-29",
+  "repositoryStatus": null,
+  "version": "v1.0",
+  "documentationUrl": "https://github.com/oeg-upm/auroral-cow-ontology/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/auroral-cow-ontology/releases"
+}

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "easytv-annotator-webservice",
+  "slug": "easytv-annotator-webservice",
+  "title": {
+    "en": "easytv-annotator-webservice",
+    "es": "easytv-annotator-webservice"
+  },
+  "description": {
+    "en": "Web-service components for annotation workflows in EASYTV.",
+    "es": "Componentes de servicio web para procesos de anotación en EASYTV."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/easytv-annotator-webservice",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/easytv-annotator-webservice",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "easytv-annotator-webservice",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "java"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "java"
+  ],
+  "repositoryUpdatedAt": "2020-09-10",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/easytv-annotator-webservice/tree/master/README.md"
+}

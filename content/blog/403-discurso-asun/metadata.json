@@ -18,11 +18,12 @@
   "category": "news",
   "status": "published",
   "publishedAt": null,
-  "sourceDate": null,
+  "sourceDate": "Date printed in the original speech; publication day is not stated.",
   "authorIds": [],
   "mentionedPersonIds": [
     "ocorcho",
     "jbajo"
   ],
-  "photo": null
+  "photo": null,
+  "eventDate": "2016-09-14"
 }

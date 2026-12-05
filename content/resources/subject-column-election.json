@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "subject-column-election",
+  "slug": "subject-column-election",
+  "title": {
+    "en": "subject_column_election",
+    "es": "subject_column_election"
+  },
+  "description": {
+    "en": "Selection of likely subject columns from multiple table-analysis suggestions.",
+    "es": "Selección de columnas sujeto probables a partir de sugerencias de análisis de tablas."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/subject_column_election",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/subject_column_election",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "subject_column_election",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "shell",
+    "dockerfile"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python",
+    "shell",
+    "dockerfile"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2019-10-02",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/subject_column_election/tree/master/README.md"
+}

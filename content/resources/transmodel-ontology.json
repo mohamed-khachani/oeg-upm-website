@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "transmodel-ontology",
+  "slug": "transmodel-ontology",
+  "title": {
+    "en": "transmodel-ontology",
+    "es": "transmodel-ontology"
+  },
+  "description": {
+    "en": "An ontology representation of Transmodel supporting the NeTEx transport model.",
+    "es": "Una representación ontológica de Transmodel para dar soporte al modelo de transporte NeTEx."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/transmodel-ontology",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/transmodel-ontology",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "transmodel-ontology",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html"
+  ],
+  "repositoryStars": 13,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "html"
+  ],
+  "repositoryUpdatedAt": "2026-06-11",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/transmodel-ontology/tree/master/README.md"
+}

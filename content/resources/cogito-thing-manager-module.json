@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "cogito-thing-manager-module",
+  "slug": "cogito-thing-manager-module",
+  "title": {
+    "en": "cogito_thing_manager_module",
+    "es": "cogito_thing_manager_module"
+  },
+  "description": {
+    "en": "A Thing Manager module for the COGITO software platform.",
+    "es": "Un módulo Thing Manager de la plataforma de software COGITO."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/cogito_thing_manager_module",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/cogito_thing_manager_module",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "cogito_thing_manager_module",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "jupyter notebook",
+    "dockerfile",
+    "shell"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python",
+    "jupyter notebook",
+    "dockerfile",
+    "shell"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2022-06-29",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/cogito_thing_manager_module/tree/main/README.md"
+}

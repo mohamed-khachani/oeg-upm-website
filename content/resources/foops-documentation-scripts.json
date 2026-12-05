@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "foops-documentation-scripts",
+  "slug": "foops-documentation-scripts",
+  "title": {
+    "en": "foops_documentation_scripts",
+    "es": "foops_documentation_scripts"
+  },
+  "description": {
+    "en": "Scripts for generating JSON-LD and HTML catalogues for FOOPS!.",
+    "es": "Scripts para generar catálogos JSON-LD y HTML de FOOPS!."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/foops_documentation_scripts",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/foops_documentation_scripts",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "foops_documentation_scripts",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html",
+    "python"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "html",
+    "python"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2025-05-01",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/foops_documentation_scripts/tree/main/README.md"
+}

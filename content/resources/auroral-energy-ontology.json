@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "auroral-energy-ontology",
+  "slug": "auroral-energy-ontology",
+  "title": {
+    "en": "auroral-energy-ontology",
+    "es": "auroral-energy-ontology"
+  },
+  "description": {
+    "en": "A AURORAL semantic vocabulary describing energy.",
+    "es": "Un vocabulario semántico de AURORAL para describir energía."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/auroral-energy-ontology",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/auroral-energy-ontology",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "auroral-energy-ontology",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 1,
+  "keywords": [
+    "ontology"
+  ],
+  "repositoryUpdatedAt": "2022-11-24",
+  "repositoryStatus": null,
+  "version": "v1.0",
+  "documentationUrl": "https://github.com/oeg-upm/auroral-energy-ontology/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/auroral-energy-ontology/releases"
+}

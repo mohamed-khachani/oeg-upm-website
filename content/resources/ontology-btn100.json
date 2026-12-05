@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "ontology-btn100",
+  "slug": "ontology-btn100",
+  "title": {
+    "en": "ontology-BTN100",
+    "es": "ontology-BTN100"
+  },
+  "description": {
+    "en": "Ontology-development materials for the BTN100 geographic dataset.",
+    "es": "Materiales de desarrollo ontológico del conjunto de datos geográficos BTN100."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/ontology-BTN100",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/ontology-BTN100",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "ontology-BTN100",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html",
+    "css"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "ontology",
+    "html",
+    "css"
+  ],
+  "repositoryUpdatedAt": "2020-05-28",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/ontology-BTN100/tree/master/README.md"
+}

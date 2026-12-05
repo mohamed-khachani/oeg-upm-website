@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "docker-freeling4",
+  "slug": "docker-freeling4",
+  "title": {
+    "en": "docker-freeling4",
+    "es": "docker-freeling4"
+  },
+  "description": {
+    "en": "A containerised environment for the FreeLing 4 language-processing tools.",
+    "es": "Un entorno en contenedor para las herramientas de procesamiento lingüístico FreeLing 4."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/docker-freeling4",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/docker-freeling4",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "docker-freeling4",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "dockerfile"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "dockerfile"
+  ],
+  "license": "MIT License",
+  "repositoryUpdatedAt": "2021-10-26",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/docker-freeling4/tree/main/README.md"
+}

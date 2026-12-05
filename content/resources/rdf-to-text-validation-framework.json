@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "rdf-to-text-validation-framework",
+  "slug": "rdf-to-text-validation-framework",
+  "title": {
+    "en": "RDF-to-text-Validation-Framework",
+    "es": "RDF-to-text-Validation-Framework"
+  },
+  "description": {
+    "en": "Notebooks and research resources for evaluating RDF-to-text workflows.",
+    "es": "Cuadernos y recursos de investigación para evaluar procesos de generación de texto desde RDF."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/RDF-to-text-Validation-Framework",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/RDF-to-text-Validation-Framework",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "RDF-to-text-Validation-Framework",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "jupyter notebook",
+    "python"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 1,
+  "keywords": [
+    "software",
+    "jupyter notebook",
+    "python"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2026-10-07",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/RDF-to-text-Validation-Framework/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/RDF-to-text-Validation-Framework/releases"
+}

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "s4watr",
+  "slug": "s4watr",
+  "title": {
+    "en": "S4WATR",
+    "es": "S4WATR"
+  },
+  "description": {
+    "en": "A semantic model for the representation of water-related knowledge.",
+    "es": "Un modelo semántico para representar conocimiento relacionado con el agua."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/S4WATR",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/S4WATR",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "S4WATR",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "ontology",
+    "html"
+  ],
+  "repositoryUpdatedAt": "2019-11-29",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/S4WATR/tree/master/README.md"
+}

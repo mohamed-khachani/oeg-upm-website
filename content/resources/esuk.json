@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "esuk",
+  "slug": "esuk",
+  "title": {
+    "en": "esuk",
+    "es": "esuk"
+  },
+  "description": {
+    "en": "Research on enriching text summaries with knowledge graphs.",
+    "es": "Investigación sobre el enriquecimiento de resúmenes textuales mediante grafos de conocimiento."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/esuk",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/esuk",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "esuk",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "shell"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python",
+    "shell"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2023-07-27",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/esuk/tree/main/README.md"
+}

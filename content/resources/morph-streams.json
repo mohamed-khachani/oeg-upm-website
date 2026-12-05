@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "morph-streams",
+  "slug": "morph-streams",
+  "title": {
+    "en": "morph-streams",
+    "es": "morph-streams"
+  },
+  "description": {
+    "en": "SPARQL-based query processing over sensor streams.",
+    "es": "Procesamiento de consultas SPARQL sobre flujos de sensores."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "data-integration"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/morph-streams",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/morph-streams",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "morph-streams",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "java",
+    "scala"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "java",
+    "scala"
+  ],
+  "repositoryUpdatedAt": "2021-09-13",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/morph-streams/tree/master/README.md"
+}

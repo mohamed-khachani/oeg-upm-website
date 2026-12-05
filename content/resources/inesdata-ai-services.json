@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "inesdata-ai-services",
+  "slug": "inesdata-ai-services",
+  "title": {
+    "en": "inesdata-ai-services",
+    "es": "inesdata-ai-services"
+  },
+  "description": {
+    "en": "Deployment templates and administration materials for Kubeflow in INESData.",
+    "es": "Plantillas de despliegue y materiales de administración de Kubeflow en INESData."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/inesdata-ai-services",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/inesdata-ai-services",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "inesdata-ai-services",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "shell"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python",
+    "shell"
+  ],
+  "repositoryUpdatedAt": "2025-06-04",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/inesdata-ai-services/tree/develop/README.md"
+}

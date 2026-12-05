@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "helio-framework",
+  "slug": "helio-framework",
+  "title": {
+    "en": "helio-framework",
+    "es": "helio-framework"
+  },
+  "description": {
+    "en": "Framework components supporting Helio’s semantic data integration toolchain.",
+    "es": "Componentes de framework para la cadena de herramientas de integración semántica Helio."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "data-integration"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/helio-framework",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/helio-framework",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "helio-framework",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "java",
+    "shell"
+  ],
+  "repositoryStars": 3,
+  "repositoryReleases": 2,
+  "keywords": [
+    "software",
+    "java",
+    "shell"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2021-10-22",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/helio-framework/tree/master/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/helio-framework/releases"
+}

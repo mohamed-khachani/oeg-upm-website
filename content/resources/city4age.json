@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "city4age",
+  "slug": "city4age",
+  "title": {
+    "en": "city4age",
+    "es": "city4age"
+  },
+  "description": {
+    "en": "Project outputs and supporting materials associated with City4Age.",
+    "es": "Resultados y materiales de apoyo asociados al proyecto City4Age."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/city4age",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/city4age",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "city4age",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2018-03-01",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/city4age/tree/master/README.md"
+}

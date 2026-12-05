@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "mappingpedia-engine",
+  "slug": "mappingpedia-engine",
+  "title": {
+    "en": "mappingpedia-engine",
+    "es": "mappingpedia-engine"
+  },
+  "description": {
+    "en": "A MappingPedia component for engine services.",
+    "es": "Un componente de MappingPedia para servicios del motor."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "data-integration"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/mappingpedia-engine",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/mappingpedia-engine",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "mappingpedia-engine",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "scala",
+    "java",
+    "html",
+    "shell",
+    "batchfile"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 4,
+  "keywords": [
+    "software",
+    "scala",
+    "java",
+    "html",
+    "shell",
+    "batchfile"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2018-10-22",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/mappingpedia-engine/tree/master/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/mappingpedia-engine/releases"
+}

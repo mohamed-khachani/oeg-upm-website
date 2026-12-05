@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "modelos-ia",
+  "slug": "modelos-ia",
+  "title": {
+    "en": "modelos-ia",
+    "es": "modelos-ia"
+  },
+  "description": {
+    "en": "A web environment for managing customised artificial-intelligence models.",
+    "es": "Un entorno web para gestionar modelos personalizados de inteligencia artificial."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/lincedu/modelos-ia",
+  "photo": null,
+  "repositoryUrl": "https://github.com/lincedu/modelos-ia",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "modelos-ia",
+  "repositoryOwner": "lincedu",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2026-05-22",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/lincedu/modelos-ia/tree/main/README.md"
+}

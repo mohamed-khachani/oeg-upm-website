@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "tada-map-score",
+  "slug": "tada-map-score",
+  "title": {
+    "en": "tada-map-score",
+    "es": "tada-map-score"
+  },
+  "description": {
+    "en": "Semantic type scoring for table columns against a knowledge graph.",
+    "es": "Puntuación de tipos semánticos de columnas de tablas frente a un grafo de conocimiento."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/tada-map-score",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/tada-map-score",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "tada-map-score",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "html",
+    "shell",
+    "dockerfile"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python",
+    "html",
+    "shell",
+    "dockerfile"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2019-10-10",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/tada-map-score/tree/master/README.md"
+}

@@ -28,3 +28,13 @@ Los créditos y enlaces de licencia de las fotografías Creative Commons deben c
 Se conserva la atribución OEG · Universidad Politécnica de Madrid. La copia oficial incluye una mención a Creative Commons sin especificar la variante: no se presume una licencia externa distinta de la autorización para reutilizar el material oficial aportado en este proyecto. La confirmación institucional de derechos y retratos debe mantenerse en el proceso de publicación oficial.
 
 Las dos imágenes originales `asun-1.jpg` y `asun-2.jpg` del discurso de 2015 son de solo 93×166 píxeles; se descartaron para portadas grandes. No se amplían para simular una calidad que no tienen.
+
+## Correspondencia específica de las líneas de investigación
+
+La configuración de investigación utiliza imágenes relacionadas directamente con cada tema. La ingeniería ontológica muestra un modelo real de conceptos y relaciones de OEG, Web Semántica muestra un grafo de relaciones entre metadatos, Lenguaje y Conocimiento utiliza la fotografía de libros, Ciencia Abierta utiliza la observación terrestre de NASA e Integración de Datos e IoT muestra un sensor conectado real. Las imágenes temáticas externas no se presentan como instalaciones o resultados de OEG.
+
+| Archivo adicional | Autor y fuente | Licencia y tratamiento |
+|---|---|---|
+| `iot-sensor.webp` | User_Pascal, [Unsplash](https://unsplash.com/photos/a-white-sensor-sits-in-front-of-foliage-3meWgHfd3Dk). Sensor de movimiento conectado Philips Hue. | [Unsplash License](https://unsplash.com/license), foto gratuita. Reducida a 1600 px y convertida a WebP. |
+| `network-relationships.webp` | Martin Grandjean, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Social_Network_Analysis_Visualization.png). Grafo de metadatos de archivos de la Sociedad de Naciones. | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Conversión a WebP sin cambiar el contenido; la imagen derivada mantiene la misma licencia. |
+| `ontology-model.webp` | OEG, [Human Resources Management Ontology](https://oeg.fi.upm.es/index.php/en/ontologies/99-hrmontology/). Original `images/stories/hrm-ontology.png` de la copia oficial facilitada. | Material oficial aportado para el rediseño. Convertido a WebP, sin ampliación. Debe conservarse la atribución OEG. Es un diagrama científico y se recomienda mostrarlo completo, con `object-fit: contain`, especialmente en la página de detalle. |

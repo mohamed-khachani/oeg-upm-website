@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "agora-gw",
+  "slug": "agora-gw",
+  "title": {
+    "en": "agora-gw",
+    "es": "agora-gw"
+  },
+  "description": {
+    "en": "Gateway-related implementation resources for AGORA.",
+    "es": "Recursos de implementación asociados al gateway de AGORA."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/agora-gw",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/agora-gw",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "agora-gw",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2018-01-24",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/agora-gw/tree/master/README.md"
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "confs-info",
+  "slug": "confs-info",
+  "title": {
+    "en": "confs-info",
+    "es": "confs-info"
+  },
+  "description": {
+    "en": "Submission dates for conferences and special issues related to the Semantic Web.",
+    "es": "Fechas de envío de conferencias y números especiales relacionados con la Web Semántica."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/confs-info",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/confs-info",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "confs-info",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "javascript",
+    "css",
+    "html",
+    "python"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "javascript",
+    "css",
+    "html",
+    "python"
+  ],
+  "repositoryUpdatedAt": "2022-09-12",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/confs-info/tree/master/README.md"
+}

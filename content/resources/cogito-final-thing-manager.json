@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "cogito-final-thing-manager",
+  "slug": "cogito-final-thing-manager",
+  "title": {
+    "en": "cogito_final_thing_manager",
+    "es": "cogito_final_thing_manager"
+  },
+  "description": {
+    "en": "A modular device and resource manager developed for COGITO.",
+    "es": "Un gestor modular de dispositivos y recursos desarrollado para COGITO."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/cogito_final_thing_manager",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/cogito_final_thing_manager",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "cogito_final_thing_manager",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "freemarker",
+    "python",
+    "shell",
+    "dockerfile"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "freemarker",
+    "python",
+    "shell",
+    "dockerfile"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2023-04-25",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/cogito_final_thing_manager/tree/main/README.md"
+}

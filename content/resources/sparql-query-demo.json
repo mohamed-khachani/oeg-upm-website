@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "sparql-query-demo",
+  "slug": "sparql-query-demo",
+  "title": {
+    "en": "sparql-query-demo",
+    "es": "sparql-query-demo"
+  },
+  "description": {
+    "en": "A lightweight demonstration interface for queries against a selected SPARQL endpoint.",
+    "es": "Una interfaz de demostración para consultar un endpoint SPARQL seleccionado."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "semantic-web"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/sparql-query-demo",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/sparql-query-demo",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "sparql-query-demo",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "dockerfile"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 2,
+  "keywords": [
+    "software",
+    "python",
+    "dockerfile"
+  ],
+  "license": "MIT License",
+  "repositoryUpdatedAt": "2024-05-13",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/sparql-query-demo/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/sparql-query-demo/releases"
+}

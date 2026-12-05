@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "bimerr-occupant-behavior",
+  "slug": "bimerr-occupant-behavior",
+  "title": {
+    "en": "bimerr-occupant-behavior",
+    "es": "bimerr-occupant-behavior"
+  },
+  "description": {
+    "en": "A BIMERR semantic vocabulary describing occupant behaviour.",
+    "es": "Un vocabulario semántico de BIMERR para describir comportamiento de ocupantes."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/bimerr-occupant-behavior",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/bimerr-occupant-behavior",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "bimerr-occupant-behavior",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 2,
+  "keywords": [
+    "ontology"
+  ],
+  "repositoryUpdatedAt": "2021-10-22",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/bimerr-occupant-behavior/tree/master/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/bimerr-occupant-behavior/releases"
+}

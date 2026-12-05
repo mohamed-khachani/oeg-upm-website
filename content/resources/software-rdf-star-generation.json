@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "software-rdf-star-generation",
+  "slug": "software-rdf-star-generation",
+  "title": {
+    "en": "rdf-star-generation",
+    "es": "rdf-star-generation"
+  },
+  "description": {
+    "en": "Research examples for generating RDF-star from heterogeneous sources.",
+    "es": "Ejemplos de investigación para generar RDF-star desde fuentes heterogéneas."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "data-integration"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/rdf-star-generation",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/rdf-star-generation",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "rdf-star-generation",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 2,
+  "repositoryReleases": 1,
+  "keywords": [
+    "software"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2022-08-01",
+  "repositoryStatus": null,
+  "version": "v1.0",
+  "documentationUrl": "https://github.com/oeg-upm/rdf-star-generation/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/rdf-star-generation/releases"
+}

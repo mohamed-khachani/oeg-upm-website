@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "cogito-kgg",
+  "slug": "cogito-kgg",
+  "title": {
+    "en": "cogito-kgg",
+    "es": "cogito-kgg"
+  },
+  "description": {
+    "en": "Knowledge-graph generation for the COGITO project.",
+    "es": "Generación de grafos de conocimiento para el proyecto COGITO."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/cogito-kgg",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/cogito-kgg",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "cogito-kgg",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "dockerfile"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python",
+    "dockerfile"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2021-12-10",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/cogito-kgg/tree/main/README.md"
+}

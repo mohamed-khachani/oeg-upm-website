@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "rag-qa-generator",
+  "slug": "rag-qa-generator",
+  "title": {
+    "en": "rag-qa-generator",
+    "es": "rag-qa-generator"
+  },
+  "description": {
+    "en": "Research code associated with question-answer generation and retrieval-augmented generation.",
+    "es": "Código de investigación asociado a la generación de preguntas y respuestas con recuperación aumentada."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/rag-qa-generator",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/rag-qa-generator",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "rag-qa-generator",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2025-06-04",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/rag-qa-generator/tree/main/README.md"
+}

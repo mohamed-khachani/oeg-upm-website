@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "hcommonk-anonymizer",
+  "slug": "hcommonk-anonymizer",
+  "title": {
+    "en": "hcommonk-anonymizer",
+    "es": "hcommonk-anonymizer"
+  },
+  "description": {
+    "en": "Anonymisation-related code associated with HcommonK.",
+    "es": "Código relacionado con anonimización en HcommonK."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/hcommonk-anonymizer",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/hcommonk-anonymizer",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "hcommonk-anonymizer",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "jupyter notebook",
+    "python"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "jupyter notebook",
+    "python"
+  ],
+  "repositoryUpdatedAt": "2022-06-24",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/hcommonk-anonymizer/tree/main/README.md"
+}

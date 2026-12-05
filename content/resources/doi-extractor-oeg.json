@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "doi-extractor-oeg",
+  "slug": "doi-extractor-oeg",
+  "title": {
+    "en": "DOI-Extractor-OEG",
+    "es": "DOI-Extractor-OEG"
+  },
+  "description": {
+    "en": "Tools for collecting publication names and DOI identifiers from OEG bibliographic sources.",
+    "es": "Herramientas para recopilar títulos e identificadores DOI desde fuentes bibliográficas de OEG."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/DOI-Extractor-OEG",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/DOI-Extractor-OEG",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "DOI-Extractor-OEG",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "license": "MIT License",
+  "repositoryUpdatedAt": "2025-02-07",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/DOI-Extractor-OEG/tree/main/README.md"
+}

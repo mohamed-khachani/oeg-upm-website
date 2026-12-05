@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "drugs4covid19-vocab",
+  "slug": "drugs4covid19-vocab",
+  "title": {
+    "en": "drugs4covid19-vocab",
+    "es": "drugs4covid19-vocab"
+  },
+  "description": {
+    "en": "Vocabulary definitions supporting the Drugs4Covid knowledge ecosystem.",
+    "es": "Definiciones de vocabulario de apoyo al ecosistema de conocimiento Drugs4Covid."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/drugs4covid19-vocab",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/drugs4covid19-vocab",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "drugs4covid19-vocab",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "ontology",
+    "html"
+  ],
+  "repositoryUpdatedAt": "2020-07-16",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/drugs4covid19-vocab/tree/master/README.md"
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hydrontology",
+  "slug": "hydrontology",
+  "title": {
+    "en": "hydrontology",
+    "es": "hydrontology"
+  },
+  "description": {
+    "en": "Development resources for the Hydrontology semantic model.",
+    "es": "Recursos de desarrollo del modelo semántico Hydrontology."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/hydrontology",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/hydrontology",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "hydrontology",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "ontology"
+  ],
+  "repositoryUpdatedAt": "2017-12-01",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/hydrontology/tree/master/README.md"
+}

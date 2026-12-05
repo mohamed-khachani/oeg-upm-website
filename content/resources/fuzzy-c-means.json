@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "fuzzy-c-means",
+  "slug": "fuzzy-c-means",
+  "title": {
+    "en": "fuzzy-c-means",
+    "es": "fuzzy-c-means"
+  },
+  "description": {
+    "en": "An implementation of fuzzy c-means clustering.",
+    "es": "Una implementación del algoritmo de agrupamiento fuzzy c-means."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/fuzzy-c-means",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/fuzzy-c-means",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "fuzzy-c-means",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "shell"
+  ],
+  "repositoryStars": 44,
+  "repositoryReleases": 2,
+  "keywords": [
+    "software",
+    "python",
+    "shell"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2026-11-30",
+  "repositoryStatus": null,
+  "version": "v1.0.3",
+  "documentationUrl": "https://github.com/oeg-upm/fuzzy-c-means/tree/master/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/fuzzy-c-means/releases"
+}

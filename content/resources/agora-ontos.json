@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "agora-ontos",
+  "slug": "agora-ontos",
+  "title": {
+    "en": "agora-ontos",
+    "es": "agora-ontos"
+  },
+  "description": {
+    "en": "Ontologies prepared for indexing within the AGORA ecosystem.",
+    "es": "Ontologías preparadas para su indexación en el ecosistema AGORA."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/agora-ontos",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/agora-ontos",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "agora-ontos",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "ontology"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2026-10-31",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/agora-ontos/tree/main/README.md"
+}

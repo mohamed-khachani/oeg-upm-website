@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bimerr-annotation-objects",
+  "slug": "bimerr-annotation-objects",
+  "title": {
+    "en": "bimerr-annotation-objects",
+    "es": "bimerr-annotation-objects"
+  },
+  "description": {
+    "en": "A BIMERR semantic vocabulary describing annotated information objects.",
+    "es": "Un vocabulario semántico de BIMERR para describir objetos de información anotados."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/bimerr-annotation-objects",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/bimerr-annotation-objects",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "bimerr-annotation-objects",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "ontology"
+  ],
+  "repositoryUpdatedAt": "2021-10-22",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/bimerr-annotation-objects/tree/master/README.md"
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "website-geo",
+  "slug": "website-geo",
+  "title": {
+    "en": "website-geo",
+    "es": "website-geo"
+  },
+  "description": {
+    "en": "Source code for publishing the geo.linkeddata.es website.",
+    "es": "Código fuente para publicar el sitio web geo.linkeddata.es."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/website-geo",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/website-geo",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "website-geo",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "html",
+    "css",
+    "javascript",
+    "shell"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python",
+    "html",
+    "css",
+    "javascript",
+    "shell"
+  ],
+  "license": "MIT License",
+  "repositoryUpdatedAt": "2026-10-31",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/website-geo/tree/master/README.md"
+}

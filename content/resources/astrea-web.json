@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "astrea-web",
+  "slug": "astrea-web",
+  "title": {
+    "en": "astrea-web",
+    "es": "astrea-web"
+  },
+  "description": {
+    "en": "Web and REST access to the Astrea SHACL-generation library.",
+    "es": "Acceso web y REST a la biblioteca Astrea de generación de SHACL."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/astrea-web",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/astrea-web",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "astrea-web",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html",
+    "java",
+    "javascript",
+    "css",
+    "shell",
+    "dockerfile"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 10,
+  "keywords": [
+    "software",
+    "html",
+    "java",
+    "javascript",
+    "css",
+    "shell",
+    "dockerfile"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2024-12-05",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/astrea-web/tree/master/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/astrea-web/releases"
+}

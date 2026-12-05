@@ -7,10 +7,10 @@
     "es": "OOPS!"
   },
   "description": {
-    "en": "Ontology Pitfall Scanner",
-    "es": "Evaluación de errores en ontologías"
+    "en": "The source implementation of the OOPS! ontology pitfall scanner.",
+    "es": "La implementación de OOPS!, la herramienta de detección de errores de diseño en ontologías."
   },
-  "source": "https://oeg.fi.upm.es/index.php/en/downloads/",
+  "source": "https://github.com/oeg-upm/software_catalog",
   "researchAreaIds": [
     "ontology-engineering"
   ],
@@ -19,5 +19,32 @@
   "featured": true,
   "type": "software",
   "url": "https://oops.linkeddata.es/",
-  "photo": "/branding/logooops.png"
+  "photo": "/branding/logooops.png",
+  "repositoryUrl": "https://github.com/oeg-upm/OOPS",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "OOPS",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html",
+    "java",
+    "css",
+    "javascript",
+    "shell"
+  ],
+  "repositoryStars": 13,
+  "repositoryReleases": 1,
+  "keywords": [
+    "software",
+    "html",
+    "java",
+    "css",
+    "javascript",
+    "shell"
+  ],
+  "repositoryUpdatedAt": "2026-11-09",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/OOPS/tree/master/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/OOPS/releases"
 }

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "transforming-term-extraction-lib",
+  "slug": "transforming-term-extraction-lib",
+  "title": {
+    "en": "transforming-term-extraction-lib",
+    "es": "transforming-term-extraction-lib"
+  },
+  "description": {
+    "en": "Research library components for terminology extraction workflows.",
+    "es": "Componentes de biblioteca de investigación para procesos de extracción terminológica."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/transforming-term-extraction-lib",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/transforming-term-extraction-lib",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "transforming-term-extraction-lib",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2023-07-17",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/transforming-term-extraction-lib/tree/main/README.md"
+}

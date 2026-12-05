@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "3xtudio",
+  "slug": "3xtudio",
+  "title": {
+    "en": "3xtudio",
+    "es": "3xtudio"
+  },
+  "description": {
+    "en": "A visual web environment for authoring RML mappings.",
+    "es": "Un entorno web visual para crear mapeos RML."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "data-integration"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/morph-kgc/3xtudio",
+  "photo": "/media/software-catalog/3xtudio.png",
+  "repositoryUrl": "https://github.com/morph-kgc/3xtudio",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "3xtudio",
+  "repositoryOwner": "morph-kgc",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 21,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2026-08-23",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/morph-kgc/3xtudio/tree/main/README.md"
+}

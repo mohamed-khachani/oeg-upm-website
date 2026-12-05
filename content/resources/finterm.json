@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "finterm",
+  "slug": "finterm",
+  "title": {
+    "en": "finterm",
+    "es": "finterm"
+  },
+  "description": {
+    "en": "Language-model tools for financial terminology extraction and linking to Wikidata.",
+    "es": "Herramientas de modelos de lenguaje para extraer terminología financiera y enlazarla con Wikidata."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/finterm",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/finterm",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "finterm",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "jupyter notebook"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python",
+    "jupyter notebook"
+  ],
+  "repositoryUpdatedAt": "2026-11-27",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/finterm/tree/main/linking/docs"
+}

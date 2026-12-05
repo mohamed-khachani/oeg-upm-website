@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "tada-type-graph",
+  "slug": "tada-type-graph",
+  "title": {
+    "en": "tada-type-graph",
+    "es": "tada-type-graph"
+  },
+  "description": {
+    "en": "Supporting code for building type graphs within TADA.",
+    "es": "Código de apoyo para construir grafos de tipos dentro de TADA."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/tada-type-graph",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/tada-type-graph",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "tada-type-graph",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "shell"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python",
+    "shell"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2019-07-19",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/tada-type-graph/tree/master/README.md"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "github-action-morph-kgc",
+  "slug": "github-action-morph-kgc",
+  "title": {
+    "en": "github-action-morph-kgc",
+    "es": "github-action-morph-kgc"
+  },
+  "description": {
+    "en": "Automated knowledge-graph generation in GitHub using Morph-KGC and RML mappings.",
+    "es": "Generación automatizada de grafos de conocimiento en GitHub con Morph-KGC y mapeos RML."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/github-action-morph-kgc",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/github-action-morph-kgc",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "github-action-morph-kgc",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "javascript"
+  ],
+  "repositoryStars": 5,
+  "repositoryReleases": 1,
+  "keywords": [
+    "software",
+    "javascript"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2025-12-09",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/github-action-morph-kgc/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/github-action-morph-kgc/releases"
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "cogito-safety-ontology",
+  "slug": "cogito-safety-ontology",
+  "title": {
+    "en": "cogito-safety-ontology",
+    "es": "cogito-safety-ontology"
+  },
+  "description": {
+    "en": "A COGITO semantic vocabulary describing safety.",
+    "es": "Un vocabulario semántico de COGITO para describir seguridad."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/cogito-safety-ontology",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/cogito-safety-ontology",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "cogito-safety-ontology",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "ontology"
+  ],
+  "repositoryUpdatedAt": "2022-07-25",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/cogito-safety-ontology/tree/main/README.md"
+}

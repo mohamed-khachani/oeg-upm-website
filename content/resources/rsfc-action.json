@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "rsfc-action",
+  "slug": "rsfc-action",
+  "title": {
+    "en": "rsfc-action",
+    "es": "rsfc-action"
+  },
+  "description": {
+    "en": "GitHub automation for running Research Software FAIRness Checks.",
+    "es": "Automatización en GitHub para ejecutar Research Software FAIRness Checks."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "semantic-science"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/rsfc-action",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/rsfc-action",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "rsfc-action",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 1,
+  "repositoryReleases": 2,
+  "keywords": [
+    "software"
+  ],
+  "license": "MIT License",
+  "repositoryUpdatedAt": "2026-04-20",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/rsfc-action/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/rsfc-action/releases"
+}

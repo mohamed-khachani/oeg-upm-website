@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "morph-website",
+  "slug": "morph-website",
+  "title": {
+    "en": "morph-website",
+    "es": "morph-website"
+  },
+  "description": {
+    "en": "The website source for the Morph virtual knowledge-graph tool suite.",
+    "es": "El código del sitio web de la suite Morph de grafos de conocimiento virtuales."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/morph-website",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/morph-website",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "morph-website",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "javascript",
+    "html",
+    "css",
+    "dockerfile",
+    "shell"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "javascript",
+    "html",
+    "css",
+    "dockerfile",
+    "shell"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2021-11-10",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/morph-website/tree/master/README.md"
+}

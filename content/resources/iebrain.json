@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "iebrain",
+  "slug": "iebrain",
+  "title": {
+    "en": "IEBrain",
+    "es": "IEBrain"
+  },
+  "description": {
+    "en": "Project resources connecting artificial-intelligence offerings and their marketplace.",
+    "es": "Recursos de proyecto para conectar la oferta de inteligencia artificial y su mercado."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/IEBrain",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/IEBrain",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "IEBrain",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software"
+  ],
+  "repositoryUpdatedAt": "2020-10-19",
+  "repositoryStatus": null,
+  "documentationUrl": "https://w3id.org/def/iebrain"
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "openoeg",
+  "slug": "openoeg",
+  "title": {
+    "en": "OpenOEG",
+    "es": "OpenOEG"
+  },
+  "description": {
+    "en": "Development resources for OpenOEG in the group’s public software catalogue.",
+    "es": "Recursos de desarrollo de OpenOEG en el catálogo público de software del grupo."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/OpenOEG",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/OpenOEG",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "OpenOEG",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2025-05-11",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/OpenOEG/tree/main/README.md"
+}

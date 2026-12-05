@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "dia-conversational-agent",
+  "slug": "dia-conversational-agent",
+  "title": {
+    "en": "dia-conversational-agent",
+    "es": "dia-conversational-agent"
+  },
+  "description": {
+    "en": "Development resources for the UPM Artificial Intelligence Department’s conversational agent.",
+    "es": "Recursos de desarrollo del agente conversacional del Departamento de Inteligencia Artificial de la UPM."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/dia-conversational-agent",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/dia-conversational-agent",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "dia-conversational-agent",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "dockerfile"
+  ],
+  "repositoryStars": 2,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python",
+    "dockerfile"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2026-07-08",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/dia-conversational-agent/tree/main/README.md"
+}

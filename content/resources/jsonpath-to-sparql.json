@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "jsonpath-to-sparql",
+  "slug": "jsonpath-to-sparql",
+  "title": {
+    "en": "JSONPath-to-SPARQL",
+    "es": "JSONPath-to-SPARQL"
+  },
+  "description": {
+    "en": "Research resources connecting JSONPath expressions with SPARQL.",
+    "es": "Recursos de investigación que relacionan expresiones JSONPath con SPARQL."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "semantic-web"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/JSONPath-to-SPARQL",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/JSONPath-to-SPARQL",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "JSONPath-to-SPARQL",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2021-10-04",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/JSONPath-to-SPARQL/tree/main/README.md"
+}

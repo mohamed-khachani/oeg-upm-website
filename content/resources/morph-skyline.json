@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "morph-skyline",
+  "slug": "morph-skyline",
+  "title": {
+    "en": "morph-skyline",
+    "es": "morph-skyline"
+  },
+  "description": {
+    "en": "Virtual knowledge-graph access for skyline query processing.",
+    "es": "Acceso a grafos de conocimiento virtuales para procesar consultas skyline."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/morph-skyline",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/morph-skyline",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "morph-skyline",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "scala",
+    "java",
+    "shell",
+    "dockerfile"
+  ],
+  "repositoryStars": 2,
+  "repositoryReleases": 1,
+  "keywords": [
+    "software",
+    "scala",
+    "java",
+    "shell",
+    "dockerfile"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2024-10-14",
+  "repositoryStatus": null,
+  "version": "v1.0",
+  "documentationUrl": "https://github.com/oeg-upm/morph-skyline/tree/master/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/morph-skyline/releases"
+}

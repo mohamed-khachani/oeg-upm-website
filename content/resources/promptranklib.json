@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "promptranklib",
+  "slug": "promptranklib",
+  "title": {
+    "en": "PromptRankLib",
+    "es": "PromptRankLib"
+  },
+  "description": {
+    "en": "Research library resources associated with PromptRank.",
+    "es": "Recursos de biblioteca de investigación asociados a PromptRank."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/PromptRankLib",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/PromptRankLib",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "PromptRankLib",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 2,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2026-02-07",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/PromptRankLib/tree/main/README.md"
+}

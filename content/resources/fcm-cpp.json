@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "fcm-cpp",
+  "slug": "fcm-cpp",
+  "title": {
+    "en": "fcm-cpp",
+    "es": "fcm-cpp"
+  },
+  "description": {
+    "en": "A C++ library implementing fuzzy c-means clustering.",
+    "es": "Una biblioteca C++ que implementa agrupamiento fuzzy c-means."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/fcm-cpp",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/fcm-cpp",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "fcm-cpp",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "c++",
+    "makefile",
+    "shell",
+    "dockerfile"
+  ],
+  "repositoryStars": 8,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "c++",
+    "makefile",
+    "shell",
+    "dockerfile"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2025-03-24",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/fcm-cpp/tree/master/README.md"
+}

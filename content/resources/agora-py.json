@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "agora-py",
+  "slug": "agora-py",
+  "title": {
+    "en": "agora-py",
+    "es": "agora-py"
+  },
+  "description": {
+    "en": "Python access to distributed linked data guided by ontologies.",
+    "es": "Acceso desde Python a datos enlazados distribuidos guiado por ontologías."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/agora-py",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/agora-py",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "agora-py",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "javascript",
+    "html",
+    "css"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python",
+    "javascript",
+    "html",
+    "css"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2023-06-02",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/agora-py/tree/master/README.md"
+}

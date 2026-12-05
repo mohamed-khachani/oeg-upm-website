@@ -7,10 +7,10 @@
     "es": "Themis"
   },
   "description": {
-    "en": "Test-based verification of ontologies to support systematic quality assurance.",
-    "es": "Verificación de ontologías basada en pruebas para facilitar la garantía de calidad sistemática."
+    "en": "Test-case execution for checking one or more ontologies.",
+    "es": "Ejecución de casos de prueba para verificar una o varias ontologías."
   },
-  "source": "https://www.upm.es/recursosidi/map/ontology-engineering-group/",
+  "source": "https://github.com/oeg-upm/software_catalog",
   "researchAreaIds": [
     "ontology-engineering"
   ],
@@ -19,5 +19,32 @@
   "featured": false,
   "type": "software",
   "url": "https://themis.linkeddata.es/",
-  "photo": null
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/Themis",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "Themis",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html",
+    "java",
+    "javascript",
+    "css"
+  ],
+  "repositoryStars": 7,
+  "repositoryReleases": 4,
+  "keywords": [
+    "software",
+    "html",
+    "java",
+    "javascript",
+    "css"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2026-07-28",
+  "repositoryStatus": null,
+  "version": "v2.0",
+  "documentationUrl": "https://github.com/oeg-upm/Themis/tree/master/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/Themis/releases"
 }

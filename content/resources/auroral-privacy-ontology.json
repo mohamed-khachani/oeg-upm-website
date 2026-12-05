@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "auroral-privacy-ontology",
+  "slug": "auroral-privacy-ontology",
+  "title": {
+    "en": "auroral-privacy-ontology",
+    "es": "auroral-privacy-ontology"
+  },
+  "description": {
+    "en": "A AURORAL semantic vocabulary describing privacy.",
+    "es": "Un vocabulario semántico de AURORAL para describir privacidad."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/auroral-privacy-ontology",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/auroral-privacy-ontology",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "auroral-privacy-ontology",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 1,
+  "repositoryReleases": 1,
+  "keywords": [
+    "ontology"
+  ],
+  "repositoryUpdatedAt": "2022-02-02",
+  "repositoryStatus": null,
+  "version": "v1.0",
+  "documentationUrl": "https://github.com/oeg-upm/auroral-privacy-ontology/tree/master/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/auroral-privacy-ontology/releases"
+}

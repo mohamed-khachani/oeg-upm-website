@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "politiceschallenge",
+  "slug": "politiceschallenge",
+  "title": {
+    "en": "PoliticEsChallenge",
+    "es": "PoliticEsChallenge"
+  },
+  "description": {
+    "en": "Code and experiments associated with the PoliticEsChallenge research challenge.",
+    "es": "Código y experimentos asociados al reto de investigación PoliticEsChallenge."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/PoliticEsChallenge",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/PoliticEsChallenge",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "PoliticEsChallenge",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "shell"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python",
+    "shell"
+  ],
+  "repositoryUpdatedAt": "2022-04-25",
+  "repositoryStatus": null
+}

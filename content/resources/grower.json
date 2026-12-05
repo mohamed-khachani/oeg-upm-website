@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "grower",
+  "slug": "grower",
+  "title": {
+    "en": "GrOwEr",
+    "es": "GrOwEr"
+  },
+  "description": {
+    "en": "Research on ontology engineering with reusable ontology design patterns.",
+    "es": "Investigación en ingeniería ontológica mediante patrones de diseño reutilizables."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/GrOwEr",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/GrOwEr",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "GrOwEr",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "html",
+    "javascript",
+    "css",
+    "dockerfile"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python",
+    "html",
+    "javascript",
+    "css",
+    "dockerfile"
+  ],
+  "license": "MIT License",
+  "repositoryUpdatedAt": "2026-05-21",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/GrOwEr/tree/main/README.md"
+}

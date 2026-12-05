@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "lynx-py",
+  "slug": "lynx-py",
+  "title": {
+    "en": "lynx-py",
+    "es": "lynx-py"
+  },
+  "description": {
+    "en": "A Python client for accessing services from the Lynx project.",
+    "es": "Un cliente Python para acceder a los servicios del proyecto Lynx."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/lynx-py",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/lynx-py",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "lynx-py",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2022-01-05",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/lynx-py/tree/main/README.md"
+}

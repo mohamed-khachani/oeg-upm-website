@@ -140,6 +140,21 @@
         "es"
       ],
       "additionalProperties": false
+    },
+    "eventDate": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "referenceYear": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1900,
+      "maximum": 2200
     }
   },
   "required": [

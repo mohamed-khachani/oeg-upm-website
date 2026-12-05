@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "software-quality-observatory-orchestrator",
+  "slug": "software-quality-observatory-orchestrator",
+  "title": {
+    "en": "Software-Quality-Observatory-Orchestrator",
+    "es": "Software-Quality-Observatory-Orchestrator"
+  },
+  "description": {
+    "en": "Workflow orchestration for the assessment of research software quality.",
+    "es": "Orquestación de procesos de evaluación de calidad del software de investigación."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "semantic-science"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/Software-Quality-Observatory-Orchestrator",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/Software-Quality-Observatory-Orchestrator",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "Software-Quality-Observatory-Orchestrator",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "html",
+    "plpgsql",
+    "javascript",
+    "hcl",
+    "css",
+    "just",
+    "shell",
+    "dockerfile",
+    "jinja",
+    "powershell",
+    "smarty",
+    "nix",
+    "makefile"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 12,
+  "keywords": [
+    "software",
+    "python",
+    "html",
+    "plpgsql",
+    "javascript",
+    "hcl",
+    "css",
+    "just",
+    "shell",
+    "dockerfile",
+    "jinja",
+    "powershell",
+    "smarty",
+    "nix",
+    "makefile"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2026-11-27",
+  "repositoryStatus": "active",
+  "status": "active",
+  "version": "0.13.1",
+  "documentationUrl": "https://github.com/oeg-upm/Software-Quality-Observatory-Orchestrator/tree/master/docs",
+  "downloadUrl": "https://github.com/oeg-upm/Software-Quality-Observatory-Orchestrator/releases"
+}

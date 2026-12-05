@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "easytv-annotator",
+  "slug": "easytv-annotator",
+  "title": {
+    "en": "easytv-annotator",
+    "es": "easytv-annotator"
+  },
+  "description": {
+    "en": "A sign-language annotation library developed for EASYTV.",
+    "es": "Una biblioteca de anotación de lengua de signos desarrollada para EASYTV."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/easytv-annotator",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/easytv-annotator",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "easytv-annotator",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "java",
+    "perl",
+    "shell",
+    "batchfile"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "java",
+    "perl",
+    "shell",
+    "batchfile"
+  ],
+  "repositoryUpdatedAt": "2020-08-17",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/easytv-annotator/tree/master/README.md"
+}

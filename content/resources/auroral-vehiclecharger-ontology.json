@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "auroral-vehiclecharger-ontology",
+  "slug": "auroral-vehiclecharger-ontology",
+  "title": {
+    "en": "auroral-VehicleCharger-ontology",
+    "es": "auroral-VehicleCharger-ontology"
+  },
+  "description": {
+    "en": "A AURORAL semantic vocabulary describing vehicle charging.",
+    "es": "Un vocabulario semántico de AURORAL para describir carga de vehículos."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/auroral-VehicleCharger-ontology",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/auroral-VehicleCharger-ontology",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "auroral-VehicleCharger-ontology",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 1,
+  "keywords": [
+    "ontology"
+  ],
+  "repositoryUpdatedAt": "2023-06-12",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/auroral-VehicleCharger-ontology/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/auroral-VehicleCharger-ontology/releases"
+}

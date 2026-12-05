@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "easytv-onto",
+  "slug": "easytv-onto",
+  "title": {
+    "en": "easytv-onto",
+    "es": "easytv-onto"
+  },
+  "description": {
+    "en": "Ontology resources associated with the EASYTV project.",
+    "es": "Recursos ontológicos asociados al proyecto EASYTV."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/easytv-onto",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/easytv-onto",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "easytv-onto",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 1,
+  "repositoryReleases": 2,
+  "keywords": [
+    "ontology"
+  ],
+  "repositoryUpdatedAt": "2022-01-05",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/easytv-onto/tree/master/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/easytv-onto/releases"
+}

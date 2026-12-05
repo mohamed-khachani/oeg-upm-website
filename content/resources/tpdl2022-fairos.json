@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "tpdl2022-fairos",
+  "slug": "tpdl2022-fairos",
+  "title": {
+    "en": "TPDL2022_FAIROs",
+    "es": "TPDL2022_FAIROs"
+  },
+  "description": {
+    "en": "Research materials associated with FAIR objects and TPDL 2022.",
+    "es": "Materiales de investigación asociados a objetos FAIR y TPDL 2022."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "semantic-science"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/TPDL2022_FAIROs",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/TPDL2022_FAIROs",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "TPDL2022_FAIROs",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html",
+    "python",
+    "shell"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "html",
+    "python",
+    "shell"
+  ],
+  "license": "MIT License",
+  "repositoryUpdatedAt": "2022-06-01",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/TPDL2022_FAIROs/tree/main/README.md"
+}

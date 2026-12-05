@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "t5-spanish-news-summarization",
+  "slug": "t5-spanish-news-summarization",
+  "title": {
+    "en": "t5-spanish-news-summarization",
+    "es": "t5-spanish-news-summarization"
+  },
+  "description": {
+    "en": "Research resources for T5-based summarisation of Spanish news.",
+    "es": "Recursos de investigación para resumir noticias en español mediante T5."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/t5-spanish-news-summarization",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/t5-spanish-news-summarization",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "t5-spanish-news-summarization",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "jupyter notebook",
+    "python",
+    "shell"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "jupyter notebook",
+    "python",
+    "shell"
+  ],
+  "license": "MIT License",
+  "repositoryUpdatedAt": "2022-01-20",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/t5-spanish-news-summarization/tree/main/README.md"
+}

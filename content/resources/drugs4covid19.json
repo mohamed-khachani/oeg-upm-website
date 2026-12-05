@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "drugs4covid19",
+  "slug": "drugs4covid19",
+  "title": {
+    "en": "drugs4covid19",
+    "es": "drugs4covid19"
+  },
+  "description": {
+    "en": "Tools for extracting structured knowledge from COVID-19 scientific publications.",
+    "es": "Herramientas para extraer conocimiento estructurado de publicaciones científicas sobre COVID-19."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/drugs4covid19",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/drugs4covid19",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "drugs4covid19",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2020-05-23",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/drugs4covid19/tree/master/README.md"
+}

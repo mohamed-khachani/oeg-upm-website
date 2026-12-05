@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "labsensingarduino",
+  "slug": "labsensingarduino",
+  "title": {
+    "en": "LabSensingArduino",
+    "es": "LabSensingArduino"
+  },
+  "description": {
+    "en": "Arduino-related resources for the laboratory sensing environment.",
+    "es": "Recursos relacionados con Arduino para el entorno de sensores del laboratorio."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/LabSensingArduino",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/LabSensingArduino",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "LabSensingArduino",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "c++"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "c++"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2020-02-17",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/LabSensingArduino/tree/master/README.md"
+}

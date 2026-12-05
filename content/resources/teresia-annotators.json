@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "teresia-annotators",
+  "slug": "teresia-annotators",
+  "title": {
+    "en": "teresia-annotators",
+    "es": "teresia-annotators"
+  },
+  "description": {
+    "en": "Development resources for the TeresIA annotation project.",
+    "es": "Recursos de desarrollo del proyecto de anotación TeresIA."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/teresia-annotators",
+  "photo": "/media/software-catalog/teresia-annotators.jpg",
+  "repositoryUrl": "https://github.com/oeg-upm/teresia-annotators",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "teresia-annotators",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "jupyter notebook",
+    "python"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "jupyter notebook",
+    "python"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2026-06-29",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/teresia-annotators/tree/main/README.md"
+}

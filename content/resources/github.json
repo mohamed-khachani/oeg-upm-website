@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "github",
+  "slug": "github",
+  "title": {
+    "en": ".github",
+    "es": ".github"
+  },
+  "description": {
+    "en": "Shared organisation-level development configuration for OEG on GitHub.",
+    "es": "Configuración de desarrollo compartida de la organización OEG en GitHub."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/morph-kgc/.github",
+  "photo": null,
+  "repositoryUrl": "https://github.com/morph-kgc/.github",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": ".github",
+  "repositoryOwner": "morph-kgc",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software"
+  ],
+  "license": "Creative Commons Attribution Share Alike 4.0 International",
+  "repositoryUpdatedAt": "2026-01-20",
+  "repositoryStatus": null
+}

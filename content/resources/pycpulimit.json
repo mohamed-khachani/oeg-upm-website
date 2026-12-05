@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "pycpulimit",
+  "slug": "pycpulimit",
+  "title": {
+    "en": "pycpulimit",
+    "es": "pycpulimit"
+  },
+  "description": {
+    "en": "A Python interface for controlling process CPU use with cpulimit.",
+    "es": "Una interfaz Python para controlar el uso de CPU de procesos mediante cpulimit."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/pycpulimit",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/pycpulimit",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "pycpulimit",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "shell"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 1,
+  "keywords": [
+    "software",
+    "python",
+    "shell"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2026-10-28",
+  "repositoryStatus": null,
+  "version": "v1.0",
+  "documentationUrl": "https://github.com/oeg-upm/pycpulimit/tree/master/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/pycpulimit/releases"
+}

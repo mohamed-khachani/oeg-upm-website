@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "covid19",
+  "slug": "covid19",
+  "title": {
+    "en": "covid19",
+    "es": "covid19"
+  },
+  "description": {
+    "en": "Research contributions for analysing the COVID-19 Open Research Dataset.",
+    "es": "Contribuciones de investigación para analizar COVID-19 Open Research Dataset."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/covid19",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/covid19",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "covid19",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "javascript",
+    "css",
+    "html",
+    "ruby"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "javascript",
+    "css",
+    "html",
+    "ruby"
+  ],
+  "license": "MIT License",
+  "repositoryUpdatedAt": "2020-04-09",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/covid19/tree/master/README.md"
+}

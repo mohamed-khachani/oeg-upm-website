@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "software-benchmark-demo",
+  "slug": "software-benchmark-demo",
+  "title": {
+    "en": "software_benchmark_demo",
+    "es": "software_benchmark_demo"
+  },
+  "description": {
+    "en": "An interactive demonstration of fine-tuned SciBERT models on research corpora.",
+    "es": "Una demostración interactiva de modelos SciBERT ajustados sobre corpus de investigación."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/software_benchmark_demo",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/software_benchmark_demo",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "software_benchmark_demo",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "license": "MIT License",
+  "repositoryUpdatedAt": "2023-10-25",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/software_benchmark_demo/tree/main/README.md"
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "sqoo-eval",
+  "slug": "sqoo-eval",
+  "title": {
+    "en": "sqoo-eval",
+    "es": "sqoo-eval"
+  },
+  "description": {
+    "en": "Evaluation resources published in the OEG software catalogue as sqoo-eval.",
+    "es": "Recursos de evaluación publicados en el catálogo de software OEG como sqoo-eval."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/sqoo-eval",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/sqoo-eval",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "sqoo-eval",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html",
+    "css",
+    "javascript"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2026-11-11",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/sqoo-eval/tree/main/README.md"
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "dataeuropa-analysis",
+  "slug": "dataeuropa-analysis",
+  "title": {
+    "en": "dataeuropa-analysis",
+    "es": "dataeuropa-analysis"
+  },
+  "description": {
+    "en": "Analysis materials associated with the European data.europa.eu portal.",
+    "es": "Materiales de análisis asociados al portal europeo data.europa.eu."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/dataeuropa-analysis",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/dataeuropa-analysis",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "dataeuropa-analysis",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "repositoryUpdatedAt": "2023-04-11",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/dataeuropa-analysis/tree/main/README.md"
+}

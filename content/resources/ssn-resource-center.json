@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "ssn-resource-center",
+  "slug": "ssn-resource-center",
+  "title": {
+    "en": "ssn-resource-center",
+    "es": "ssn-resource-center"
+  },
+  "description": {
+    "en": "Reference material for understanding and using the W3C Semantic Sensor Network ontology.",
+    "es": "Material de referencia para comprender y utilizar la ontología Semantic Sensor Network del W3C."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/ssn-resource-center",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/ssn-resource-center",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "ssn-resource-center",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 2,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2020-10-20",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/ssn-resource-center/tree/master/README.md"
+}

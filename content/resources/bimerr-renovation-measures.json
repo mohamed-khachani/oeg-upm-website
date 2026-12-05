@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bimerr-renovation-measures",
+  "slug": "bimerr-renovation-measures",
+  "title": {
+    "en": "bimerr-renovation-measures",
+    "es": "bimerr-renovation-measures"
+  },
+  "description": {
+    "en": "A BIMERR semantic vocabulary describing renovation measures.",
+    "es": "Un vocabulario semántico de BIMERR para describir medidas de renovación."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/bimerr-renovation-measures",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/bimerr-renovation-measures",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "bimerr-renovation-measures",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "ontology"
+  ],
+  "repositoryUpdatedAt": "2020-05-22",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/bimerr-renovation-measures/tree/master/README.md"
+}

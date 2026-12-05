@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "morph-gft",
+  "slug": "morph-gft",
+  "title": {
+    "en": "morph-gft",
+    "es": "morph-gft"
+  },
+  "description": {
+    "en": "SPARQL access to Google Fusion Tables through R2RML mappings.",
+    "es": "Acceso SPARQL a Google Fusion Tables mediante mapeos R2RML."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "data-integration"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/morph-gft",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/morph-gft",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "morph-gft",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "scala"
+  ],
+  "repositoryStars": 2,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "scala"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2017-10-02",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/morph-gft/tree/master/README.md"
+}

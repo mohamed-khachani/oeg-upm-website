@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "helio-publisher",
+  "slug": "helio-publisher",
+  "title": {
+    "en": "helio-publisher",
+    "es": "helio-publisher"
+  },
+  "description": {
+    "en": "A web and REST interface for publishing data through the Helio integrator.",
+    "es": "Una interfaz web y REST para publicar datos mediante el integrador Helio."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "data-integration"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/helio-publisher",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/helio-publisher",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "helio-publisher",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "javascript",
+    "scss",
+    "less",
+    "css",
+    "java",
+    "html",
+    "vue"
+  ],
+  "repositoryStars": 3,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "javascript",
+    "scss",
+    "less",
+    "css",
+    "java",
+    "html",
+    "vue"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2023-09-12",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/helio-publisher/tree/master/README.md"
+}

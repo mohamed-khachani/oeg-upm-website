@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "brattobio",
+  "slug": "brattobio",
+  "title": {
+    "en": "BRATtoBIO",
+    "es": "BRATtoBIO"
+  },
+  "description": {
+    "en": "Conversion of annotations from BRAT format into BIO representations.",
+    "es": "Conversión de anotaciones del formato BRAT a representaciones BIO."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/BRATtoBIO",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/BRATtoBIO",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "BRATtoBIO",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "license": "MIT License",
+  "repositoryUpdatedAt": "2026-05-29",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/BRATtoBIO/tree/main/README.md"
+}

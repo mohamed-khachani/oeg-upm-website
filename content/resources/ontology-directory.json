@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "ontology-directory",
+  "slug": "ontology-directory",
+  "title": {
+    "en": "ontology-directory",
+    "es": "ontology-directory"
+  },
+  "description": {
+    "en": "Directory resources associated with the publication of ontologies.",
+    "es": "Recursos de directorio asociados a la publicación de ontologías."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/ontology-directory",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/ontology-directory",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "ontology-directory",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "java"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "java"
+  ],
+  "repositoryUpdatedAt": "2022-02-08",
+  "repositoryStatus": null
+}

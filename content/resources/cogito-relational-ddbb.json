@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "cogito-relational-ddbb",
+  "slug": "cogito-relational-ddbb",
+  "title": {
+    "en": "cogito-relational_ddbb",
+    "es": "cogito-relational_ddbb"
+  },
+  "description": {
+    "en": "Relational-database components associated with COGITO.",
+    "es": "Componentes de base de datos relacional asociados a COGITO."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/cogito-relational_ddbb",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/cogito-relational_ddbb",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "cogito-relational_ddbb",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "dockerfile",
+    "shell"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python",
+    "dockerfile",
+    "shell"
+  ],
+  "repositoryUpdatedAt": "2021-12-09",
+  "repositoryStatus": null
+}

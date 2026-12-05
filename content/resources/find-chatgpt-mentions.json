@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "find-chatgpt-mentions",
+  "slug": "find-chatgpt-mentions",
+  "title": {
+    "en": "find_ChatGPT_mentions",
+    "es": "find_ChatGPT_mentions"
+  },
+  "description": {
+    "en": "Detection scripts for identifying ChatGPT and Copilot references in LaTeX documents.",
+    "es": "Scripts para identificar referencias a ChatGPT y Copilot en documentos LaTeX."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/find_ChatGPT_mentions",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/find_ChatGPT_mentions",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "find_ChatGPT_mentions",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "repositoryUpdatedAt": "2024-05-24",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/find_ChatGPT_mentions/tree/master/README.md"
+}

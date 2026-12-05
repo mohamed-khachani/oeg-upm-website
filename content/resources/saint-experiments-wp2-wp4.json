@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "saint-experiments-wp2-wp4",
+  "slug": "saint-experiments-wp2-wp4",
+  "title": {
+    "en": "saint-experiments-wp2-wp4",
+    "es": "saint-experiments-wp2-wp4"
+  },
+  "description": {
+    "en": "Semantic keyword-clustering experiments using language models and clustering techniques.",
+    "es": "Experimentos de agrupamiento semántico de palabras clave con modelos de lenguaje y técnicas de clustering."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/saint-experiments-wp2-wp4",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/saint-experiments-wp2-wp4",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "saint-experiments-wp2-wp4",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "jupyter notebook"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "jupyter notebook"
+  ],
+  "repositoryUpdatedAt": "2026-06-30",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/saint-experiments-wp2-wp4/tree/main/README.md"
+}

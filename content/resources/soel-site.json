@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "soel-site",
+  "slug": "soel-site",
+  "title": {
+    "en": "soel-site",
+    "es": "soel-site"
+  },
+  "description": {
+    "en": "Website source for the SOEL project on language models and ontology engineering.",
+    "es": "Código web del proyecto SOEL sobre modelos de lenguaje e ingeniería ontológica."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "website",
+  "url": "https://github.com/oeg-upm/soel-site",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/soel-site",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "soel-site",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "scss",
+    "css",
+    "javascript",
+    "html",
+    "tex"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "web",
+    "scss",
+    "css",
+    "javascript",
+    "html",
+    "tex"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2026-07-20",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/soel-site/tree/main/README.md"
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "pcake",
+  "slug": "pcake",
+  "title": {
+    "en": "pcake",
+    "es": "pcake"
+  },
+  "description": {
+    "en": "A web application for exploring class–property distributions from a SPARQL endpoint.",
+    "es": "Una aplicación web para explorar distribuciones de clases y propiedades desde un endpoint SPARQL."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "semantic-web"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/pcake",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/pcake",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "pcake",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "html"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python",
+    "html"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2022-01-20",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/pcake/tree/master/README.md"
+}

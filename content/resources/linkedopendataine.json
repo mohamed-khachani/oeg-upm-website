@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "linkedopendataine",
+  "slug": "linkedopendataine",
+  "title": {
+    "en": "LinkedOpenDataINE",
+    "es": "LinkedOpenDataINE"
+  },
+  "description": {
+    "en": "Semantic resources developed with Spain’s Instituto Nacional de Estadística.",
+    "es": "Recursos semánticos desarrollados con el Instituto Nacional de Estadística de España."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/LinkedOpenDataINE",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/LinkedOpenDataINE",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "LinkedOpenDataINE",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 2,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "repositoryUpdatedAt": "2026-06-05",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/LinkedOpenDataINE/tree/main/README.md"
+}

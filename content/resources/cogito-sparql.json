@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "cogito-sparql",
+  "slug": "cogito-sparql",
+  "title": {
+    "en": "cogito-sparql",
+    "es": "cogito-sparql"
+  },
+  "description": {
+    "en": "SPARQL-related query resources for the COGITO project.",
+    "es": "Recursos de consulta relacionados con SPARQL para el proyecto COGITO."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "semantic-web"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/cogito-sparql",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/cogito-sparql",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "cogito-sparql",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "jupyter notebook",
+    "html",
+    "python",
+    "javascript",
+    "css"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "jupyter notebook",
+    "html",
+    "python",
+    "javascript",
+    "css"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2023-04-20",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/cogito-sparql/tree/main/README.md"
+}

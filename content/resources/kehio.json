@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "kehio",
+  "slug": "kehio",
+  "title": {
+    "en": "kehio",
+    "es": "kehio"
+  },
+  "description": {
+    "en": "Java annotations that connect object attributes with RDF identifiers and triples.",
+    "es": "Anotaciones Java para conectar atributos de objetos con identificadores y triples RDF."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/kehio",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/kehio",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "kehio",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "java"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "java"
+  ],
+  "repositoryUpdatedAt": "2021-07-07",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/kehio/tree/main/README.md"
+}

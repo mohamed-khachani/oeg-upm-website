@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "telegram-dataset-builder",
+  "slug": "telegram-dataset-builder",
+  "title": {
+    "en": "telegram-dataset-builder",
+    "es": "telegram-dataset-builder"
+  },
+  "description": {
+    "en": "Research dataset construction from public Telegram channel messages.",
+    "es": "Construcción de conjuntos de datos de investigación a partir de canales públicos de Telegram."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/telegram-dataset-builder",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/telegram-dataset-builder",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "telegram-dataset-builder",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 6,
+  "repositoryReleases": 2,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "license": "MIT License",
+  "repositoryUpdatedAt": "2026-05-08",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/telegram-dataset-builder/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/telegram-dataset-builder/releases"
+}

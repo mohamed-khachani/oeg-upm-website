@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "spanish-termex",
+  "slug": "spanish-termex",
+  "title": {
+    "en": "spanish-termex",
+    "es": "spanish-termex"
+  },
+  "description": {
+    "en": "Research resources surveying terminology and keyword extraction in English and Spanish.",
+    "es": "Recursos de investigación sobre extracción de terminología y palabras clave en inglés y español."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/spanish-termex",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/spanish-termex",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "spanish-termex",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 2,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2025-12-25",
+  "repositoryStatus": null
+}

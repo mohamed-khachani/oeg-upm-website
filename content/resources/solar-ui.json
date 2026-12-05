@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "solar-ui",
+  "slug": "solar-ui",
+  "title": {
+    "en": "solar-ui",
+    "es": "solar-ui"
+  },
+  "description": {
+    "en": "Annotation and validation interfaces for the SolarChem research workflow.",
+    "es": "Interfaces de anotación y validación del proceso de investigación SolarChem."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/solar-ui",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/solar-ui",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "solar-ui",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2024-11-22",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/solar-ui/tree/main/README.md"
+}

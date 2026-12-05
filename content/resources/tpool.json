@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "tpool",
+  "slug": "tpool",
+  "title": {
+    "en": "TPool",
+    "es": "TPool"
+  },
+  "description": {
+    "en": "An asynchronous thread-pool implementation.",
+    "es": "Una implementación de un pool de hilos asíncrono."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/TPool",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/TPool",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "TPool",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 3,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2025-05-23",
+  "repositoryStatus": null,
+  "version": "v1.7",
+  "documentationUrl": "https://oeg-upm.github.io/TPool/",
+  "downloadUrl": "https://github.com/oeg-upm/TPool/releases"
+}

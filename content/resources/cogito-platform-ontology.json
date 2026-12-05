@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "cogito-platform-ontology",
+  "slug": "cogito-platform-ontology",
+  "title": {
+    "en": "cogito-platform-ontology",
+    "es": "cogito-platform-ontology"
+  },
+  "description": {
+    "en": "Semantic vocabulary resources for the COGITO platform.",
+    "es": "Recursos de vocabulario semántico de la plataforma COGITO."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/cogito-platform-ontology",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/cogito-platform-ontology",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "cogito-platform-ontology",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software"
+  ],
+  "repositoryUpdatedAt": "2022-10-26",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/cogito-platform-ontology/tree/main/README.md"
+}

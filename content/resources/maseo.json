@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "maseo",
+  "slug": "maseo",
+  "title": {
+    "en": "maseo",
+    "es": "maseo"
+  },
+  "description": {
+    "en": "A multi-agent approach to generating explainable ontologies.",
+    "es": "Un enfoque multiagente para generar ontologías explicables."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/maseo",
+  "photo": "/media/software-catalog/maseo.png",
+  "repositoryUrl": "https://github.com/oeg-upm/maseo",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "maseo",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "css",
+    "html",
+    "javascript",
+    "dockerfile",
+    "powershell",
+    "shell"
+  ],
+  "repositoryStars": 9,
+  "repositoryReleases": 2,
+  "keywords": [
+    "software",
+    "python",
+    "css",
+    "html",
+    "javascript",
+    "dockerfile",
+    "powershell",
+    "shell"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2026-11-30",
+  "repositoryStatus": "active",
+  "status": "active",
+  "version": "v1.2",
+  "documentationUrl": "https://github.com/oeg-upm/maseo/tree/main/docs",
+  "downloadUrl": "https://github.com/oeg-upm/maseo/releases"
+}

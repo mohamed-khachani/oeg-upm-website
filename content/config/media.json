@@ -25,27 +25,27 @@
   },
   "research": {
     "ontology-engineering": {
-      "src": "/editorial/computing-circuits.webp",
+      "src": "/editorial/ontology-model.webp",
       "alt": {
-        "en": "Electronic components and connections on a computer motherboard",
-        "es": "Componentes electrónicos y conexiones en una placa de ordenador"
+        "en": "OEG human resources ontology: concepts and semantic relationships",
+        "es": "Ontología de recursos humanos de OEG: conceptos y relaciones semánticas"
       },
-      "credit": "Jakub Pabis · Unsplash",
-      "source": "https://unsplash.com/photos/close-up-of-a-computer-motherboard-with-many-components-i5Ugf0xc22Q",
-      "license": "Unsplash License",
-      "licenseUrl": "https://unsplash.com/license",
+      "credit": "OEG · Universidad Politécnica de Madrid",
+      "source": "https://oeg.fi.upm.es/index.php/en/ontologies/99-hrmontology/",
+      "license": "Official OEG website material",
+      "licenseUrl": "https://oeg.fi.upm.es/",
       "position": "50% 50%"
     },
     "semantic-web": {
-      "src": "/editorial/data-infrastructure.webp",
+      "src": "/editorial/network-relationships.webp",
       "alt": {
-        "en": "Rows of server racks in a data centre",
-        "es": "Filas de servidores en un centro de datos"
+        "en": "A graph visualisation of relationships between archival metadata",
+        "es": "Visualización en grafo de relaciones entre metadatos de archivo"
       },
-      "credit": "imgix · Unsplash",
-      "source": "https://unsplash.com/photos/server-racks-in-data-center-klWUhr-wPJ8",
-      "license": "Unsplash License",
-      "licenseUrl": "https://unsplash.com/license",
+      "credit": "Martin Grandjean · Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Social_Network_Analysis_Visualization.png",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "position": "50% 50%"
     },
     "natural-language": {
@@ -73,16 +73,16 @@
       "position": "50% 50%"
     },
     "data-integration": {
-      "src": "/editorial/computing-circuits.webp",
+      "src": "/editorial/iot-sensor.webp",
       "alt": {
-        "en": "Electronic components and connections on a computer motherboard",
-        "es": "Componentes electrónicos y conexiones en una placa de ordenador"
+        "en": "A connected motion sensor used in a smart-home ecosystem",
+        "es": "Sensor de movimiento conectado para un ecosistema de hogar inteligente"
       },
-      "credit": "Jakub Pabis · Unsplash",
-      "source": "https://unsplash.com/photos/close-up-of-a-computer-motherboard-with-many-components-i5Ugf0xc22Q",
+      "credit": "User_Pascal · Unsplash",
+      "source": "https://unsplash.com/photos/a-white-sensor-sits-in-front-of-foliage-3meWgHfd3Dk",
       "license": "Unsplash License",
       "licenseUrl": "https://unsplash.com/license",
-      "position": "50% 50%"
+      "position": "50% 58%"
     }
   },
   "blog": {

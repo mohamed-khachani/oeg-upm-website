@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "easytv-resources",
+  "slug": "easytv-resources",
+  "title": {
+    "en": "easytv-resources",
+    "es": "easytv-resources"
+  },
+  "description": {
+    "en": "Supporting research resources associated with the EASYTV project.",
+    "es": "Recursos de apoyo a la investigación asociados al proyecto EASYTV."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/easytv-resources",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/easytv-resources",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "easytv-resources",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "perl",
+    "shell",
+    "batchfile"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "perl",
+    "shell",
+    "batchfile"
+  ],
+  "repositoryUpdatedAt": "2020-08-17",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/easytv-resources/tree/master/README.md"
+}

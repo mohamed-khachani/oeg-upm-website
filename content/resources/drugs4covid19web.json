@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "drugs4covid19web",
+  "slug": "drugs4covid19web",
+  "title": {
+    "en": "drugs4covid19web",
+    "es": "drugs4covid19web"
+  },
+  "description": {
+    "en": "Website source and presentation resources for Drugs4Covid.",
+    "es": "Código del sitio web y recursos de presentación de Drugs4Covid."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/drugs4covid19web",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/drugs4covid19web",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "drugs4covid19web",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "javascript",
+    "html",
+    "css",
+    "less",
+    "shell"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "javascript",
+    "html",
+    "css",
+    "less",
+    "shell"
+  ],
+  "repositoryUpdatedAt": "2020-10-23",
+  "repositoryStatus": null
+}

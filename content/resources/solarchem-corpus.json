@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "solarchem-corpus",
+  "slug": "solarchem-corpus",
+  "title": {
+    "en": "solarchem-corpus",
+    "es": "solarchem-corpus"
+  },
+  "description": {
+    "en": "A scientific corpus for evaluating question answering in solar chemistry.",
+    "es": "Un corpus científico para evaluar sistemas de respuesta a preguntas en química solar."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/solarchem-corpus",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/solarchem-corpus",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "solarchem-corpus",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "jupyter notebook",
+    "python"
+  ],
+  "repositoryStars": 2,
+  "repositoryReleases": 1,
+  "keywords": [
+    "software",
+    "jupyter notebook",
+    "python"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2026-10-30",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/solarchem-corpus/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/solarchem-corpus/releases"
+}

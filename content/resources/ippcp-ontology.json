@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "ippcp-ontology",
+  "slug": "ippcp-ontology",
+  "title": {
+    "en": "IPPCP-Ontology",
+    "es": "IPPCP-Ontology"
+  },
+  "description": {
+    "en": "An ontology for representing emissions data from the city of Zaragoza.",
+    "es": "Una ontología para representar datos de emisiones de la ciudad de Zaragoza."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/IPPCP-Ontology",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/IPPCP-Ontology",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "IPPCP-Ontology",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "ontology"
+  ],
+  "license": "Creative Commons Attribution Share Alike 4.0 International",
+  "repositoryUpdatedAt": "2026-07-30",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/IPPCP-Ontology/tree/main/README.md"
+}

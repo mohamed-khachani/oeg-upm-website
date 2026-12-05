@@ -29,3 +29,31 @@ Revisión bibliográfica realizada el 5 de diciembre de 2026. El catálogo conti
 - No se asignan fechas completas cuando solo se conoce el mes o el año.
 - Crossref se utilizó como contraste adicional de metadatos. Algunas peticiones devolvieron HTTP 429; en esos casos se utilizaron directamente las páginas de editorial o conferencia ya citadas.
 - No se incorporan contadores de citas, indicadores de impacto ni artículos que solo figuran como «to appear» sin una publicación confirmada.
+
+
+## Resúmenes académicos ampliados
+
+Los 16 registros incluyen ahora `abstract.en` y `abstract.es`, de entre 161 y 177 palabras por idioma. Son explicaciones editoriales originales del contexto, enfoque, contribución y alcance del trabajo. **No son una reproducción literal de los abstracts de sus autores**; la interfaz debe presentarlos como «Resumen académico» o una denominación equivalente. Las descripciones breves para listados se mantienen separadas.
+
+Para ampliar las explicaciones se consultaron también fuentes técnicas primarias relacionadas, además del artículo y los registros ya citados:
+
+| Trabajo | Documentación primaria complementaria |
+|---|---|
+| Revisión de LLMs | [Repositorio de selección de artículos y extracción de datos](https://github.com/oeg-upm/llm4oe-slr), con las tablas de cribado y las tareas analizadas. |
+| Anotaciones científicas | [Código del análisis](https://github.com/kuefmz/skg_metadata_comparative_analysis), [datos citados por el artículo](https://doi.org/10.5281/zenodo.16422144) y [página de publicaciones de la coautora](https://jeniferciuciukiss.com/publications/). |
+| Metadatos de software | [Software de cuantificación de metadatos](https://github.com/Anas-Elhounsri/Metadata-Adoption-Quantify) y sus preguntas de investigación y flujo de procesamiento. |
+| Construcción RDF-star | [Proyecto Morph-KGC](https://github.com/morph-kgc/morph-kgc) y manuscrito de autor de la publicación, junto con el registro del volumen final. |
+| Panorama de LLMs | [Registro UPM](https://oa.upm.es/84533/) y artículo completo en CEUR; contexto del ciclo de desarrollo en [LOT](https://lot.linkeddata.es/). |
+| Ontologías FAIR desde el diseño | [LOT](https://lot.linkeddata.es/) y [documentación de herramientas FAIR-IMPACT](https://fair-impact.eu/fair-assessment-tools), para contextualizar las actividades y prácticas que compara el artículo. |
+| Marco LOT | [Descripción oficial de las cuatro actividades](https://lot.linkeddata.es/) y documentación del proyecto asociada a la publicación. |
+| FOOPS! | [Implementación oficial](https://github.com/oeg-upm/fair_ontologies) y [descripción de evaluación FAIR-IMPACT](https://fair-impact.eu/fair-assessment-tools). Los números de pruebas de versiones recientes no se atribuyen al artículo de 2021. |
+| Astrea | [Repositorio oficial](https://github.com/oeg-upm/astrea), con mapeos, consultas y documentación del software, además del artículo completo en PMC. |
+| Themis | [Repositorio oficial](https://github.com/oeg-upm/Themis), entradas, salidas e intercambio de pruebas, además de la publicación de SEKE. |
+| OnToology | [Repositorio oficial](https://github.com/OnToology/OnToology), documentación e integración de herramientas, además del artículo y el manuscrito de autor. |
+| WIDOCO | [Repositorio oficial](https://github.com/dgarijo/Widoco), descripción de generación y personalización de documentación, además del manuscrito del artículo de ISWC. |
+| SSN | [Informe final del W3C de 2011](https://www.w3.org/2005/Incubator/ssn/XGR-ssn-20110628/), con diseño, módulos y casos de uso del modelo descrito en la publicación. No se confunde con revisiones posteriores del estándar. |
+| Cinco retos de la Sensor Web | [Artículo de la revista](https://www.semantic-web-journal.net/sites/default/files/51_44.pdf) y descripción de investigación sobre integración de datos y sensores de la copia local facilitada de OEG. |
+| Localización de ontologías | [Artículo y registro institucional](https://investigacion.ucuenca.edu.ec/en/publications/ontology-localization-3/), el trabajo relacionado [A Note on Ontology Localization](https://oa.upm.es/5178/1/A_Note_on_Ontology_Localization.pdf) y la documentación de LabelTranslator de la copia local. |
+| Benchmarking | La página editorial de IOS Press no estuvo accesible. Se consultó la descripción bibliográfica publicada y la [tesis de 2008 cargada por el propio autor](https://www.researchgate.net/publication/49911240_Benchmarking_Semantic_Web_Technology), junto con la información original del perfil de Raúl García-Castro y los materiales del proyecto Knowledge Web. Se mantienen los metadatos del libro de 2010; no se presenta la tesis como si fuera esa edición editorial. |
+
+Se han actualizado únicamente las referencias internas de autoría con identidad comprobada: Andrea Cimmino (`acimmino`), Elvira Amador-Domínguez (`eamador`) y Julián Arenas-Guerrero (`jarenas`). No se ha vinculado a Ziyuan Wang con el perfil ambiguo de Clark Wang ni se han creado perfiles adicionales para autores externos.

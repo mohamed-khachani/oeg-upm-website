@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "jarsomatic",
+  "slug": "jarsomatic",
+  "title": {
+    "en": "Jarsomatic",
+    "es": "Jarsomatic"
+  },
+  "description": {
+    "en": "Repository-triggered execution of applications when selected files change.",
+    "es": "Ejecución de aplicaciones vinculada a cambios en archivos de un repositorio."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/Jarsomatic",
+  "photo": "/media/software-catalog/jarsomatic.png",
+  "repositoryUrl": "https://github.com/oeg-upm/Jarsomatic",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "Jarsomatic",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "html"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 1,
+  "keywords": [
+    "software",
+    "python",
+    "html"
+  ],
+  "license": "GNU General Public License v2.0",
+  "repositoryUpdatedAt": "2021-06-02",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/Jarsomatic/tree/master/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/Jarsomatic/releases"
+}

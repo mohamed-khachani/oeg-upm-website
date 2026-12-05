@@ -38,7 +38,9 @@
   "pages": "14-28",
   "publisher": "CEUR-WS.org",
   "links": {
-    "paper": "https://ceur-ws.org/Vol-4065/paper02.pdf"
+    "paper": "https://ceur-ws.org/Vol-4065/paper02.pdf",
+    "repository": "https://github.com/kuefmz/skg_metadata_comparative_analysis",
+    "dataset": "https://doi.org/10.5281/zenodo.16422144"
   },
   "keywords": {
     "en": [
@@ -49,5 +51,9 @@
       "Grafos de conocimiento científico",
       "Calidad de metadatos"
     ]
+  },
+  "abstract": {
+    "en": "Scientific knowledge graphs help researchers discover and relate publications, but their subject annotations do not necessarily describe the same paper in the same way. This study compares how ORKG, OpenAlex, OpenAIRE and Papers with Code categorize a curated collection of 70 AI-related publications. It distinguishes differences in annotation coverage from differences in terminology, level of detail and semantic correctness.\n\nThe analysis combines quantitative comparison with manual examination of titles and abstracts. A gold-standard dataset supports the assessment of precision, recall and recurring annotation problems, while the released analysis code makes the comparisons inspectable. The findings expose a trade-off between broad automated coverage and more selective human curation: additional labels do not by themselves establish that a paper has been described more accurately. The contribution is a documented comparison and a practical classification of inconsistencies that can inform interoperable scholarly services. Because the evaluation concerns a bounded AI-focused sample, it should not be read as a universal ranking of the knowledge graphs across every research discipline.",
+    "es": "Los grafos de conocimiento científico facilitan descubrir y relacionar publicaciones, pero sus anotaciones temáticas no siempre describen de la misma manera un artículo. Este estudio compara cómo ORKG, OpenAlex, OpenAIRE y Papers with Code clasifican una colección curada de 70 trabajos de inteligencia artificial. Distingue la ausencia de anotaciones de otros problemas, como diferencias terminológicas, variaciones en el nivel de detalle y asignaciones semánticamente incorrectas.\n\nEl análisis combina métricas cuantitativas con la revisión manual de títulos y resúmenes. Un conjunto de referencia permite estudiar precisión, cobertura y errores recurrentes, mientras que el código publicado facilita inspeccionar las comparaciones. Los resultados muestran la tensión entre la cobertura amplia de los procesos automáticos y una curación humana más selectiva: tener más etiquetas no garantiza describir mejor una publicación. La contribución consiste en una comparación documentada y una clasificación práctica de inconsistencias para mejorar servicios académicos interoperables. Al centrarse en una muestra acotada de inteligencia artificial, el trabajo no constituye una clasificación universal de los grafos para todas las disciplinas."
   }
 }

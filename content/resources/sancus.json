@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "sancus",
+  "slug": "sancus",
+  "title": {
+    "en": "Sancus",
+    "es": "Sancus"
+  },
+  "description": {
+    "en": "Framework resources associated with fonts, CSS and SVG interfaces.",
+    "es": "Recursos de framework asociados a fuentes e interfaces CSS y SVG."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/Sancus",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/Sancus",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "Sancus",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "css",
+    "java",
+    "html",
+    "antlr",
+    "javascript"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "css",
+    "java",
+    "html",
+    "antlr",
+    "javascript"
+  ],
+  "license": "MIT License",
+  "repositoryUpdatedAt": "2026-03-01",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/Sancus/tree/main/README.md"
+}

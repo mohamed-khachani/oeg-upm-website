@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "articulos-html-enlazado",
+  "slug": "articulos-html-enlazado",
+  "title": {
+    "en": "Articulos-HTML-Enlazado",
+    "es": "Articulos-HTML-Enlazado"
+  },
+  "description": {
+    "en": "Academic project resources for converting scientific papers into linked HTML.",
+    "es": "Recursos de un proyecto académico para convertir artículos científicos en HTML enlazado."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/Articulos-HTML-Enlazado",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/Articulos-HTML-Enlazado",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "Articulos-HTML-Enlazado",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html",
+    "tex",
+    "python"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 3,
+  "keywords": [
+    "software",
+    "html",
+    "tex",
+    "python"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2025-07-02",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/Articulos-HTML-Enlazado/tree/master/docs",
+  "downloadUrl": "https://github.com/oeg-upm/Articulos-HTML-Enlazado/releases"
+}

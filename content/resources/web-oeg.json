@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "web-oeg",
+  "slug": "web-oeg",
+  "title": {
+    "en": "web-oeg",
+    "es": "web-oeg"
+  },
+  "description": {
+    "en": "Source code from an earlier version of the OEG website.",
+    "es": "Código fuente de una versión anterior del sitio web de OEG."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/web-oeg",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/web-oeg",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "web-oeg",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html",
+    "tex",
+    "css",
+    "javascript",
+    "php"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 1,
+  "keywords": [
+    "software",
+    "html",
+    "tex",
+    "css",
+    "javascript",
+    "php"
+  ],
+  "repositoryUpdatedAt": "2026-10-29",
+  "repositoryStatus": null,
+  "downloadUrl": "https://github.com/oeg-upm/web-oeg/releases"
+}

@@ -7,10 +7,10 @@
     "es": "Helio"
   },
   "description": {
-    "en": "Semantic data integration from heterogeneous sources through a common knowledge representation.",
-    "es": "Integración semántica de fuentes heterogéneas mediante una representación común del conocimiento."
+    "en": "A framework for integrating heterogeneous sources and publishing linked RDF data.",
+    "es": "Un framework para integrar fuentes heterogéneas y publicar datos RDF enlazados."
   },
-  "source": "https://www.upm.es/recursosidi/map/ontology-engineering-group/",
+  "source": "https://github.com/oeg-upm/software_catalog",
   "researchAreaIds": [
     "data-integration"
   ],
@@ -19,5 +19,24 @@
   "featured": false,
   "type": "software",
   "url": "https://helio.linkeddata.es/",
-  "photo": null
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/helio",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "helio",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html"
+  ],
+  "repositoryStars": 7,
+  "repositoryReleases": 4,
+  "keywords": [
+    "software",
+    "html"
+  ],
+  "repositoryUpdatedAt": "2025-04-29",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/helio/tree/master/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/helio/releases"
 }

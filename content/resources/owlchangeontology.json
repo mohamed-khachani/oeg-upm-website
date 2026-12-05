@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "owlchangeontology",
+  "slug": "owlchangeontology",
+  "title": {
+    "en": "OWLChangeOntology",
+    "es": "OWLChangeOntology"
+  },
+  "description": {
+    "en": "A vocabulary for representing changes to OWL ontologies.",
+    "es": "Un vocabulario para representar cambios en ontologías OWL."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/OWLChangeOntology",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/OWLChangeOntology",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "OWLChangeOntology",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 6,
+  "repositoryReleases": 1,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "repositoryUpdatedAt": "2026-10-31",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/OWLChangeOntology/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/OWLChangeOntology/releases"
+}

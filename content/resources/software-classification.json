@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "software-classification",
+  "slug": "software-classification",
+  "title": {
+    "en": "software_classification",
+    "es": "software_classification"
+  },
+  "description": {
+    "en": "Corpus-building and classification resources for research-software categories.",
+    "es": "Recursos de construcción de corpus y clasificación de categorías de software de investigación."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/software_classification",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/software_classification",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "software_classification",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 1,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2024-11-11",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/software_classification/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/software_classification/releases"
+}

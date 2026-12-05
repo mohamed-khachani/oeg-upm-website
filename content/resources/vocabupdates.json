@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "vocabupdates",
+  "slug": "vocabupdates",
+  "title": {
+    "en": "vocabUpdates",
+    "es": "vocabUpdates"
+  },
+  "description": {
+    "en": "Submission resources for adding ontologies to the linkeddata.es vocabulary catalogue.",
+    "es": "Recursos de incorporación de ontologías al catálogo de vocabularios de linkeddata.es."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/vocabUpdates",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/vocabUpdates",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "vocabUpdates",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "ontology"
+  ],
+  "repositoryUpdatedAt": "2018-07-31",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/vocabUpdates/tree/master/README.md"
+}

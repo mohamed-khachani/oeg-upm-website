@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "agora-wot",
+  "slug": "agora-wot",
+  "title": {
+    "en": "agora-wot",
+    "es": "agora-wot"
+  },
+  "description": {
+    "en": "Python tools for describing and discovering resources on the Web of Things.",
+    "es": "Herramientas Python para describir y descubrir recursos en la Web de las Cosas."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/agora-wot",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/agora-wot",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "agora-wot",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2018-04-10",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/agora-wot/tree/master/README.md"
+}

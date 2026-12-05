@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "beto-covid-sentiment-analysis",
+  "slug": "beto-covid-sentiment-analysis",
+  "title": {
+    "en": "beto-covid-sentiment-analysis",
+    "es": "beto-covid-sentiment-analysis"
+  },
+  "description": {
+    "en": "Sentiment-analysis experiments applying the Spanish BETO language model to COVID-related material.",
+    "es": "Experimentos de análisis de sentimiento con el modelo BETO en español sobre materiales de COVID."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/beto-covid-sentiment-analysis",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/beto-covid-sentiment-analysis",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "beto-covid-sentiment-analysis",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "license": "MIT License",
+  "repositoryUpdatedAt": "2022-01-01",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/beto-covid-sentiment-analysis/tree/main/README.md"
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "solar-qa-eval",
+  "slug": "solar-qa-eval",
+  "title": {
+    "en": "solar-qa-eval",
+    "es": "solar-qa-eval"
+  },
+  "description": {
+    "en": "Evaluation resources for question answering in solar chemistry.",
+    "es": "Recursos de evaluación de respuesta a preguntas en química solar."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/solar-qa-eval",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/solar-qa-eval",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "solar-qa-eval",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "jupyter notebook",
+    "python",
+    "shell"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "jupyter notebook",
+    "python",
+    "shell"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2024-12-20",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/solar-qa-eval/tree/main/README.md"
+}

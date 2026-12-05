@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "ner4soft",
+  "slug": "ner4soft",
+  "title": {
+    "en": "ner4soft",
+    "es": "ner4soft"
+  },
+  "description": {
+    "en": "Corpora and experiments for named-entity recognition in code repositories and README files.",
+    "es": "Corpus y experimentos de reconocimiento de entidades en repositorios de código y archivos README."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/ner4soft",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/ner4soft",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "ner4soft",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "java",
+    "python",
+    "dockerfile"
+  ],
+  "repositoryStars": 2,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "java",
+    "python",
+    "dockerfile"
+  ],
+  "repositoryUpdatedAt": "2024-01-26",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/ner4soft/tree/main/README.md"
+}

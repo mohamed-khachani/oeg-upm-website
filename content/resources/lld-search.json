@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "lld-search",
+  "slug": "lld-search",
+  "title": {
+    "en": "LLD-Search",
+    "es": "LLD-Search"
+  },
+  "description": {
+    "en": "A search interface over multilingual dictionaries represented as Linked Data.",
+    "es": "Una interfaz de búsqueda sobre diccionarios multilingües representados como Linked Data."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/LLD-Search",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/LLD-Search",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "LLD-Search",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "java",
+    "html",
+    "javascript",
+    "css"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "java",
+    "html",
+    "javascript",
+    "css"
+  ],
+  "repositoryUpdatedAt": "2016-09-15",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/LLD-Search/tree/master/README.md"
+}

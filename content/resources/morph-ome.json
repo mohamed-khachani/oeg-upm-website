@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "morph-ome",
+  "slug": "morph-ome",
+  "title": {
+    "en": "Morph-OME",
+    "es": "Morph-OME"
+  },
+  "description": {
+    "en": "A browser-based editor for creating mappings between data and semantic models.",
+    "es": "Un editor web para crear mapeos entre datos y modelos semánticos."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "data-integration"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/Morph-OME",
+  "photo": "/media/software-catalog/morph-ome.png",
+  "repositoryUrl": "https://github.com/oeg-upm/Morph-OME",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "Morph-OME",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "html",
+    "shell",
+    "dockerfile"
+  ],
+  "repositoryStars": 12,
+  "repositoryReleases": 3,
+  "keywords": [
+    "software",
+    "python",
+    "html",
+    "shell",
+    "dockerfile"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2026-09-24",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/Morph-OME/tree/master/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/Morph-OME/releases"
+}

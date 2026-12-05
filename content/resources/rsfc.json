@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "rsfc",
+  "slug": "rsfc",
+  "title": {
+    "en": "rsfc",
+    "es": "rsfc"
+  },
+  "description": {
+    "en": "Research Software FAIRness Checks for assessing research software practices.",
+    "es": "Research Software FAIRness Checks para evaluar prácticas de software de investigación."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "semantic-science"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/rsfc",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/rsfc",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "rsfc",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "jinja",
+    "shell",
+    "dockerfile"
+  ],
+  "repositoryStars": 4,
+  "repositoryReleases": 22,
+  "keywords": [
+    "software",
+    "python",
+    "jinja",
+    "shell",
+    "dockerfile"
+  ],
+  "license": "MIT License",
+  "repositoryUpdatedAt": "2026-11-11",
+  "repositoryStatus": "active",
+  "status": "active",
+  "documentationUrl": "https://github.com/oeg-upm/rsfc/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/rsfc/releases"
+}

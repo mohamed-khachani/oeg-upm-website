@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "kgc-tutorial-iswc2020",
+  "slug": "kgc-tutorial-iswc2020",
+  "title": {
+    "en": "kgc-tutorial-iswc2020",
+    "es": "kgc-tutorial-iswc2020"
+  },
+  "description": {
+    "en": "Hands-on materials for the ISWC 2020 knowledge-graph construction tutorial.",
+    "es": "Materiales prácticos del tutorial de construcción de grafos de ISWC 2020."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/kgc-tutorial-iswc2020",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/kgc-tutorial-iswc2020",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "kgc-tutorial-iswc2020",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html",
+    "tex",
+    "shell"
+  ],
+  "repositoryStars": 5,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "html",
+    "tex",
+    "shell"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2023-10-17",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/kgc-tutorial-iswc2020/tree/master/README.md"
+}

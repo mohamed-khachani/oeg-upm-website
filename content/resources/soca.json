@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "soca",
+  "slug": "soca",
+  "title": {
+    "en": "soca",
+    "es": "soca"
+  },
+  "description": {
+    "en": "Tools for building browsable software catalogues from an organisation’s repositories.",
+    "es": "Herramientas para crear catálogos navegables de software a partir de repositorios de una organización."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/soca",
+  "photo": "/media/software-catalog/soca.png",
+  "repositoryUrl": "https://github.com/oeg-upm/soca",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "soca",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html",
+    "python",
+    "javascript",
+    "css",
+    "shell",
+    "dockerfile"
+  ],
+  "repositoryStars": 18,
+  "repositoryReleases": 3,
+  "keywords": [
+    "software",
+    "html",
+    "python",
+    "javascript",
+    "css",
+    "shell",
+    "dockerfile"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2026-11-03",
+  "repositoryStatus": "active",
+  "status": "active",
+  "documentationUrl": "https://github.com/oeg-upm/soca/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/soca/releases"
+}

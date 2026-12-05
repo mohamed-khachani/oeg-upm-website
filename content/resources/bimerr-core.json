@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "bimerr-core",
+  "slug": "bimerr-core",
+  "title": {
+    "en": "bimerr-core",
+    "es": "bimerr-core"
+  },
+  "description": {
+    "en": "Core semantic-model resources for the BIMERR project.",
+    "es": "Recursos centrales de modelado semántico del proyecto BIMERR."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/bimerr-core",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/bimerr-core",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "bimerr-core",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software"
+  ],
+  "repositoryUpdatedAt": "2019-12-03",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/bimerr-core/tree/master/README.md"
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "auroral-biomass-ontology",
+  "slug": "auroral-biomass-ontology",
+  "title": {
+    "en": "auroral-biomass-ontology",
+    "es": "auroral-biomass-ontology"
+  },
+  "description": {
+    "en": "A AURORAL semantic vocabulary describing biomass.",
+    "es": "Un vocabulario semántico de AURORAL para describir biomasa."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/auroral-biomass-ontology",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/auroral-biomass-ontology",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "auroral-biomass-ontology",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 2,
+  "repositoryReleases": 3,
+  "keywords": [
+    "ontology"
+  ],
+  "repositoryUpdatedAt": "2026-06-18",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/auroral-biomass-ontology/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/auroral-biomass-ontology/releases"
+}

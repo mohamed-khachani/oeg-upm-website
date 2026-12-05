@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "coraq",
+  "slug": "coraq",
+  "title": {
+    "en": "coraq",
+    "es": "coraq"
+  },
+  "description": {
+    "en": "Research resources for conversational question answering over open resources.",
+    "es": "Recursos de investigación para respuesta conversacional a preguntas sobre recursos abiertos."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/coraq",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/coraq",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "coraq",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "html"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2025-09-12",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/coraq/tree/main/README.md"
+}

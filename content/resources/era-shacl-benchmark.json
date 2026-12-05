@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "era-shacl-benchmark",
+  "slug": "era-shacl-benchmark",
+  "title": {
+    "en": "ERA-SHACL-Benchmark",
+    "es": "ERA-SHACL-Benchmark"
+  },
+  "description": {
+    "en": "A benchmark for SHACL and SPARQL validation workflows.",
+    "es": "Un benchmark de procesos de validación con SHACL y SPARQL."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/ERA-SHACL-Benchmark",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/ERA-SHACL-Benchmark",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "ERA-SHACL-Benchmark",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "java",
+    "python",
+    "shell",
+    "dockerfile",
+    "c#"
+  ],
+  "repositoryStars": 5,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "java",
+    "python",
+    "shell",
+    "dockerfile",
+    "c#"
+  ],
+  "repositoryUpdatedAt": "2026-11-09",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/ERA-SHACL-Benchmark/tree/main/README.md"
+}

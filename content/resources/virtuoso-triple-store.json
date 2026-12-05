@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "virtuoso-triple-store",
+  "slug": "virtuoso-triple-store",
+  "title": {
+    "en": "virtuoso-triple-store",
+    "es": "virtuoso-triple-store"
+  },
+  "description": {
+    "en": "Deployment and integration resources associated with a Virtuoso triple store.",
+    "es": "Recursos de despliegue e integración asociados a un almacén de triples Virtuoso."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/virtuoso-triple-store",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/virtuoso-triple-store",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "virtuoso-triple-store",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "repositoryUpdatedAt": "2026-01-19",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/virtuoso-triple-store/tree/main/readme.md"
+}

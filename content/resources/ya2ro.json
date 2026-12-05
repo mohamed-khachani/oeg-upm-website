@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "ya2ro",
+  "slug": "ya2ro",
+  "title": {
+    "en": "ya2ro",
+    "es": "ya2ro"
+  },
+  "description": {
+    "en": "Creation of research objects from compact YAML descriptions and linked research resources.",
+    "es": "Creación de objetos de investigación desde descripciones YAML y recursos científicos enlazados."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "semantic-science"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/ya2ro",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/ya2ro",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "ya2ro",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html",
+    "python",
+    "dockerfile"
+  ],
+  "repositoryStars": 6,
+  "repositoryReleases": 5,
+  "keywords": [
+    "software",
+    "html",
+    "python",
+    "dockerfile"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2025-08-02",
+  "repositoryStatus": "active",
+  "status": "active",
+  "documentationUrl": "https://github.com/oeg-upm/ya2ro/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/ya2ro/releases"
+}

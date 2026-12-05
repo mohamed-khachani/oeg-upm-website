@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "declarative-functions",
+  "slug": "declarative-functions",
+  "title": {
+    "en": "declarative-functions",
+    "es": "declarative-functions"
+  },
+  "description": {
+    "en": "Definitions of declarative functions using the Function Ontology.",
+    "es": "Definiciones de funciones declarativas mediante Function Ontology."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/declarative-functions",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/declarative-functions",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "declarative-functions",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software"
+  ],
+  "license": "MIT License",
+  "repositoryUpdatedAt": "2019-11-06",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/declarative-functions/tree/master/README.md"
+}

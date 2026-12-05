@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "oeg-upm-github-io",
+  "slug": "oeg-upm-github-io",
+  "title": {
+    "en": "oeg-upm.github.io",
+    "es": "oeg-upm.github.io"
+  },
+  "description": {
+    "en": "Source materials for the OEG development website.",
+    "es": "Materiales de código fuente del sitio web de desarrollo de OEG."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "website",
+  "url": "https://github.com/oeg-upm/oeg-upm.github.io",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/oeg-upm.github.io",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "oeg-upm.github.io",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "web",
+    "html"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2015-03-08",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/oeg-upm.github.io/tree/master/README.md"
+}

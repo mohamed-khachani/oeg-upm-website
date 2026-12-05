@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "software-mentions-benchmark",
+  "slug": "software-mentions-benchmark",
+  "title": {
+    "en": "software_mentions_benchmark",
+    "es": "software_mentions_benchmark"
+  },
+  "description": {
+    "en": "A benchmark for evaluating identification of software mentions.",
+    "es": "Un benchmark para evaluar la identificación de menciones de software."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/software_mentions_benchmark",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/software_mentions_benchmark",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "software_mentions_benchmark",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "repositoryUpdatedAt": "2024-10-18",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/software_mentions_benchmark/tree/master/README.md"
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "things-manager-platform",
+  "slug": "things-manager-platform",
+  "title": {
+    "en": "things-manager-platform",
+    "es": "things-manager-platform"
+  },
+  "description": {
+    "en": "Implementation resources for the Things Manager platform.",
+    "es": "Recursos de implementación de la plataforma Things Manager."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/things-manager-platform",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/things-manager-platform",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "things-manager-platform",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "java"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 3,
+  "keywords": [
+    "software",
+    "java"
+  ],
+  "repositoryUpdatedAt": "2022-01-10",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/things-manager-platform/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/things-manager-platform/releases"
+}

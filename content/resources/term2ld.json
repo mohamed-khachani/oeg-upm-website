@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "term2ld",
+  "slug": "term2ld",
+  "title": {
+    "en": "term2LD",
+    "es": "term2LD"
+  },
+  "description": {
+    "en": "Tools for converting terminology resources into linked, interoperable representations.",
+    "es": "Herramientas para convertir recursos terminológicos en representaciones enlazadas e interoperables."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/term2LD",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/term2LD",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "term2LD",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "jupyter notebook"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "jupyter notebook"
+  ],
+  "repositoryUpdatedAt": "2024-10-14",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/term2LD/tree/main/README.md"
+}

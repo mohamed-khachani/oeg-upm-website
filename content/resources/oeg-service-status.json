@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "oeg-service-status",
+  "slug": "oeg-service-status",
+  "title": {
+    "en": "oeg-service-status",
+    "es": "oeg-service-status"
+  },
+  "description": {
+    "en": "Website resources for monitoring the availability of OEG services.",
+    "es": "Recursos web para supervisar la disponibilidad de los servicios de OEG."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/oeg-service-status",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/oeg-service-status",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "oeg-service-status",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html",
+    "python"
+  ],
+  "repositoryStars": 2,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "html",
+    "python"
+  ],
+  "license": "MIT License",
+  "repositoryUpdatedAt": "2026-11-06",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/oeg-service-status/tree/main/README.md"
+}

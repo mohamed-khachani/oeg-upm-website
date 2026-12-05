@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "ontologia-miurba",
+  "slug": "ontologia-miurba",
+  "title": {
+    "en": "ontologia-miUrba",
+    "es": "ontologia-miUrba"
+  },
+  "description": {
+    "en": "A semantic model for describing residential communities and comparing service costs.",
+    "es": "Un modelo semántico para describir comunidades de vecinos y comparar costes de servicios."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/ontologia-miUrba",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/ontologia-miUrba",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "ontologia-miUrba",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "ontology"
+  ],
+  "license": "Creative Commons Attribution Share Alike 4.0 International",
+  "repositoryUpdatedAt": "2026-08-21",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/ontologia-miUrba/tree/main/README.md"
+}

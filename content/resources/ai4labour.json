@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "ai4labour",
+  "slug": "ai4labour",
+  "title": {
+    "en": "ai4labour",
+    "es": "ai4labour"
+  },
+  "description": {
+    "en": "A web demonstration associated with the AI4Labour project.",
+    "es": "Una demostración web asociada al proyecto AI4Labour."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/ai4labour",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/ai4labour",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "ai4labour",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html",
+    "java",
+    "css",
+    "javascript",
+    "shell"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "html",
+    "java",
+    "css",
+    "javascript",
+    "shell"
+  ],
+  "license": "MIT License",
+  "repositoryUpdatedAt": "2025-09-15",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/ai4labour/tree/main/README.md"
+}

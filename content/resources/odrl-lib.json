@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "odrl-lib",
+  "slug": "odrl-lib",
+  "title": {
+    "en": "odrl-lib",
+    "es": "odrl-lib"
+  },
+  "description": {
+    "en": "A Java dependency implementing concepts from the ODRL policy specification.",
+    "es": "Una dependencia Java que implementa conceptos de la especificación de políticas ODRL."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/odrl-lib",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/odrl-lib",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "odrl-lib",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "java",
+    "freemarker"
+  ],
+  "repositoryStars": 2,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "java",
+    "freemarker"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2025-08-12",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/odrl-lib/tree/main/README.md"
+}

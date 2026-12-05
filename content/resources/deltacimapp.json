@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "deltacimapp",
+  "slug": "deltacimapp",
+  "title": {
+    "en": "DeltaCimApp",
+    "es": "DeltaCimApp"
+  },
+  "description": {
+    "en": "Web-application presentation resources associated with DELTA CIM.",
+    "es": "Recursos de presentación de aplicación web asociados a DELTA CIM."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/DeltaCimApp",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/DeltaCimApp",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "DeltaCimApp",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "javascript",
+    "css",
+    "java",
+    "html",
+    "python",
+    "scss",
+    "r"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 8,
+  "keywords": [
+    "software",
+    "javascript",
+    "css",
+    "java",
+    "html",
+    "python",
+    "scss",
+    "r"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2021-02-01",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/DeltaCimApp/tree/master/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/DeltaCimApp/releases"
+}

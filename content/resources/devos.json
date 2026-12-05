@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "devos",
+  "slug": "devos",
+  "title": {
+    "en": "Devos",
+    "es": "Devos"
+  },
+  "description": {
+    "en": "A tool for producing compact overviews of an ontology.",
+    "es": "Una herramienta para generar una visión sintética de una ontología."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/Devos",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/Devos",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "Devos",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "html",
+    "css"
+  ],
+  "repositoryStars": 3,
+  "repositoryReleases": 2,
+  "keywords": [
+    "software",
+    "python",
+    "html",
+    "css"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2023-02-07",
+  "repositoryStatus": null,
+  "version": "v1.0.1",
+  "documentationUrl": "https://github.com/oeg-upm/Devos/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/Devos/releases"
+}

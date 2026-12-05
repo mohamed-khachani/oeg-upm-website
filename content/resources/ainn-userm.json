@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "ainn-userm",
+  "slug": "ainn-userm",
+  "title": {
+    "en": "ainn-userm",
+    "es": "ainn-userm"
+  },
+  "description": {
+    "en": "A user-management microservice for AI.nnotation.",
+    "es": "Un microservicio de gestión de usuarios para AI.nnotation."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/ainn-userm",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/ainn-userm",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "ainn-userm",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "go",
+    "shell"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "go",
+    "shell"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2018-08-13",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/ainn-userm/tree/master/README.md"
+}

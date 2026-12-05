@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "tada-entity",
+  "slug": "tada-entity",
+  "title": {
+    "en": "tada-entity",
+    "es": "tada-entity"
+  },
+  "description": {
+    "en": "Semantic annotation of columns containing entities in tabular datasets.",
+    "es": "Anotación semántica de columnas de entidades en conjuntos de datos tabulares."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/tada-entity",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/tada-entity",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "tada-entity",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "html",
+    "shell"
+  ],
+  "repositoryStars": 2,
+  "repositoryReleases": 1,
+  "keywords": [
+    "software",
+    "python",
+    "html",
+    "shell"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2022-02-28",
+  "repositoryStatus": null,
+  "version": "v2.0",
+  "documentationUrl": "https://github.com/oeg-upm/tada-entity/tree/master/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/tada-entity/releases"
+}

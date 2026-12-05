@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "lot-resources",
+  "slug": "lot-resources",
+  "title": {
+    "en": "LOT-resources",
+    "es": "LOT-resources"
+  },
+  "description": {
+    "en": "Companion resources for the LOT ontology-development methodology.",
+    "es": "Recursos de apoyo a la metodología LOT de desarrollo de ontologías."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/LOT-resources",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/LOT-resources",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "LOT-resources",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "jupyter notebook",
+    "html",
+    "tex"
+  ],
+  "repositoryStars": 27,
+  "repositoryReleases": 1,
+  "keywords": [
+    "software",
+    "jupyter notebook",
+    "html",
+    "tex"
+  ],
+  "license": "Creative Commons Attribution Share Alike 4.0 International",
+  "repositoryUpdatedAt": "2026-11-01",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/LOT-resources/tree/master/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/LOT-resources/releases"
+}

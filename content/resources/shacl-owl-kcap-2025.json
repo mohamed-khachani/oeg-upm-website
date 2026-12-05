@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "shacl-owl-kcap-2025",
+  "slug": "shacl-owl-kcap-2025",
+  "title": {
+    "en": "shacl-owl-kcap-2025",
+    "es": "shacl-owl-kcap-2025"
+  },
+  "description": {
+    "en": "Examples and tests studying the combined use of OWL and SHACL in ontology development.",
+    "es": "Ejemplos y pruebas sobre el uso combinado de OWL y SHACL en desarrollo de ontologías."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/shacl-owl-kcap-2025",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/shacl-owl-kcap-2025",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "shacl-owl-kcap-2025",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "ontology"
+  ],
+  "license": "Creative Commons Zero v1.0 Universal",
+  "repositoryUpdatedAt": "2025-07-24",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/shacl-owl-kcap-2025/tree/main/README.md"
+}

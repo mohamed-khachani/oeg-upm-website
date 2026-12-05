@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "fair-by-design-web",
+  "slug": "fair-by-design-web",
+  "title": {
+    "en": "fair-by-design-web",
+    "es": "fair-by-design-web"
+  },
+  "description": {
+    "en": "Guided web support for navigating phases of ontology engineering.",
+    "es": "Apoyo web guiado para recorrer las fases de la ingeniería ontológica."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/fair-by-design-web",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/fair-by-design-web",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "fair-by-design-web",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html",
+    "javascript",
+    "css"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 1,
+  "keywords": [
+    "software",
+    "html",
+    "javascript",
+    "css"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2026-05-18",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/fair-by-design-web/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/fair-by-design-web/releases"
+}

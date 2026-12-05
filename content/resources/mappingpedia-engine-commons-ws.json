@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "mappingpedia-engine-commons-ws",
+  "slug": "mappingpedia-engine-commons-ws",
+  "title": {
+    "en": "mappingpedia-engine-commons-ws",
+    "es": "mappingpedia-engine-commons-ws"
+  },
+  "description": {
+    "en": "A MappingPedia component for shared engine components through a web-service interface.",
+    "es": "Un componente de MappingPedia para componentes comunes del motor mediante una interfaz de servicio web."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "data-integration"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/mappingpedia-engine-commons-ws",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/mappingpedia-engine-commons-ws",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "mappingpedia-engine-commons-ws",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "java"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "java"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2018-09-04",
+  "repositoryStatus": null
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "cogito-construction-process-ontology",
+  "slug": "cogito-construction-process-ontology",
+  "title": {
+    "en": "cogito-construction-process-ontology",
+    "es": "cogito-construction-process-ontology"
+  },
+  "description": {
+    "en": "A COGITO semantic vocabulary describing construction processes.",
+    "es": "Un vocabulario semántico de COGITO para describir procesos de construcción."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/cogito-construction-process-ontology",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/cogito-construction-process-ontology",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "cogito-construction-process-ontology",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 1,
+  "keywords": [
+    "ontology"
+  ],
+  "repositoryUpdatedAt": "2022-03-08",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/cogito-construction-process-ontology/tree/master/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/cogito-construction-process-ontology/releases"
+}

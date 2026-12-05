@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "luckylook",
+  "slug": "luckylook",
+  "title": {
+    "en": "LuckyLook",
+    "es": "LuckyLook"
+  },
+  "description": {
+    "en": "A research tool for recommending scientific journals.",
+    "es": "Una herramienta de investigación para recomendar revistas científicas."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/LuckyLook",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/LuckyLook",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "LuckyLook",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "jupyter notebook",
+    "python"
+  ],
+  "repositoryStars": 2,
+  "repositoryReleases": 2,
+  "keywords": [
+    "software",
+    "jupyter notebook",
+    "python"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2025-05-08",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/LuckyLook/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/LuckyLook/releases"
+}

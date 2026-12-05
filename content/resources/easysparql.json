@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "easysparql",
+  "slug": "easysparql",
+  "title": {
+    "en": "easysparql",
+    "es": "easysparql"
+  },
+  "description": {
+    "en": "A Python interface simplifying SPARQL access to knowledge graphs.",
+    "es": "Una interfaz Python para simplificar el acceso SPARQL a grafos de conocimiento."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/easysparql",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/easysparql",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "easysparql",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "shell"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 10,
+  "keywords": [
+    "software",
+    "python",
+    "shell"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2022-06-14",
+  "repositoryStatus": null,
+  "version": "v1.6.2",
+  "documentationUrl": "https://github.com/oeg-upm/easysparql/tree/master/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/easysparql/releases"
+}

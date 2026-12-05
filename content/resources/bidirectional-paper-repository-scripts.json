@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "bidirectional-paper-repository-scripts",
+  "slug": "bidirectional-paper-repository-scripts",
+  "title": {
+    "en": "bidirectional_paper_repository_scripts",
+    "es": "bidirectional_paper_repository_scripts"
+  },
+  "description": {
+    "en": "Scripts and data supporting research into links between papers and software repositories.",
+    "es": "Scripts y datos para investigar los vínculos entre artículos y repositorios de software."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/bidirectional_paper_repository_scripts",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/bidirectional_paper_repository_scripts",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "bidirectional_paper_repository_scripts",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 1,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2023-12-28",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/bidirectional_paper_repository_scripts/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/bidirectional_paper_repository_scripts/releases"
+}

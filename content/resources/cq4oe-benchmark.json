@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "cq4oe-benchmark",
+  "slug": "cq4oe-benchmark",
+  "title": {
+    "en": "cq4oe-benchmark",
+    "es": "cq4oe-benchmark"
+  },
+  "description": {
+    "en": "A benchmark for ontology-engineering tasks expressed through competency questions.",
+    "es": "Un benchmark para tareas de ingeniería ontológica expresadas mediante preguntas de competencia."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/cq4oe-benchmark",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/cq4oe-benchmark",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "cq4oe-benchmark",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "javascript",
+    "python",
+    "html",
+    "jupyter notebook",
+    "python3.10"
+  ],
+  "repositoryStars": 11,
+  "repositoryReleases": 1,
+  "keywords": [
+    "software",
+    "javascript",
+    "python",
+    "html",
+    "jupyter notebook",
+    "python3.10"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2026-12-01",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/cq4oe-benchmark/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/cq4oe-benchmark/releases"
+}

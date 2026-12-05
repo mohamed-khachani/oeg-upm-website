@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "openrefineextension-transformation",
+  "slug": "openrefineextension-transformation",
+  "title": {
+    "en": "OpenRefineExtension_Transformation",
+    "es": "OpenRefineExtension_Transformation"
+  },
+  "description": {
+    "en": "Transformation-extension development resources associated with OpenRefine.",
+    "es": "Recursos de desarrollo de una extensión de transformación asociada a OpenRefine."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/OpenRefineExtension_Transformation",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/OpenRefineExtension_Transformation",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "OpenRefineExtension_Transformation",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "javascript",
+    "html",
+    "java",
+    "css"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "javascript",
+    "html",
+    "java",
+    "css"
+  ],
+  "repositoryUpdatedAt": "2016-10-13",
+  "repositoryStatus": null
+}

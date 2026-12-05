@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "rsecon26-codemeta",
+  "slug": "rsecon26-codemeta",
+  "title": {
+    "en": "rsecon26-codemeta",
+    "es": "rsecon26-codemeta"
+  },
+  "description": {
+    "en": "Workshop website resources for making research software FAIR with CodeMeta.",
+    "es": "Recursos web del taller sobre software de investigación FAIR con CodeMeta."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "semantic-science"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "website",
+  "url": "https://github.com/oeg-upm/rsecon26-codemeta",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/rsecon26-codemeta",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "rsecon26-codemeta",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html",
+    "css"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "web",
+    "html",
+    "css"
+  ],
+  "license": "MIT License",
+  "repositoryUpdatedAt": "2026-09-09",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/rsecon26-codemeta/tree/main/README.md"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "podio",
+  "slug": "podio",
+  "title": {
+    "en": "PODIO",
+    "es": "PODIO"
+  },
+  "description": {
+    "en": "An ontology for describing how political discourse circulates through digital media.",
+    "es": "Una ontología para describir la difusión del discurso político en medios digitales."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/PODIO",
+  "photo": "/media/software-catalog/podio.svg",
+  "repositoryUrl": "https://github.com/oeg-upm/PODIO",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "PODIO",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "jupyter notebook"
+  ],
+  "repositoryStars": 2,
+  "repositoryReleases": 1,
+  "keywords": [
+    "software",
+    "jupyter notebook"
+  ],
+  "license": "Creative Commons Attribution 4.0 International",
+  "repositoryUpdatedAt": "2026-10-27",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/PODIO/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/PODIO/releases"
+}

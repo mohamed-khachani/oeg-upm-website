@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "lincedu-github-io",
+  "slug": "lincedu-github-io",
+  "title": {
+    "en": "lincedu.github.io",
+    "es": "lincedu.github.io"
+  },
+  "description": {
+    "en": "Website source for LINCEDU, the language technologies and knowledge representation education group.",
+    "es": "Código web de LINCEDU, el grupo de innovación educativa en tecnologías del lenguaje y representación del conocimiento."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "website",
+  "url": "https://github.com/lincedu/lincedu.github.io",
+  "photo": null,
+  "repositoryUrl": "https://github.com/lincedu/lincedu.github.io",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "lincedu.github.io",
+  "repositoryOwner": "lincedu",
+  "programmingLanguages": [
+    "html"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "web",
+    "html"
+  ],
+  "repositoryUpdatedAt": "2026-03-28",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/lincedu/lincedu.github.io/tree/main/README.md"
+}

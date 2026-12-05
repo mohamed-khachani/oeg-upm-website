@@ -18,11 +18,12 @@
   "category": "news",
   "status": "published",
   "publishedAt": null,
-  "sourceDate": null,
+  "sourceDate": "Story concerns Desafío Aporta 2017; institutional repost 2017-08-09; original OEG posting date is not stated.",
   "authorIds": [],
   "mentionedPersonIds": [
     "vrodriguez",
     "marianorico"
   ],
-  "photo": null
+  "photo": null,
+  "referenceYear": 2017
 }

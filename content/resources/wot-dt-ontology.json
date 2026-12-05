@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "wot-dt-ontology",
+  "slug": "wot-dt-ontology",
+  "title": {
+    "en": "WoT-DT-ontology",
+    "es": "WoT-DT-ontology"
+  },
+  "description": {
+    "en": "Ontology resources connecting Web of Things descriptions and digital twins.",
+    "es": "Recursos ontológicos que relacionan descripciones de la Web de las Cosas y gemelos digitales."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/WoT-DT-ontology",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/WoT-DT-ontology",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "WoT-DT-ontology",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "ontology",
+    "html"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2024-02-09",
+  "repositoryStatus": null
+}

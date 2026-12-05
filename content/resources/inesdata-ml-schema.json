@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "inesdata-ml-schema",
+  "slug": "inesdata-ml-schema",
+  "title": {
+    "en": "inesdata-ml-schema",
+    "es": "inesdata-ml-schema"
+  },
+  "description": {
+    "en": "A vocabulary for describing datasets and models in INESData.",
+    "es": "Un vocabulario para describir conjuntos de datos y modelos en INESData."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/inesdata-ml-schema",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/inesdata-ml-schema",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "inesdata-ml-schema",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 3,
+  "repositoryReleases": 1,
+  "keywords": [
+    "software"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2026-06-24",
+  "repositoryStatus": "wip",
+  "documentationUrl": "https://github.com/oeg-upm/inesdata-ml-schema/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/inesdata-ml-schema/releases"
+}

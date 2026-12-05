@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "morph-kgc-helm",
+  "slug": "morph-kgc-helm",
+  "title": {
+    "en": "morph-kgc-helm",
+    "es": "morph-kgc-helm"
+  },
+  "description": {
+    "en": "Helm deployment resources for the Morph-KGC knowledge-graph generator.",
+    "es": "Recursos de despliegue con Helm del generador de grafos de conocimiento Morph-KGC."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/morph-kgc/morph-kgc-helm",
+  "photo": null,
+  "repositoryUrl": "https://github.com/morph-kgc/morph-kgc-helm",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "morph-kgc-helm",
+  "repositoryOwner": "morph-kgc",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2024-08-19",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/morph-kgc/morph-kgc-helm/tree/main/README.md"
+}

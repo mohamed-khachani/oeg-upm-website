@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "p2mc",
+  "slug": "p2mc",
+  "title": {
+    "en": "p2mc",
+    "es": "p2mc"
+  },
+  "description": {
+    "en": "A processing pipeline that turns scientific PDF papers into model cards.",
+    "es": "Un proceso de transformación de artículos científicos PDF en fichas de modelos."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/p2mc",
+  "photo": "/media/software-catalog/p2mc.png",
+  "repositoryUrl": "https://github.com/oeg-upm/p2mc",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "p2mc",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "dockerfile",
+    "python3.11"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 1,
+  "keywords": [
+    "software",
+    "python",
+    "dockerfile",
+    "python3.11"
+  ],
+  "license": "MIT License",
+  "repositoryUpdatedAt": "2026-09-07",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/p2mc/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/p2mc/releases"
+}

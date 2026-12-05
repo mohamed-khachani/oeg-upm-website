@@ -7,10 +7,10 @@
     "es": "morph-RDB"
   },
   "description": {
-    "en": "Access relational databases as RDF with R2RML mappings.",
-    "es": "Acceso a bases de datos relacionales como RDF mediante mapeos R2RML."
+    "en": "Virtual access to relational data through RDF and R2RML mappings.",
+    "es": "Acceso virtual a datos relacionales mediante RDF y mapeos R2RML."
   },
-  "source": "https://oeg.fi.upm.es/index.php/en/downloads/",
+  "source": "https://github.com/oeg-upm/software_catalog",
   "researchAreaIds": [
     "data-integration"
   ],
@@ -19,5 +19,35 @@
   "featured": true,
   "type": "software",
   "url": "https://github.com/oeg-upm/morph-rdb",
-  "photo": "/branding/r2o.png"
+  "photo": "/branding/r2o.png",
+  "repositoryUrl": "https://github.com/oeg-upm/morph-rdb",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "morph-rdb",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "scala",
+    "java",
+    "shell",
+    "batchfile",
+    "q",
+    "dockerfile"
+  ],
+  "repositoryStars": 51,
+  "repositoryReleases": 45,
+  "keywords": [
+    "software",
+    "scala",
+    "java",
+    "shell",
+    "batchfile",
+    "q",
+    "dockerfile"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2026-10-30",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/morph-rdb/tree/master/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/morph-rdb/releases"
 }

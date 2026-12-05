@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "morph-kgc-docs",
+  "slug": "morph-kgc-docs",
+  "title": {
+    "en": "morph-kgc-docs",
+    "es": "morph-kgc-docs"
+  },
+  "description": {
+    "en": "Technical documentation for the Morph-KGC knowledge-graph generator.",
+    "es": "Documentación técnica del generador de grafos de conocimiento Morph-KGC."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/morph-kgc/morph-kgc-docs",
+  "photo": null,
+  "repositoryUrl": "https://github.com/morph-kgc/morph-kgc-docs",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "morph-kgc-docs",
+  "repositoryOwner": "morph-kgc",
+  "programmingLanguages": [],
+  "repositoryStars": 1,
+  "repositoryReleases": 3,
+  "keywords": [
+    "software"
+  ],
+  "license": "Creative Commons Attribution Share Alike 4.0 International",
+  "repositoryUpdatedAt": "2026-09-16",
+  "repositoryStatus": null,
+  "version": "2.8.1",
+  "documentationUrl": "https://github.com/morph-kgc/morph-kgc-docs/tree/main/docs",
+  "downloadUrl": "https://github.com/morph-kgc/morph-kgc-docs/releases"
+}

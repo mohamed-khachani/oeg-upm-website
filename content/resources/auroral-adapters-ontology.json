@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "auroral-adapters-ontology",
+  "slug": "auroral-adapters-ontology",
+  "title": {
+    "en": "auroral-adapters-ontology",
+    "es": "auroral-adapters-ontology"
+  },
+  "description": {
+    "en": "A AURORAL semantic vocabulary describing adapters.",
+    "es": "Un vocabulario semántico de AURORAL para describir adaptadores."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/auroral-adapters-ontology",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/auroral-adapters-ontology",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "auroral-adapters-ontology",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 3,
+  "keywords": [
+    "ontology"
+  ],
+  "repositoryUpdatedAt": "2025-02-25",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/auroral-adapters-ontology/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/auroral-adapters-ontology/releases"
+}

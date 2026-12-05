@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "context-builder",
+  "slug": "context-builder",
+  "title": {
+    "en": "context-builder",
+    "es": "context-builder"
+  },
+  "description": {
+    "en": "Context-building research components published in the OEG software catalogue.",
+    "es": "Componentes de investigación para construcción de contextos publicados en el catálogo OEG."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/context-builder",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/context-builder",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "context-builder",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "css",
+    "java",
+    "html"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "css",
+    "java",
+    "html"
+  ],
+  "repositoryUpdatedAt": "2023-02-09",
+  "repositoryStatus": null
+}

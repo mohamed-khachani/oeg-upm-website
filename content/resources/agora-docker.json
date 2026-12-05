@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "agora-docker",
+  "slug": "agora-docker",
+  "title": {
+    "en": "agora-docker",
+    "es": "agora-docker"
+  },
+  "description": {
+    "en": "A Docker Compose environment for the AGORA discovery service.",
+    "es": "Un entorno Docker Compose para el servicio de descubrimiento AGORA."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/agora-docker",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/agora-docker",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "agora-docker",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "shell"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python",
+    "shell"
+  ],
+  "repositoryUpdatedAt": "2018-02-20",
+  "repositoryStatus": null
+}

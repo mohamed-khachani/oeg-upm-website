@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "drugs4covid19-cs",
+  "slug": "drugs4covid19-cs",
+  "title": {
+    "en": "drugs4covid19-cs",
+    "es": "drugs4covid19-cs"
+  },
+  "description": {
+    "en": "Citizen-science materials for validating Drugs4Covid AI results.",
+    "es": "Materiales de ciencia ciudadana para validar resultados de IA de Drugs4Covid."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/drugs4covid19-cs",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/drugs4covid19-cs",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "drugs4covid19-cs",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html",
+    "css"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "html",
+    "css"
+  ],
+  "license": "MIT License",
+  "repositoryUpdatedAt": "2020-04-25",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/drugs4covid19-cs/tree/master/README.md"
+}

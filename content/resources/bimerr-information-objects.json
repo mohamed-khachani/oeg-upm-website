@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "bimerr-information-objects",
+  "slug": "bimerr-information-objects",
+  "title": {
+    "en": "bimerr-information-objects",
+    "es": "bimerr-information-objects"
+  },
+  "description": {
+    "en": "A BIMERR semantic vocabulary describing information objects.",
+    "es": "Un vocabulario semántico de BIMERR para describir objetos de información."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/bimerr-information-objects",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/bimerr-information-objects",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "bimerr-information-objects",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "ontology"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2021-10-22",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/bimerr-information-objects/tree/main/README.md"
+}

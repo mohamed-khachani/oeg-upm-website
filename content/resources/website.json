@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "website",
+  "slug": "website",
+  "title": {
+    "en": "website",
+    "es": "website"
+  },
+  "description": {
+    "en": "Source code used for publishing the official OEG website.",
+    "es": "Código fuente utilizado para publicar el sitio web oficial de OEG."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/website",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/website",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "website",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "vue",
+    "javascript",
+    "html",
+    "css"
+  ],
+  "repositoryStars": 2,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "vue",
+    "javascript",
+    "html",
+    "css"
+  ],
+  "repositoryUpdatedAt": "2022-10-31",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/website/tree/master/README.md"
+}

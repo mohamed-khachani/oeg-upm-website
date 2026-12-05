@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "codemeta-crosswalk-mapping-methodology",
+  "slug": "codemeta-crosswalk-mapping-methodology",
+  "title": {
+    "en": "codemeta-crosswalk-mapping-methodology",
+    "es": "codemeta-crosswalk-mapping-methodology"
+  },
+  "description": {
+    "en": "Methodological resources for mappings and crosswalks involving CodeMeta.",
+    "es": "Recursos metodológicos para mapeos y correspondencias relacionados con CodeMeta."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "semantic-science"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/codemeta-crosswalk-mapping-methodology",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/codemeta-crosswalk-mapping-methodology",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "codemeta-crosswalk-mapping-methodology",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "license": "Creative Commons Zero v1.0 Universal",
+  "repositoryUpdatedAt": "2025-10-30",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/codemeta-crosswalk-mapping-methodology/tree/main/README.md"
+}

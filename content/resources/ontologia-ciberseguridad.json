@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "ontologia-ciberseguridad",
+  "slug": "ontologia-ciberseguridad",
+  "title": {
+    "en": "ontologia-ciberseguridad",
+    "es": "ontologia-ciberseguridad"
+  },
+  "description": {
+    "en": "Research resources for the classification and representation of cybersecurity-sector information.",
+    "es": "Recursos de investigación para clasificar y representar información del sector de la ciberseguridad."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/ontologia-ciberseguridad",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/ontologia-ciberseguridad",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "ontologia-ciberseguridad",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html",
+    "css"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "ontology",
+    "html",
+    "css"
+  ],
+  "repositoryUpdatedAt": "2018-12-20",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/ontologia-ciberseguridad/tree/master/README.md"
+}

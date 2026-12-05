@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "ipfs-service",
+  "slug": "ipfs-service",
+  "title": {
+    "en": "ipfs-service",
+    "es": "ipfs-service"
+  },
+  "description": {
+    "en": "Service implementation resources associated with IPFS.",
+    "es": "Recursos de implementación de servicios asociados a IPFS."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/ipfs-service",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/ipfs-service",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "ipfs-service",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "javascript",
+    "html",
+    "shell"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "javascript",
+    "html",
+    "shell"
+  ],
+  "license": "MIT License",
+  "repositoryUpdatedAt": "2022-01-05",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/ipfs-service/tree/main/README.md"
+}

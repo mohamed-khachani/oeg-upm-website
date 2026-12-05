@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "terminology-extractor",
+  "slug": "terminology-extractor",
+  "title": {
+    "en": "terminology-extractor",
+    "es": "terminology-extractor"
+  },
+  "description": {
+    "en": "Spanish terminology extraction built on the JATE toolchain.",
+    "es": "Extracción de terminología en español basada en la cadena de herramientas JATE."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/terminology-extractor",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/terminology-extractor",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "terminology-extractor",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html",
+    "roff",
+    "javascript",
+    "css",
+    "xslt",
+    "shell",
+    "batchfile",
+    "java",
+    "python",
+    "ampl"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "html",
+    "roff",
+    "javascript",
+    "css",
+    "xslt",
+    "shell",
+    "batchfile",
+    "java",
+    "python",
+    "ampl"
+  ],
+  "repositoryUpdatedAt": "2019-02-19",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/terminology-extractor/tree/master/README.md"
+}

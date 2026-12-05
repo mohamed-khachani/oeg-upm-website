@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "teresia-brat-server",
+  "slug": "teresia-brat-server",
+  "title": {
+    "en": "teresia-brat-server",
+    "es": "teresia-brat-server"
+  },
+  "description": {
+    "en": "BRAT server resources associated with the TeresIA annotation ecosystem.",
+    "es": "Recursos del servidor BRAT asociados al ecosistema de anotación TeresIA."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/teresia-brat-server",
+  "photo": "/media/software-catalog/teresia-brat-server.jpg",
+  "repositoryUrl": "https://github.com/oeg-upm/teresia-brat-server",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "teresia-brat-server",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "jupyter notebook",
+    "python"
+  ],
+  "repositoryStars": 2,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "jupyter notebook",
+    "python"
+  ],
+  "repositoryUpdatedAt": "2026-06-30",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/teresia-brat-server/tree/main/README.md"
+}

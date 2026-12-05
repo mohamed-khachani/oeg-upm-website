@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "keycloak-compose",
+  "slug": "keycloak-compose",
+  "title": {
+    "en": "keycloak-compose",
+    "es": "keycloak-compose"
+  },
+  "description": {
+    "en": "Container-composition resources associated with Keycloak.",
+    "es": "Recursos de composición de contenedores asociados a Keycloak."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/keycloak-compose",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/keycloak-compose",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "keycloak-compose",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 2,
+  "keywords": [
+    "software"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2026-10-26",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/keycloak-compose/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/keycloak-compose/releases"
+}

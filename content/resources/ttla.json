@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "ttla",
+  "slug": "ttla",
+  "title": {
+    "en": "ttla",
+    "es": "ttla"
+  },
+  "description": {
+    "en": "Research code for detecting data types and annotating semantic types in tables.",
+    "es": "Código de investigación para detectar tipos de datos y anotar tipos semánticos en tablas."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/ttla",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/ttla",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "ttla",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "shell",
+    "html"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 2,
+  "keywords": [
+    "software",
+    "python",
+    "shell",
+    "html"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2022-06-13",
+  "repositoryStatus": null,
+  "version": "v1.0.3",
+  "documentationUrl": "https://github.com/oeg-upm/ttla/tree/master/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/ttla/releases"
+}

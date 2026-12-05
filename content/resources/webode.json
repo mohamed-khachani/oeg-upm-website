@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "webode",
+  "slug": "webode",
+  "title": {
+    "en": "webODE",
+    "es": "webODE"
+  },
+  "description": {
+    "en": "The WebODE ontology-engineering suite and its historical implementation.",
+    "es": "La suite de ingeniería ontológica WebODE y su implementación histórica."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/webODE",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/webODE",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "webODE",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "java",
+    "html"
+  ],
+  "repositoryStars": 4,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "java",
+    "html"
+  ],
+  "license": "GNU General Public License v3.0",
+  "repositoryUpdatedAt": "2025-08-13",
+  "repositoryStatus": "unsupported",
+  "status": "archived",
+  "documentationUrl": "https://github.com/oeg-upm/webODE/tree/master/README.md"
+}

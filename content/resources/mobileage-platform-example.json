@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "mobileage-platform-example",
+  "slug": "mobileage-platform-example",
+  "title": {
+    "en": "mobileage-platform-example",
+    "es": "mobileage-platform-example"
+  },
+  "description": {
+    "en": "Example platform materials associated with the MobileAge project.",
+    "es": "Materiales de ejemplo de plataforma asociados al proyecto MobileAge."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/mobileage-platform-example",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/mobileage-platform-example",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "mobileage-platform-example",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python",
+    "html"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python",
+    "html"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2019-08-22",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/mobileage-platform-example/tree/master/README.md"
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "auroral-shipmentbiomass-ontology",
+  "slug": "auroral-shipmentbiomass-ontology",
+  "title": {
+    "en": "auroral-shipmentBiomass-ontology",
+    "es": "auroral-shipmentBiomass-ontology"
+  },
+  "description": {
+    "en": "A AURORAL semantic vocabulary describing biomass shipments.",
+    "es": "Un vocabulario semántico de AURORAL para describir transporte de biomasa."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/auroral-shipmentBiomass-ontology",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/auroral-shipmentBiomass-ontology",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "auroral-shipmentBiomass-ontology",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 0,
+  "repositoryReleases": 2,
+  "keywords": [
+    "ontology"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2022-10-24",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/auroral-shipmentBiomass-ontology/tree/main/README.md",
+  "downloadUrl": "https://github.com/oeg-upm/auroral-shipmentBiomass-ontology/releases"
+}

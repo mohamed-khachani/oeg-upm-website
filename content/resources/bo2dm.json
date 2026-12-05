@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "bo2dm",
+  "slug": "bo2dm",
+  "title": {
+    "en": "BO2DM",
+    "es": "BO2DM"
+  },
+  "description": {
+    "en": "Conversion resources connecting BIMERR ontologies with data models.",
+    "es": "Recursos de conversión entre ontologías BIMERR y modelos de datos."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/BO2DM",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/BO2DM",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "BO2DM",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "repositoryUpdatedAt": "2026-05-14",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/BO2DM/tree/master/readme.md"
+}

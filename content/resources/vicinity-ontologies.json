@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "vicinity-ontologies",
+  "slug": "vicinity-ontologies",
+  "title": {
+    "en": "vicinity-ontologies",
+    "es": "vicinity-ontologies"
+  },
+  "description": {
+    "en": "Ontologies for Internet of Things domains from the VICINITY project.",
+    "es": "Ontologías de dominios del Internet de las Cosas del proyecto VICINITY."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/vicinity-ontologies",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/vicinity-ontologies",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "vicinity-ontologies",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "ontology"
+  ],
+  "repositoryUpdatedAt": "2017-04-11",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/vicinity-ontologies/tree/master/README.md"
+}

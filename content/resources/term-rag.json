@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "term-rag",
+  "slug": "term-rag",
+  "title": {
+    "en": "term-rag",
+    "es": "term-rag"
+  },
+  "description": {
+    "en": "Terminology-aware retrieval augmented generation for Spanish legal texts.",
+    "es": "Generación aumentada por recuperación con terminología para textos jurídicos en español."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/term-rag",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/term-rag",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "term-rag",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "python"
+  ],
+  "repositoryStars": 2,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "python"
+  ],
+  "repositoryUpdatedAt": "2025-07-13",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/term-rag/tree/main/README.md"
+}

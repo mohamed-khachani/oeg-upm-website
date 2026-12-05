@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "bimerr-kgg",
+  "slug": "bimerr-kgg",
+  "title": {
+    "en": "BIMERR-KGG",
+    "es": "BIMERR-KGG"
+  },
+  "description": {
+    "en": "Knowledge-graph generation components for the BIMERR project.",
+    "es": "Componentes de generación de grafos de conocimiento del proyecto BIMERR."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/BIMERR-KGG",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/BIMERR-KGG",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "BIMERR-KGG",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "java"
+  ],
+  "repositoryStars": 1,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "java"
+  ],
+  "repositoryUpdatedAt": "2023-05-29",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/BIMERR-KGG/tree/master/README.md"
+}

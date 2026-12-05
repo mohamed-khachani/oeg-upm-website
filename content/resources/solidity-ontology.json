@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "solidity-ontology",
+  "slug": "solidity-ontology",
+  "title": {
+    "en": "Solidity-ontology",
+    "es": "Solidity-ontology"
+  },
+  "description": {
+    "en": "A semantic vocabulary associated with Solidity.",
+    "es": "Un vocabulario semántico asociado a Solidity."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/Solidity-ontology",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/Solidity-ontology",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "Solidity-ontology",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 4,
+  "repositoryReleases": 0,
+  "keywords": [
+    "ontology"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2025-10-03",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/Solidity-ontology/tree/main/README.md"
+}

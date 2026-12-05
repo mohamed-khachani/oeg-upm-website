@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "sprint",
+  "slug": "sprint",
+  "title": {
+    "en": "sprint",
+    "es": "sprint"
+  },
+  "description": {
+    "en": "Development materials for the sprint repository in OEG’s public catalogue.",
+    "es": "Materiales de desarrollo del repositorio sprint en el catálogo público de OEG."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/sprint",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/sprint",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "sprint",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "java",
+    "shell"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "java",
+    "shell"
+  ],
+  "repositoryUpdatedAt": "2020-12-01",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/sprint/tree/main/README.md"
+}

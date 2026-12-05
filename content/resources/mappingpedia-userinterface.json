@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "mappingpedia-userinterface",
+  "slug": "mappingpedia-userinterface",
+  "title": {
+    "en": "mappingpedia-userinterface",
+    "es": "mappingpedia-userinterface"
+  },
+  "description": {
+    "en": "A user interface for the MappingPedia engine.",
+    "es": "Una interfaz de usuario para el motor MappingPedia."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "data-integration"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/mappingpedia-userinterface",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/mappingpedia-userinterface",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "mappingpedia-userinterface",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html",
+    "python",
+    "shell"
+  ],
+  "repositoryStars": 3,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "html",
+    "python",
+    "shell"
+  ],
+  "license": "Apache License 2.0",
+  "repositoryUpdatedAt": "2020-07-07",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/mappingpedia-userinterface/tree/master/README.md"
+}

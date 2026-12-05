@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "instituto-estudios-fiscales-ontologias",
+  "slug": "instituto-estudios-fiscales-ontologias",
+  "title": {
+    "en": "Instituto-Estudios-Fiscales-ontologias",
+    "es": "Instituto-Estudios-Fiscales-ontologias"
+  },
+  "description": {
+    "en": "Ontology development for the Instituto de Estudios Fiscales.",
+    "es": "Desarrollo de ontologías para el Instituto de Estudios Fiscales."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/Instituto-Estudios-Fiscales-ontologias",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/Instituto-Estudios-Fiscales-ontologias",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "Instituto-Estudios-Fiscales-ontologias",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [
+    "html",
+    "jupyter notebook",
+    "css"
+  ],
+  "repositoryStars": 0,
+  "repositoryReleases": 0,
+  "keywords": [
+    "software",
+    "html",
+    "jupyter notebook",
+    "css"
+  ],
+  "repositoryUpdatedAt": "2021-10-03",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/Instituto-Estudios-Fiscales-ontologias/tree/master/README.md"
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "delta-ontology",
+  "slug": "delta-ontology",
+  "title": {
+    "en": "delta-ontology",
+    "es": "delta-ontology"
+  },
+  "description": {
+    "en": "The semantic ontology developed in the DELTA project.",
+    "es": "La ontología semántica desarrollada en el proyecto DELTA."
+  },
+  "source": "https://github.com/oeg-upm/software_catalog",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "ontology",
+  "url": "https://github.com/oeg-upm/delta-ontology",
+  "photo": null,
+  "repositoryUrl": "https://github.com/oeg-upm/delta-ontology",
+  "catalogRepository": "https://github.com/oeg-upm/software_catalog",
+  "catalogCommit": "bb8245bfc352a31772a2acc17ac823cdfa20ac0f",
+  "catalogUpdatedAt": "2026-12-05",
+  "catalogName": "delta-ontology",
+  "repositoryOwner": "oeg-upm",
+  "programmingLanguages": [],
+  "repositoryStars": 2,
+  "repositoryReleases": 0,
+  "keywords": [
+    "ontology"
+  ],
+  "repositoryUpdatedAt": "2026-08-04",
+  "repositoryStatus": null,
+  "documentationUrl": "https://github.com/oeg-upm/delta-ontology/tree/master/README.md"
+}
