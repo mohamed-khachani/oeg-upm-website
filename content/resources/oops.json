@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "oops",
+  "slug": "oops",
+  "title": {
+    "en": "OOPS!",
+    "es": "OOPS!"
+  },
+  "description": {
+    "en": "Ontology Pitfall Scanner",
+    "es": "Evaluación de errores en ontologías"
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/downloads/",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": true,
+  "type": "software",
+  "url": "https://oops.linkeddata.es/",
+  "photo": "/branding/logooops.png"
+}

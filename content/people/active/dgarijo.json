@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "dgarijo",
+  "slug": "dgarijo",
+  "title": {
+    "en": "Daniel Garijo",
+    "es": "Daniel Garijo"
+  },
+  "description": {
+    "en": "Daniel Garijo is listed as a Distinguished Researcher in the official Ontology Engineering Group directory at Universidad Politécnica de Madrid. His original profile links to his personal page and research projects.",
+    "es": "Daniel Garijo aparece como investigador distinguido en el directorio del Ontology Engineering Group de la Universidad Politécnica de Madrid. Su perfil original enlaza a su página personal y a los proyectos en los que ha participado."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/teachers/30-dgarijo/",
+  "researchAreaIds": [
+    "semantic-science"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "roles": [
+    {
+      "en": "Distinguished Researcher",
+      "es": "Investigador distinguido"
+    }
+  ],
+  "photo": "/media/dgarijo.png",
+  "affiliationId": "upm",
+  "snapshot": true
+}

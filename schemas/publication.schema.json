@@ -1,0 +1,219 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://oeg.fi.upm.es/schemas/publication.schema.json",
+  "title": "publication",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "id": {
+      "$ref": "common.schema.json#/$defs/EntityId"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9-]*$"
+    },
+    "title": {
+      "$ref": "common.schema.json#/$defs/LocalizedText"
+    },
+    "description": {
+      "$ref": "common.schema.json#/$defs/LocalizedText"
+    },
+    "source": {
+      "type": "string",
+      "format": "uri"
+    },
+    "researchAreaIds": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9-]*$"
+      },
+      "uniqueItems": true
+    },
+    "personIds": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9-]*$"
+      },
+      "uniqueItems": true
+    },
+    "projectIds": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9-]*$"
+      },
+      "uniqueItems": true
+    },
+    "featured": {
+      "type": "boolean"
+    },
+    "authors": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "personId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "name",
+          "personId"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "year": {
+      "type": "integer",
+      "minimum": 1900,
+      "maximum": 2200
+    },
+    "venue": {
+      "type": "string",
+      "minLength": 1
+    },
+    "doi": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "type": {
+      "enum": [
+        "article",
+        "book",
+        "conference",
+        "preprint",
+        "thesis"
+      ]
+    },
+    "openAccess": {
+      "type": "boolean"
+    },
+    "bibtex": {
+      "type": "string",
+      "minLength": 1
+    },
+    "abstract": {
+      "type": "object",
+      "properties": {
+        "en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "es": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "en",
+        "es"
+      ],
+      "additionalProperties": false
+    },
+    "publicationDate": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "publisher": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "volume": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "issue": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "pages": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "resourceIds": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9-]*$"
+      },
+      "uniqueItems": true
+    },
+    "keywords": {
+      "type": "object",
+      "properties": {
+        "en": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "es": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "en",
+        "es"
+      ],
+      "additionalProperties": false
+    },
+    "links": {
+      "type": "object",
+      "additionalProperties": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "uri"
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "id",
+    "slug",
+    "title",
+    "description",
+    "source",
+    "researchAreaIds",
+    "personIds",
+    "projectIds",
+    "featured",
+    "authors",
+    "year",
+    "venue",
+    "doi",
+    "type",
+    "openAccess",
+    "bibtex"
+  ],
+  "additionalProperties": false
+}

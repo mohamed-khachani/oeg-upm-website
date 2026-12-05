@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "stars4all",
+  "slug": "stars4all",
+  "title": {
+    "en": "STARS4ALL",
+    "es": "STARS4ALL"
+  },
+  "description": {
+    "en": "A collective awareness platform for promoting dark skies.",
+    "es": "Una plataforma de conciencia colectiva para promover cielos oscuros."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/activeprojects/504-stars4all/",
+  "researchAreaIds": [
+    "semantic-web"
+  ],
+  "personIds": [
+    "ocorcho"
+  ],
+  "projectIds": [],
+  "featured": true,
+  "status": "historical",
+  "photo": "/media/stars4all.png"
+}

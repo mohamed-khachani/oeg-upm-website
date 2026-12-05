@@ -1,0 +1,23 @@
+---
+import {ui} from '../lib/i18n';
+import {tags,data,href,type Entity,type Group,type Lang} from '../lib/content';
+import {getPersonById} from '../lib/relations';
+import {ExternalLink,FileText,CodeXml,Network} from '@lucide/astro';
+interface Props {items:Entity[];group:Group;lang:Lang;compact?:boolean;filter?:boolean}
+const {items,group,lang,compact=false,filter=false}=Astro.props;
+
+---
+<div class:list={['entity-list',group,{'compact':compact}]} data-list={filter?'':undefined}>
+ {items.map(e=><article class="entity" data-entry data-title={e.title[lang]} data-filter={`${e.title[lang]} ${e.description[lang]} ${e.authors?.map(a=>a.name).join(' ')||''}`} data-areas={e.researchAreaIds.join(',')} data-role={e.roles?.map(r=>r[lang]).join(',')} data-authors={e.authors?.map(a=>a.name).join('|')} data-projects={e.projectIds.join(',')} data-access={String(e.openAccess)} data-year={e.year} data-kind={e.type||e.status||e.category}>
+ {group==='people'&&<a href={href(lang,group,e.slug)} class="portrait">{e.photo?<img src={e.photo} alt={e.title[lang]} loading="lazy" width="360" height="400"/>:<span>{e.title[lang].split(' ').map(s=>s[0]).slice(0,2).join('')}</span>}</a>}
+ {group==='projects'&&<div class="project-art">{e.photo?<img src={e.photo} alt="" loading="lazy" width="250" height="130"/>:<Network size={65} stroke-width={1}/>}<span>{ui(lang,'project-archive-2')}</span></div>}
+ {group==='resources'&&<div class="resource-icon">{e.photo?<img src={e.photo} alt="" loading="lazy" width="90" height="60"/>:<CodeXml/>}</div>}
+ {group==='blog'&&<a class="news-image" aria-label={e.title[lang]} href={href(lang,group,e.slug)}>{e.photo?<img src={e.photo} alt="" loading="lazy" width="600" height="400"/>:<Network size={100} stroke-width={.7}/>}</a>}
+ <div class="entity-body">
+ <div class="entity-meta">{group==='publications'?<><span>{e.year}</span><span>{e.type==='book'?(ui(lang,'book')):(ui(lang,'journal-article'))}</span></>:group==='people'?e.roles?.map(r=><span>{r[lang]}</span>):group==='research'?<span>{tags(e,lang).join(' / ')}</span>:<span>{group==='projects'?(ui(lang,'historical-project')):group==='blog'?(ui(lang,'archive-news')):e.type==='dataset'?(ui(lang,'open-data')):(ui(lang,'research-software'))}</span>}</div>
+ <h3><a href={href(lang,group,e.slug)}>{e.title[lang]}</a></h3>
+ {group==='publications'?<><p class="authors">{e.authors?.map((a,i)=><>{i>0&&', '}{a.personId&&getPersonById(a.personId)?<a href={href(lang,'people',getPersonById(a.personId)!.slug)}>{a.name}</a>:a.name}</>)}</p><p class="venue">{e.venue}</p><div class="publication-actions"><a href={href(lang,group,e.slug)}><FileText size={14}/>{ui(lang,'reference')}</a><button type="button" data-copy={e.authors?.map(a=>a.name).join(', ')+'. ('+e.year+'). '+e.title.en+'. '+e.venue} data-done={ui(lang,'copied')}>{ui(lang,'copy-citation')}</button><a href={`/citations/${e.slug}.bib`} download>BibTeX</a></div></>:<>{group!=='people'&&<p>{e.description[lang]}</p>}{group==='research'&&<div class="research-relations"><span>{data.projects.filter(p=>p.researchAreaIds.includes(e.id)).length} {ui(lang,'projects-in-the-archive')}</span><a href={href(lang,group,e.slug)}>{ui(lang,'explore-area')} <span aria-hidden="true">↗</span></a></div>}{group==='resources'&&<a class="text-link" href={e.url} target="_blank" rel="noopener noreferrer">{ui(lang,'visit-resource')} <ExternalLink size={14}/></a>}</>}
+ </div>
+ </article>)}
+</div>
+{filter&&<p class="empty-state" data-no-results hidden>{ui(lang,'no-results-match-these-filters-try-another-search')}</p>}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "wf4ever",
+  "slug": "wf4ever",
+  "title": {
+    "en": "Wf4Ever",
+    "es": "Wf4Ever"
+  },
+  "description": {
+    "en": "Preserving scientific workflows and research objects.",
+    "es": "Preservación de flujos de trabajo científicos y objetos de investigación."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/completedprojects/136-wf4ever/",
+  "researchAreaIds": [
+    "semantic-science"
+  ],
+  "personIds": [
+    "ocorcho",
+    "dgarijo",
+    "marianorico"
+  ],
+  "projectIds": [],
+  "featured": true,
+  "status": "historical",
+  "photo": "/media/wf4ever.png"
+}

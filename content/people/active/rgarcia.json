@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "rgarcia",
+  "slug": "rgarcia",
+  "title": {
+    "en": "Raúl García-Castro",
+    "es": "Raúl García-Castro"
+  },
+  "description": {
+    "en": "Dr. Raúl García-Castro is Assistant Professor at the Computer Science School at Universidad Politécnica de Madrid (UPM), Spain. After three years as a software engineer, since he graduated in Computer Science (2003) he has been working at UPM in the Ontology Engineering Group in several European and Spanish research projects.",
+    "es": "Raúl García-Castro forma parte del Ontology Engineering Group de la Universidad Politécnica de Madrid. Su investigación se centra en la evaluación comparativa de tecnologías semánticas, la ingeniería ontológica y la integración de aplicaciones. Su trayectoria incluye experiencia en ingeniería de software y proyectos de investigación europeos y españoles."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/teachers/12-rgarcia/",
+  "researchAreaIds": [
+    "semantic-web",
+    "data-integration"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "roles": [
+    {
+      "en": "Associate Professor",
+      "es": "Profesor/a titular"
+    }
+  ],
+  "photo": "/media/r-garcia.png",
+  "affiliationId": "upm",
+  "snapshot": true
+}

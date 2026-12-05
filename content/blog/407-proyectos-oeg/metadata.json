@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "407-proyectos-oeg",
+  "slug": "407-proyectos-oeg",
+  "title": {
+    "en": "Three OEG projects among the top ten ideas in Desafío Aporta 2017",
+    "es": "Tres proyectos del OEG, entre las diez mejores ideas seleccionadas por el “Desafío Aporta 2017”"
+  },
+  "description": {
+    "en": "Three projects from the Ontology Engineering Group were selected among the ten best ideas in Desafío Aporta 2017. The initiative highlighted the use of open data and its social and economic value.",
+    "es": "El concurso, promovido por la Secretaría de Estado de la Sociedad de la Información y la Agenda Digital, la Secretaría General de Administración Digital y la Entidad Red.es, ha dis"
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/last-news/407-proyectos-oeg/",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "category": "news",
+  "status": "published",
+  "publishedAt": null,
+  "sourceDate": null,
+  "authorIds": [],
+  "mentionedPersonIds": [
+    "vrodriguez",
+    "marianorico"
+  ],
+  "photo": null
+}

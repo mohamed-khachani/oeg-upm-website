@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "ontology-localization",
+  "slug": "ontology-localization",
+  "title": {
+    "en": "Ontology Localization",
+    "es": "Ontology Localization"
+  },
+  "description": {
+    "en": "Bibliographic record migrated from the official OEG website. Consult the original source for the full text.",
+    "es": "Registro bibliográfico migrado de la web oficial de OEG. Consulta la fuente original para acceder al texto completo."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/teachers/12-rgarcia/",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": true,
+  "authors": [
+    {
+      "name": "Mauricio Espinoza",
+      "personId": null
+    },
+    {
+      "name": "Elena Montiel-Ponsoda",
+      "personId": "emontiel"
+    },
+    {
+      "name": "Asunción Gómez-Pérez",
+      "personId": "asun"
+    }
+  ],
+  "year": 2009,
+  "venue": "Proceedings of the Fifth International Conference on Knowledge Capture (K-CAP)",
+  "doi": null,
+  "type": "article",
+  "openAccess": false,
+  "bibtex": "@article{ontology-localization2009,\n  title = {Ontology Localization},\n  author = {Mauricio Espinoza and Elena Montiel-Ponsoda and Asunción Gómez-Pérez},\n  year = {2009},\n  journal = {Proceedings of the Fifth International Conference on Knowledge Capture (K-CAP)}\n}"
+}

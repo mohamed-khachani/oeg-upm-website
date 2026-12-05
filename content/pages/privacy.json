@@ -1,0 +1,11 @@
+{
+  "id": "privacy",
+  "title": {
+    "en": "Privacy.",
+    "es": "Privacidad."
+  },
+  "description": {
+    "en": "This static site does not use advertising cookies or analytics. Theme and language preferences are stored only in your browser.",
+    "es": "Esta web estática no utiliza cookies publicitarias ni analítica. Las preferencias de tema e idioma se guardan únicamente en tu navegador."
+  }
+}

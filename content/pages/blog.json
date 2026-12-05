@@ -1,0 +1,11 @@
+{
+  "id": "blog",
+  "title": {
+    "en": "From the group.",
+    "es": "Desde el grupo."
+  },
+  "description": {
+    "en": "Research, events and institutional news from the OEG archive.",
+    "es": "Investigación, eventos y noticias institucionales del archivo de OEG."
+  }
+}

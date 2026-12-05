@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "marianorico",
+  "slug": "marianorico",
+  "title": {
+    "en": "Mariano Rico",
+    "es": "Mariano Rico"
+  },
+  "description": {
+    "en": "Mariano Rico is an Associate Professor at the OEG research group, belonging to the Artificial Intelligence Department at Univ. Politécnica de Madrid. From 2004 to 2020 he was a senior researcher at OEG. From 1992 to 2003 he was a R&D engineer and project manager at private companies. For 8 years he held a teaching assistant position at the Escuela Politécnica Superior (UAM). He is responsible for the Spanish chapter of DBpedia (http://es.dbpedia.org).",
+    "es": "Mariano Rico desarrolla su actividad en el Ontology Engineering Group y el Departamento de Inteligencia Artificial de la UPM. Antes de incorporarse al ámbito académico trabajó en ingeniería de I+D y gestión de proyectos. Su perfil lo identifica como responsable del capítulo español de DBpedia."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/teachers/40-marianorico/",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "roles": [
+    {
+      "en": "Associate Professor",
+      "es": "Profesor/a titular"
+    }
+  ],
+  "photo": "/media/m-rico.png",
+  "affiliationId": "upm",
+  "snapshot": true
+}

@@ -1,0 +1,9 @@
+{
+  "weights": {
+    "exact": 20,
+    "title": 15,
+    "author": 12,
+    "tags": 8,
+    "description": 4
+  }
+}

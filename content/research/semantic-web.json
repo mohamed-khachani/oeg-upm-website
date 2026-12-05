@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "semantic-web",
+  "slug": "semantic-web",
+  "title": {
+    "en": "Semantic Web & Linked Data",
+    "es": "Web Semántica y Linked Data"
+  },
+  "description": {
+    "en": "Connecting heterogeneous data through shared meaning and open standards.",
+    "es": "Conectamos datos heterogéneos mediante significados compartidos y estándares abiertos."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/researchareas/4-semanticweb/",
+  "researchAreaIds": [],
+  "personIds": [
+    "ocorcho",
+    "rgarcia"
+  ],
+  "projectIds": [],
+  "featured": true,
+  "tags": [
+    "Knowledge graphs",
+    "Linked Data",
+    "RDF"
+  ]
+}

@@ -1,0 +1,20 @@
+---
+import {ui} from '../lib/i18n';
+import {featured,href,type Lang} from '../lib/content';
+const {lang='en'}=Astro.props as {lang:Lang};
+const positions=[[172,100],[488,131],[531,330],[302,419],[99,288]];
+---
+<div class="knowledge-graph" data-graph>
+ <div class="graph-topline"><span>OEG / KNOWLEDGE NETWORK</span><span class="graph-live">{ui(lang,'interactive-exploration')}</span></div>
+ <svg viewBox="0 0 640 490" role="img" aria-labelledby="graph-title">
+ <title id="graph-title">{ui(lang,'oeg-connected-research-areas')}</title>
+ <defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="currentColor" opacity=".15"/></pattern></defs>
+ <rect width="640" height="490" fill="url(#dots)"/>
+ <g class="graph-orbits"><circle cx="315" cy="244" r="175"/><ellipse cx="315" cy="244" rx="264" ry="130" transform="rotate(-28 315 244)"/></g>
+ {positions.map(([x,y],i)=><g class="graph-branch" data-branch={i}><path d={`M315 244 Q${x} 244 ${x} ${y}`} class="graph-edge"/><circle r="3" class="graph-particle"><animateMotion dur={`${5+i}s`} repeatCount="indefinite" path={`M315 244 Q${x} 244 ${x} ${y}`}/></circle></g>)}
+ <g class="satellite-links"><path d="M172 100L260 48L384 65L488 131L583 205L531 330L468 411L302 419L163 407L99 288L56 185Z"/><path d="M99 288L172 100L488 131L531 330L302 419Z"/>{[[260,48],[384,65],[583,205],[468,411],[163,407],[56,185],[237,176],[412,302],[227,326],[419,201],[350,119],[353,357]].map(([x,y])=><g><circle cx={x} cy={y} r="4"/><path d={`M${x} ${y}L315 244`}/></g>)}</g>
+ <g class="graph-center"><circle cx="315" cy="244" r="55" class="center-halo"/><circle cx="315" cy="244" r="39"/><text x="315" y="251" text-anchor="middle">OEG</text><text x="315" y="311" text-anchor="middle" class="center-caption">CONNECTED KNOWLEDGE</text></g>
+ {featured('research').map((area,i)=>{const [x,y]=positions[i]!;return <a href={href(lang,'research',area.slug)} data-node={i} aria-label={area.title[lang]}><circle cx={x} cy={y} r="17" class="node-halo"/><circle cx={x} cy={y} r="6" class="node-dot"/><text x={x} y={y!+34} text-anchor="middle">{i===0?(ui(lang,'ontologies')):i===1?'Linked Data':i===2?(ui(lang,'language')):i===3?(ui(lang,'open-science')):'Data & IoT'}</text></a>})}
+ </svg>
+ <div class="graph-bottomline"><span><i></i>{ui(lang,'select-a-node-to-explore')}</span><button type="button" data-pause aria-pressed="false" aria-label={ui(lang,'pause-animation')}><span data-pause-text>{ui(lang,'pause')}</span> ⏸</button></div>
+</div>

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "dbpedia-es",
+  "slug": "dbpedia-es",
+  "title": {
+    "en": "DBpedia en español",
+    "es": "DBpedia en español"
+  },
+  "description": {
+    "en": "Structured knowledge extracted from Spanish Wikipedia.",
+    "es": "Conocimiento estructurado extraído de Wikipedia en español."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/downloads/",
+  "researchAreaIds": [
+    "semantic-web"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": true,
+  "type": "dataset",
+  "url": "https://es.dbpedia.org/",
+  "photo": "/branding/logo-esdbpedia.png"
+}

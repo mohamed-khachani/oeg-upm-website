@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "natural-language",
+  "slug": "natural-language",
+  "title": {
+    "en": "Language & Knowledge",
+    "es": "Lenguaje y conocimiento"
+  },
+  "description": {
+    "en": "Bridging human language and machine-readable knowledge across languages.",
+    "es": "Acercamos el lenguaje humano al conocimiento procesable por máquinas en distintos idiomas."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/researchareas/6-naturallanguageprocessing/",
+  "researchAreaIds": [],
+  "personIds": [
+    "mcsuarez"
+  ],
+  "projectIds": [],
+  "featured": true,
+  "tags": [
+    "NLP",
+    "Multilingualism",
+    "Terminology"
+  ]
+}

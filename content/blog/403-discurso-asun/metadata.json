@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "403-discurso-asun",
+  "slug": "403-discurso-asun",
+  "title": {
+    "en": "Research, innovation and teaching: Asunción Gómez-Pérez’s Aritmel award address",
+    "es": "\"Investigación, innovación y docencia, los tres ejes de la vida académica\" discurso de agradecimiento de Asunción Gómez-Pérez"
+  },
+  "description": {
+    "en": "Asunción Gómez-Pérez received the Aritmel award at the 2015 National Computer Science Awards. Her acceptance speech reflects on research, innovation and teaching as the three pillars of academic life.",
+    "es": "Discurso de agradecimiento de Asunción Gómez-Pérez, con motivo de la entrega del premio Aritmel dentro de los Premios Nacionales de Informática 2015\n\nSr. Vicerrector de Investigaci"
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/last-news/403-discurso-asun/",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "category": "news",
+  "status": "published",
+  "publishedAt": null,
+  "sourceDate": null,
+  "authorIds": [],
+  "mentionedPersonIds": [
+    "ocorcho",
+    "jbajo"
+  ],
+  "photo": null
+}

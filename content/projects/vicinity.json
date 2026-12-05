@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "vicinity",
+  "slug": "vicinity",
+  "title": {
+    "en": "VICINITY",
+    "es": "VICINITY"
+  },
+  "description": {
+    "en": "Interoperability for connected Internet of Things ecosystems.",
+    "es": "Interoperabilidad para ecosistemas conectados del Internet de las Cosas."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/activeprojects/505-vicinity/",
+  "researchAreaIds": [
+    "data-integration"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": true,
+  "status": "historical",
+  "photo": "/media/vicinity.png"
+}

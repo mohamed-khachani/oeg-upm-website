@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "geolinkeddata",
+  "slug": "geolinkeddata",
+  "title": {
+    "en": "GeoLinkedData",
+    "es": "GeoLinkedData"
+  },
+  "description": {
+    "en": "An open initiative for enriching the Web of Data with Spanish geospatial data.",
+    "es": "Una iniciativa abierta para enriquecer la Web de Datos con datos geoespaciales de España."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/downloads/",
+  "researchAreaIds": [
+    "semantic-web"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": true,
+  "type": "dataset",
+  "url": "https://geo.linkeddata.es/",
+  "photo": "/branding/geolinkeddata.png"
+}

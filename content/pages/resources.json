@@ -1,0 +1,11 @@
+{
+  "id": "resources",
+  "title": {
+    "en": "Built to be shared.",
+    "es": "Creado para compartir."
+  },
+  "description": {
+    "en": "Software, datasets and semantic technologies from our research.",
+    "es": "Software, conjuntos de datos y tecnologías semánticas fruto de nuestra investigación."
+  }
+}

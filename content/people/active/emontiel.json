@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "emontiel",
+  "slug": "emontiel",
+  "title": {
+    "en": "Elena Montiel-Ponsoda",
+    "es": "Elena Montiel-Ponsoda"
+  },
+  "description": {
+    "en": "Elena Montiel-Ponsoda is Lecturer of the Applied Linguistics Department at the Universidad Politécnica de Madrid, UPM, (2012) and member of the Ontology Engineering Group (2006). She holds a M.A. in Conference Interpreting and Translation (2000) from Universidad de Alicante, a B.A. in Technical Interpreting (2003) from Hochschule Magdeburg-Stendal, Germany, and a PhD on Applied Linguistics (2011) from UPM.",
+    "es": "Elena Montiel-Ponsoda forma parte del Departamento de Lingüística Aplicada de la Universidad Politécnica de Madrid y del Ontology Engineering Group. Su formación incluye traducción e interpretación y un doctorado en Lingüística Aplicada por la UPM."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/teachers/52-emontiel/",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "roles": [
+    {
+      "en": "Faculty member",
+      "es": "Personal docente"
+    }
+  ],
+  "photo": "/media/emontiel.png",
+  "affiliationId": "upm",
+  "snapshot": true
+}

@@ -1,0 +1,6 @@
+{
+  "enabled": false,
+  "endpoint": null,
+  "method": "POST",
+  "timeout": 10000
+}

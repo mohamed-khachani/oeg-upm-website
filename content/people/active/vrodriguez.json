@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "vrodriguez",
+  "slug": "vrodriguez",
+  "title": {
+    "en": "Víctor Rodríguez Doncel",
+    "es": "Víctor Rodríguez Doncel"
+  },
+  "description": {
+    "en": "Víctor Rodríguez Doncel is listed as an Associate Professor in the official Ontology Engineering Group directory at Universidad Politécnica de Madrid. His original profile links to his professional blog.",
+    "es": "Víctor Rodríguez Doncel figura como profesor titular en el directorio del Ontology Engineering Group de la Universidad Politécnica de Madrid. Su perfil original enlaza a su blog profesional."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/teachers/284-vrodriguez/",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "roles": [
+    {
+      "en": "Associate Professor",
+      "es": "Profesor/a titular"
+    }
+  ],
+  "photo": "/media/vrodriguez.png",
+  "affiliationId": "upm",
+  "snapshot": true
+}

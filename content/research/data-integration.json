@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "data-integration",
+  "slug": "data-integration",
+  "title": {
+    "en": "Data Integration & IoT",
+    "es": "Integración de datos e IoT"
+  },
+  "description": {
+    "en": "Semantic technologies for understanding data from databases, sensors and connected systems.",
+    "es": "Tecnologías semánticas para comprender datos de bases de datos, sensores y sistemas conectados."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/researchareas/5-internetofthings/",
+  "researchAreaIds": [],
+  "personIds": [
+    "ocorcho",
+    "rgarcia"
+  ],
+  "projectIds": [],
+  "featured": true,
+  "tags": [
+    "IoT",
+    "Data integration",
+    "Sensors"
+  ]
+}

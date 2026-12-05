@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "benchmarking",
+  "slug": "benchmarking",
+  "title": {
+    "en": "Benchmarking Semantic Web technology",
+    "es": "Benchmarking Semantic Web technology"
+  },
+  "description": {
+    "en": "Bibliographic record migrated from the official OEG website. Consult the original source for the full text.",
+    "es": "Registro bibliográfico migrado de la web oficial de OEG. Consulta la fuente original para acceder al texto completo."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/teachers/12-rgarcia/",
+  "researchAreaIds": [
+    "semantic-web"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": true,
+  "authors": [
+    {
+      "name": "Raúl García-Castro",
+      "personId": "rgarcia"
+    }
+  ],
+  "year": 2010,
+  "venue": "Studies on the Semantic Web, vol. 3 · AKA Verlag / IOS Press",
+  "doi": null,
+  "type": "book",
+  "openAccess": false,
+  "bibtex": "@book{benchmarking2010,\n  title = {Benchmarking Semantic Web technology},\n  author = {Raúl García-Castro},\n  year = {2010},\n  publisher = {Studies on the Semantic Web, vol. 3 · AKA Verlag / IOS Press}\n}"
+}

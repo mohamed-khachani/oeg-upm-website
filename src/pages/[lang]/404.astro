@@ -1,0 +1,8 @@
+---
+import {ui} from '../../lib/i18n';
+import Layout from '../../layouts/Layout.astro';
+import {href,type Lang} from '../../lib/content';
+export const getStaticPaths=()=>['en','es'].map(lang=>({params:{lang}}));
+const lang=Astro.params.lang as Lang;
+---
+<Layout lang={lang} title={ui(lang,'page-not-found')} description={ui(lang,'the-requested-page-is-not-available')}><section class="container section"><p class="eyebrow">404 · OEG</p><h1>{ui(lang,'this-connection-is-missing')}</h1><p style="margin-block:24px">{ui(lang,'this-page-may-have-moved-explore-the-group-or-use-search')}</p><a class="button primary" href={href(lang,'')}>{ui(lang,'back-to-home')}</a></section></Layout>

@@ -1,0 +1,3421 @@
+{
+  "snapshot": "2026-12-03",
+  "total": 683,
+  "pages": [
+    {
+      "path": "index.php/en/activeprojects/386-retele/index.html",
+      "title": "ReTeLe",
+      "section": "activeprojects"
+    },
+    {
+      "path": "index.php/en/activeprojects/500-slidewiki/index.html",
+      "title": "SlideWiki",
+      "section": "activeprojects"
+    },
+    {
+      "path": "index.php/en/activeprojects/501-mobileage/index.html",
+      "title": "MobileAge",
+      "section": "activeprojects"
+    },
+    {
+      "path": "index.php/en/activeprojects/502-clarity/index.html",
+      "title": "CLARITY",
+      "section": "activeprojects"
+    },
+    {
+      "path": "index.php/en/activeprojects/504-stars4all/index.html",
+      "title": "STARS4ALL",
+      "section": "activeprojects"
+    },
+    {
+      "path": "index.php/en/activeprojects/505-vicinity/index.html",
+      "title": "VICINITY",
+      "section": "activeprojects"
+    },
+    {
+      "path": "index.php/en/activeprojects/506-oasis/index.html",
+      "title": "OASIS",
+      "section": "activeprojects"
+    },
+    {
+      "path": "index.php/en/activeprojects/507-esTextAnalytics/index.html",
+      "title": "esTextAnalytics",
+      "section": "activeprojects"
+    },
+    {
+      "path": "index.php/en/activeprojects/508-transformingtransport/index.html",
+      "title": "TransformingTransport",
+      "section": "activeprojects"
+    },
+    {
+      "path": "index.php/en/activeprojects/509-TBFY/index.html",
+      "title": "TheyBuyForYou",
+      "section": "activeprojects"
+    },
+    {
+      "path": "index.php/en/activeprojects/510-hcommonk/index.html",
+      "title": "HcommonK",
+      "section": "activeprojects"
+    },
+    {
+      "path": "index.php/en/activeprojects/index.html",
+      "title": "HcommonK",
+      "section": "activeprojects"
+    },
+    {
+      "path": "index.php/en/administrativestaff/95-aibarrola/index.html",
+      "title": "Ana Ibarrola",
+      "section": "administrativestaff"
+    },
+    {
+      "path": "index.php/en/administrativestaff/index.html",
+      "title": "Ana Ibarrola",
+      "section": "administrativestaff"
+    },
+    {
+      "path": "index.php/en/awards/index.html",
+      "title": "Awards",
+      "section": "awards"
+    },
+    {
+      "path": "index.php/en/benchmarks/index.html",
+      "title": "Federated SPARQL query benchmark",
+      "section": "benchmarks"
+    },
+    {
+      "path": "index.php/en/collaborations-agreement/130-convenio-ign-2007-actualidad/index.html",
+      "title": "Instituto Geográfico Nacional",
+      "section": "collaborations-agreement"
+    },
+    {
+      "path": "index.php/en/collaborations-agreement/131-agreement-rae/index.html",
+      "title": "Real Academia Española",
+      "section": "collaborations-agreement"
+    },
+    {
+      "path": "index.php/en/collaborations-agreement/71-icps/index.html",
+      "title": "World Health Organisation, International Classification for Patient Safety",
+      "section": "collaborations-agreement"
+    },
+    {
+      "path": "index.php/en/collaborations-agreement/index.html",
+      "title": "World Health Organisation, International Classification for Patient Safety",
+      "section": "collaborations-agreement"
+    },
+    {
+      "path": "index.php/en/completedprojects/136-wf4ever/index.html",
+      "title": "Wf4Ever",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/137-babeldata/index.html",
+      "title": "BabelData",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/145-mybigdata/index.html",
+      "title": "myBigData",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/163-redtematica/index.html",
+      "title": "Spanish Thematic Network of Linked Data",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/237-ciudad2020/index.html",
+      "title": "CIUDAD2020",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/282-otalex/index.html",
+      "title": "OTALEX",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/291-almistack/index.html",
+      "title": "ALM iStack",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/329-doctorinventor/index.html",
+      "title": "Doctor Inventor",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/332-ready4smartcities/index.html",
+      "title": "READY4SmartCities",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/336-lider/index.html",
+      "title": "LIDER",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/344-snomed-ct/index.html",
+      "title": "Anotación de fichas técnicas con SNOMED-CT",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/503-simon/index.html",
+      "title": "SIMON",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/56-semsorgrid/index.html",
+      "title": "SemsorGrid4Env",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/58-planetdata/index.html",
+      "title": "PlanetData",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/62-mio/index.html",
+      "title": "mIO!",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/64-scalus/index.html",
+      "title": "SCALUS",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/65-webenemasuno/index.html",
+      "title": "WEB n+1",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/66-buscamedia/index.html",
+      "title": "BUSCAMEDIA",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/67-reimdoc/index.html",
+      "title": "Reimdoc",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/68-seemp/index.html",
+      "title": "SEEMP",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/69-monnet/index.html",
+      "title": "MONNET",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/7-admire/index.html",
+      "title": "ADMIRE",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/70-dynalearn/index.html",
+      "title": "DynaLearn",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/72-autores30/index.html",
+      "title": "Autores 3.0",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/77-esperonto/index.html",
+      "title": "Esperonto",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/8-neon/index.html",
+      "title": "NeOn",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/80-ontogrid/index.html",
+      "title": "OntoGrid",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/87-virtual-spain/index.html",
+      "title": "España Virtual",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/88-seals/index.html",
+      "title": "SEALS",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/89-semantic-services/index.html",
+      "title": "Semantic services",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/90-knowledge-web/index.html",
+      "title": "Knowledge Web",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/97-geobuddies/index.html",
+      "title": "Geobuddies",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/98-upgrid/index.html",
+      "title": "UpGrid",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/completedprojects/index.html",
+      "title": "Doctor Inventor",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/en/contact/index.html",
+      "title": "Contact",
+      "section": "contact"
+    },
+    {
+      "path": "index.php/en/dissemination/index.html",
+      "title": "Oscar Corcho recibe el Premio Juan López de Peñalver de la Real Academia de Ingeniería",
+      "section": "dissemination"
+    },
+    {
+      "path": "index.php/en/downloads/151-geometry2rdf/index.html",
+      "title": "geometry2rdf",
+      "section": "downloads"
+    },
+    {
+      "path": "index.php/en/downloads/16-owldoc/index.html",
+      "title": "OWLDoc",
+      "section": "downloads"
+    },
+    {
+      "path": "index.php/en/downloads/166-sparql-dqp/index.html",
+      "title": "SPARQL-DQP",
+      "section": "downloads"
+    },
+    {
+      "path": "index.php/en/downloads/17-labeltranslator/index.html",
+      "title": "LabelTranslator",
+      "section": "downloads"
+    },
+    {
+      "path": "index.php/en/downloads/172-map4rdf/index.html",
+      "title": "map4rdf",
+      "section": "downloads"
+    },
+    {
+      "path": "index.php/en/downloads/228-marimba/index.html",
+      "title": "MARiMbA",
+      "section": "downloads"
+    },
+    {
+      "path": "index.php/en/downloads/61-gontt/index.html",
+      "title": "gOntt",
+      "section": "downloads"
+    },
+    {
+      "path": "index.php/en/downloads/75-omv/index.html",
+      "title": "OMV - Ontology Metadata Vocabulary",
+      "section": "downloads"
+    },
+    {
+      "path": "index.php/en/downloads/9-r2o-odempaster/index.html",
+      "title": "R2O and ODEMapster (deprecated)",
+      "section": "downloads"
+    },
+    {
+      "path": "index.php/en/downloads/index.html",
+      "title": "Results",
+      "section": "downloads"
+    },
+    {
+      "path": "index.php/en/events/222-sssw12/index.html",
+      "title": "SSSW12",
+      "section": "events"
+    },
+    {
+      "path": "index.php/en/events/255-semantic-technologies-rdfs-sparql-languages/index.html",
+      "title": "RDF(S) and SPARQL languages (1 ECTS)",
+      "section": "events"
+    },
+    {
+      "path": "index.php/en/events/256-semantic-technologies-linked-data/index.html",
+      "title": "Linked Data (1 ECTS)",
+      "section": "events"
+    },
+    {
+      "path": "index.php/en/events/257-semantic-technologies-linked-data-open-government/index.html",
+      "title": "Linked Data and Open Government (1 ECTS)",
+      "section": "events"
+    },
+    {
+      "path": "index.php/en/events/258-semantic-technologies-ontology-development/index.html",
+      "title": "Ontologies Development (1 ECTS)",
+      "section": "events"
+    },
+    {
+      "path": "index.php/en/events/259-semantic-technologies-owl-language/index.html",
+      "title": "OWL Language (1 ECTS)",
+      "section": "events"
+    },
+    {
+      "path": "index.php/en/events/260-semantic-technologies-linked-data-librarys-digital-repositories/index.html",
+      "title": "Linked Data in Librarys and Digital Repositories  (1 ECTS)",
+      "section": "events"
+    },
+    {
+      "path": "index.php/en/events/261-semantic-technologies-linked-data-geography/index.html",
+      "title": "Linked Data in Geography (1 ECTS)",
+      "section": "events"
+    },
+    {
+      "path": "index.php/en/events/262-semantic-technologies-linked-data-statistical-data/index.html",
+      "title": "Linked Data and Statistical Data (1 ECTS)",
+      "section": "events"
+    },
+    {
+      "path": "index.php/en/events/272-conferenciatke2012/index.html",
+      "title": "TKE Conference 2012",
+      "section": "events"
+    },
+    {
+      "path": "index.php/en/events/294-sssw13/index.html",
+      "title": "SSSW13",
+      "section": "events"
+    },
+    {
+      "path": "index.php/en/events/343-sd-llod-15/index.html",
+      "title": "1st Summer Datathon on Linguistic Linked Open Data (SD-LLOD-15)",
+      "section": "events"
+    },
+    {
+      "path": "index.php/en/events/346-sssw15/index.html",
+      "title": "SSSW15",
+      "section": "events"
+    },
+    {
+      "path": "index.php/en/events/349-ld4sc-15/index.html",
+      "title": "1st Summer School on Smart Cities and Linked Open Data (LD4SC-15)",
+      "section": "events"
+    },
+    {
+      "path": "index.php/en/events/372-7-lider-roadmapping-workshop-madrid/index.html",
+      "title": "7th LIDER Roadmapping Workshop at Madrid",
+      "section": "events"
+    },
+    {
+      "path": "index.php/en/events/index.html",
+      "title": "7th LIDER Roadmapping Workshop at Madrid",
+      "section": "events"
+    },
+    {
+      "path": "index.php/en/index.html",
+      "title": "Ontology Engineering Group",
+      "section": "index.html"
+    },
+    {
+      "path": "index.php/en/jobopportunities/387-beca-integrador-datos/index.html",
+      "title": "Beca integrador de datos - Deadline 6-3-2016",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/en/jobopportunities/388-beca-integrador-datos-2/index.html",
+      "title": "Beca integrador de datos II - Deadline 6-3-2016",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/en/jobopportunities/391-contrato-gestor-redes-servicios-web/index.html",
+      "title": "Contrato gestor redes sociales y servicios web - Deadline 15-3-2016",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/en/jobopportunities/392-doctor-mineria-datos-pln/index.html",
+      "title": "Contrato doctor junior minería de datos y procesamiento lenguaje natural - Deadline 10-4-2016",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/en/jobopportunities/714-contrato-procure/index.html",
+      "title": "Researcher in machine learning and natural language. Deadline 15-02-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/en/jobopportunities/715-beca-procure/index.html",
+      "title": "Student scholarship for work with public procurement data - Deadline 25-01-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/en/jobopportunities/716-beca-plenall/index.html",
+      "title": "Student scholarship for work with easy-to-read web services - Deadline 02-02-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/en/jobopportunities/717-contrato-plenall/index.html",
+      "title": "Researcher in easy reading. Deadline 29-01-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/en/jobopportunities/729-beca-estudiante/index.html",
+      "title": "Student Scholarship in Natural Language Processing Tools Development - Deadline 23-05-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/en/jobopportunities/730/index.html",
+      "title": "Student Scholarship in Software Metadata - Deadline 08-08-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/en/jobopportunities/731/index.html",
+      "title": "Student Scholarship in FAIR patterns - Deadline 14-08-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/en/jobopportunities/732/index.html",
+      "title": "Student Scholarship in FAIR services and FAIRO demonstrator - Deadline 14-08-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/en/jobopportunities/733/index.html",
+      "title": "Student Scholarship in FAIR patterns - Deadline 14-08-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/en/jobopportunities/734/index.html",
+      "title": "Student Scholarship in Open Science - Deadline 01-10-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/en/jobopportunities/735/index.html",
+      "title": "Student Scholarship in Easy Reading - Deadline 25-10-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/en/jobopportunities/736/index.html",
+      "title": "Student Scholarship in Open Science - Deadline 25-10-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/en/jobopportunities/737/index.html",
+      "title": "Student Scholarship - Deadline 24-11-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/en/jobopportunities/738/index.html",
+      "title": "Student Scholarship - Deadline 24-11-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/en/jobopportunities/739/index.html",
+      "title": "Student Scholarship - Deadline 24-11-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/en/jobopportunities/740/index.html",
+      "title": "Student Scholarship - Deadline 05-03-2025",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/en/jobopportunities/741/index.html",
+      "title": "Student Scholarship - Deadline 20-03-2025",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/en/jobopportunities/742/index.html",
+      "title": "Student Scholarship - Deadline 11-04-2025",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/en/jobopportunities/index.html",
+      "title": "Student Scholarship - Deadline 15-12-2026",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/en/join-us/index.html",
+      "title": "Join us",
+      "section": "join-us"
+    },
+    {
+      "path": "index.php/en/last-news/103-asun-analyze-linkeddata-challenge/index.html",
+      "title": "Asunción Gómez-Pérez analyze the challenge of the Linked Data Web",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/123-ocorcho-mrico-interviewed-by-semantic-web-blog/index.html",
+      "title": "Óscar Corcho and Mariano Rico interviewed by The Semantic Web Blog",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/125-asun-oscar-participated-third-edition-ontobras/index.html",
+      "title": "Asunción Gómez and Óscar Corcho participate in the 3rd edition of ONTOBRAS",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/126-geolinkeddata-gets-honorary-metion-in-triplification-challenge-2010/index.html",
+      "title": "GeoLinkedData (.es) receives an honorary mention in the Triplification Challenge 2010",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/139-sssw11-announcement/index.html",
+      "title": "SSSW11 announcement",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/141-oeg-participates-wop-2010-atiswc-2010/index.html",
+      "title": "The OEG participates in the WOP 2010 within the ISWC 2010",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/143-oeg-workshop-iwest-iswc-2010/index.html",
+      "title": "The OEG co-organizes the IWEST 2010 workshop within ISWC 2010",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/144-two-oeg-papers-iswc-2010/index.html",
+      "title": "Two OEG papers at ISWC 2010",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/155-elena-montiel-ponsoda-defends-phd-thesis/index.html",
+      "title": "Elena Montiel-Ponsoda defends her PhD thesis",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/167-cbuil-developes-sparql-dqp-system/index.html",
+      "title": "Carlos Buil developes the SPARQL-DQP system",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/173-geomtry2rdf-released/index.html",
+      "title": "Released geometry2rdf",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/174-map4rdf-released/index.html",
+      "title": "Released map4rdf",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/175-oeg-announces-benchmark-for-federated-sparql-query-applications/index.html",
+      "title": "OEG announces a benchmark for benchmarking federated SPARQL query applications",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/178-ogsa-dai-project-released-version-4-1/index.html",
+      "title": "The OGSA-DAI project have released version 4.1 of its software",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/180-three-oeg-papers-eswc-2011/index.html",
+      "title": "Three OEG papers at ESWC 2011",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/181-boris-defends-phd-thesis/index.html",
+      "title": "Boris Villazón-Terrazas defends his PhD thesis",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/183-two-oeg-papers-seke-2011/index.html",
+      "title": "Two OEG papers at SEKE 2011",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/189-luis-manuel-vilches-defends-phd-thesis/index.html",
+      "title": "Luis Manuel Vilches Blázquez defends his PhD thesis",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/19-geolinkeddata-portal/index.html",
+      "title": "GeoLinkedData.es portal announcement",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/190-new-semantic-model-improves-mobile-telephone-user-experience/index.html",
+      "title": "A new semantic model improves mobile telephone user experience",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/196-informe-final-del-w3c-semantic-sensor-network-incubator/index.html",
+      "title": "Informe Final del W3C Semantic Sensor Network Incubator",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/199-daniel-vila-suero-publica-en-el-ifla/index.html",
+      "title": "Daniel Vila Suero published at the IFLA",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/202-el-viajero-wins-open-track-triplification-challenge-2011/index.html",
+      "title": "El Viajero Linked Data wins the Open Track in the Triplification Challenge 2011",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/203-oeg-receives-two-awards-at-i-semantics-2011/index.html",
+      "title": "OEG receives two awards at international conference I-SEMANTICS 2011",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/205-el-oeg-presenta-un-articulo-en-la-conferencia-dc-2011-dublin-core-metadata-initiative/index.html",
+      "title": "OEG presents an article at the DC-2011 conference (Dublin Core Metadata Initiative)",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/206-eelena-montiel-ponsoda-participa-en-la-organizacion-de-la-segunda-edicion-del-workshop-multilingual-semantic-web-en-la-conferencia-iswc-2011/index.html",
+      "title": "Elena Montiel-Ponsoda co-organizes the second edition of the Multilingual Semantic Web workshop at the ISWC 2011",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/207-conferencia-semantic-workflows-for-large-scale-scientific-data-analysis/index.html",
+      "title": "Semantic Workflows for Large-Scale Scientific Data Analysis Conference",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/208-a-provenance-aware-linked-data-application-for-trip-management-and-organization/index.html",
+      "title": "A Provenance-Aware Linked Data Application for Trip Management and Organization",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/211-ingenieria-ontologica-anuncio-de-libro/index.html",
+      "title": "Ontology Engineering: Book announcement",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/214-oscar-corcho-abre-jornadas-ingenieria-software-ull/index.html",
+      "title": "Óscar Corcho abre las IV Jornadas de Ingeniería de Software de la ULL",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/215-luis-m-vilches-participa-en-la-semana-de-la-ciencia-2011/index.html",
+      "title": "Luis M. Vilches participa en la Semana de la Ciencia 2011",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/216-entrevista-a-luis-m-vilches-en-el-contexto-de-las-ii-jornadas-ibericas-de-infraestructuras-de-datos-espaciales/index.html",
+      "title": "Entrevista a Luis M. Vilches en el contexto de las II Jornadas Ibéricas de Infraestructuras de Datos Espaciales (JIIDE)",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/217-inmaculada-alvarez-de-mon-abrio-new-trends-in-english-studies-vii-en-la-coruna/index.html",
+      "title": "Inmaculada Álvarez de Mon abrió el ciclo de conferencias New Trends in English Studies VII en La Coruña",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/225-a-datos-enlazados-en-la-biblioteca-nacional-de-espana/index.html",
+      "title": "Datos enlazados en la Biblioteca Nacional de España",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/226-mcsuarez-premio-extraordinario-tesis-doctoral/index.html",
+      "title": "Mari Carmen Suárez de Figueroa Baonza receives Outstanding Award for her PhD Thesis",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/231-datosbnees/index.html",
+      "title": "OEG presents datos.bne.es initiative",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/233-dvila-presents-second-symposium-information-public-sector/index.html",
+      "title": "Daniel Vila presents at the \"II Jornada sobre reutilización de la información del sector público\"",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/244-philippcimiano-imparte-el-seminario/index.html",
+      "title": "Philipp Cimiano gives Statistical Natural Language Processing Seminar",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/254-ontology-engineering-in-a-networked-world/index.html",
+      "title": "Ontology Engineering in a Networked World",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/285-3rd-best-paper-award-for-oeg-members-at-seke2012-conference/index.html",
+      "title": "3rd Best Paper Award for OEG members at SEKE2012 conference",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/295-oeg-talk-datos-gob-es/index.html",
+      "title": "El OEG en las acciones formativas de datos.gob.es",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/296-dvila-gives-web-seminar-lodataims/index.html",
+      "title": "Daniel Vila Suero impartirá el seminario web LOD@AIMS",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/298-lmvilches-premio-extraordinario-tesis-doctoral/index.html",
+      "title": "Luis Manuel Vilches receives Outstanding Award for her PhD Thesis",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/301-created-w3c-recommendation-sparql11-federated-query/index.html",
+      "title": "Created the \"W3C Recommendation SPARQL1.1 Federated Query\"",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/309-herramienta-global-monitoring-system-monitorizar-servicios-cloud-computing/index.html",
+      "title": "Herramienta Global Monitoring System permite monitorizar los servicios de cloud computing",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/312-miembros-oeg-consiguen-mencion-especial-concurso-datos-abiertos-castilla-leon/index.html",
+      "title": "Miembros del oeg consiguen mención especial en el concurso \"Datos Abiertos de Castilla y León\" para dispositivos móviles",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/317-oeg-6-position-upm-research-groups/index.html",
+      "title": "OEG in sixth position in UPM research groups ranking",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/348-registration-open-ld4sc-15/index.html",
+      "title": "Registration open for LD4SC-15",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/358-asun-award-ada-byron-2015/index.html",
+      "title": "Asunción Gómez-Pérez wins Ada Byron award to technologist woman 2015",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/362-miembros-oeg-premio-innovacion-fujitsu-laboratories-europe-innovation-award/index.html",
+      "title": "Miembros del OEG reciben el premio especial de Innovación \"Fujitsu Laboratories of Europe Innovation Award\"",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/366-overview-ld4sc-2015/index.html",
+      "title": "Overview of the 1st Summer School on Smart Cities and Linked Open Data",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/369-overview-sd-llod-15/index.html",
+      "title": "Overview of the 1st Summer Datathon on Linguistic Linked Open Data",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/381-asun-premio-upm-investigacion-2015/index.html",
+      "title": "Asunción Gómez, Premio UPM de Investigación 2015",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/382-valentina-tamma-talk-9-february/index.html",
+      "title": "Talk \"Anytime ontology alignment in opportunistic environments\" by Valentina Tamma February, 9th",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/396-2016-04-15-10-51-47/index.html",
+      "title": "La directora del OEG, Asunción Gómez Pérez, galardonada con el Premio Aritmel 2015",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/397-2016-04-15-11-01-54/index.html",
+      "title": "Asunción Gómez Pérez, Head of the OEG, awarded with Artimel Prize 2015",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/398-asun-vice-rector-research-innovation-doctoral-studies-upm/index.html",
+      "title": "Asunción Gómez-Pérez, Vice-Rector for Research, Innovation and Doctoral Studies of the UPM",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/399-mobile-age-senior-citizens-open-government-data/index.html",
+      "title": "Mobile Age, making senior citizens benefit from open government data",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/400-article-european-legal-framework-linkeddata/index.html",
+      "title": "An OEG article analyzes the European legal framework for the publication and consumption of linked data",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/401-asun-premio-nacional-aritmel-2015/index.html",
+      "title": "Professor Asunción Gómez-Perez granted with the Aritmel National Computer Science Award 2015",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/402-entrevista-asun/index.html",
+      "title": "“Debemos atraer a los investigadores jóvenes a la UPM” Entrevista a Asunción Gómez-Pérez",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/403-discurso-asun/index.html",
+      "title": "\"Investigación, innovación y docencia, los tres ejes de la vida académica\" discurso de agradecimiento de Asunción Gómez-Pérez",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/404-oscar-corcho-premio-raing-2016/index.html",
+      "title": "Oscar Corcho recibe el Premio Juan López de Peñalver de la Real Academia de Ingeniería",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/405-entrevista-oscar-corcho/index.html",
+      "title": "\"Todos llevamos un trocito de científico dentro”. Entrevista a Oscar Corcho",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/406-acercando-ciencia-ciudadana/index.html",
+      "title": "Acercando la ciencia a estudiantes de secundaria y bachillerato con SlideWiki y STARS4ALL",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/407-proyectos-oeg/index.html",
+      "title": "Tres proyectos del OEG, entre las diez mejores ideas seleccionadas por el “Desafío Aporta 2017”",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/408-mariano-rico-galardonado/index.html",
+      "title": "Mariano Rico, investigador del Ontology Engineering Group, galardonado con el III premio del concurso Aporta",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/409-modelo-captura-datos/index.html",
+      "title": "Un nuevo modelo de captura de datos permite videojuegos “superconectados”",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/410-guadalupe-aguado-aesla/index.html",
+      "title": "Guadalupe Aguado, profesora de la UPM, ve reconocida su trayectoria profesional al dar nombre a un galardón para jóvenes investigadores",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/411-pymes-barreras-legales/index.html",
+      "title": "Un proyecto europeo de innovación facilitará que las pymes sorteen las barreras lingüísticas y legales",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/412-summer-code-2018/index.html",
+      "title": "La UPM trae por primera vez a España el Open Summer Code 2018",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/413-agp-academy-sciences/index.html",
+      "title": "Asunción Goméz Perez ingresa en la European Academy of Sciences",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/414-climathon-2018/index.html",
+      "title": "El OEG organiza el Climathon Madrid por segundo año consecutivo",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/415-datosbne-award/index.html",
+      "title": "El proyecto Datos.bne.es, desarrollado por el Grupo de Ingeniería Ontológica de la UPM, galardonado por el Consejo de Cooperación Bibliotecaria",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/416-premio-know-square/index.html",
+      "title": "Asunción Gómez Pérez recibe el Premio Know Square a la Trayectoria Divulgativa Ejemplar 2018",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/417-xxxii-conferencia-conocimento/index.html",
+      "title": "El OEG organiza la XXXII edición de la Conferencia Internacional sobre Conocimiento Jurídico y Sistemas de Información",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/418-dia-datos-abiertos/index.html",
+      "title": "El OEG organiza, junto a ODI Madrid y el Ayuntamiento de Alcobendas, el Día Internacional de los Datos Abiertos en Madrid",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/419-drugs-4-covid/index.html",
+      "title": "#DRUGS4COVID, un proyecto para procesar, clasificar, validar y publicar la literatura científica sobre COVID-19",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/420-ciencia-colaboracion/index.html",
+      "title": "Hay que colaborar, no competir. La Ciencia está relacionada con la colaboración",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/421-drugs4covid/index.html",
+      "title": "Intentamos “beber” de todas las publicaciones científicas para facilitar la búsqueda de información",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/422-elmundo-drugs4covid/index.html",
+      "title": "El diario El Mundo se hace eco del proyecto DRUGS4COVID",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/last-news/index.html",
+      "title": "El diario El Mundo se hace eco del proyecto DRUGS4COVID",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/en/linkeddata/347-linkeddata-es/index.html",
+      "title": "LinkedData.es",
+      "section": "linkeddata"
+    },
+    {
+      "path": "index.php/en/linkeddata/73-geolinkeddata/index.html",
+      "title": "GeoLinked Data",
+      "section": "linkeddata"
+    },
+    {
+      "path": "index.php/en/linkeddata/index.html",
+      "title": "LinkedData.es",
+      "section": "linkeddata"
+    },
+    {
+      "path": "index.php/en/m-teaching/index.html",
+      "title": "Teaching",
+      "section": "m-teaching"
+    },
+    {
+      "path": "index.php/en/masterstudents/108-ghis/index.html",
+      "title": "Ghislain Auguste Atemezing",
+      "section": "masterstudents"
+    },
+    {
+      "path": "index.php/en/masterstudents/132-fradulovic/index.html",
+      "title": "Filip Radulovic",
+      "section": "masterstudents"
+    },
+    {
+      "path": "index.php/en/masterstudents/14-mpoveda/index.html",
+      "title": "María Poveda Villalón",
+      "section": "masterstudents"
+    },
+    {
+      "path": "index.php/en/masterstudents/28-dgarijo/index.html",
+      "title": "Daniel Garijo",
+      "section": "masterstudents"
+    },
+    {
+      "path": "index.php/en/masterstudents/354-cbadenes/index.html",
+      "title": "Carlos Badenes",
+      "section": "masterstudents"
+    },
+    {
+      "path": "index.php/en/masterstudents/37-isantana/index.html",
+      "title": "Idafen Santana Pérez",
+      "section": "masterstudents"
+    },
+    {
+      "path": "index.php/en/masterstudents/index.html",
+      "title": "Master students",
+      "section": "masterstudents"
+    },
+    {
+      "path": "index.php/en/material-used-papers/146-collaborative-ontology-editing-framework-usability-survey/index.html",
+      "title": "Collaborative Ontology Editing Framework - Usability Survey",
+      "section": "material-used-papers"
+    },
+    {
+      "path": "index.php/en/material-used-papers/195-efficient-inference-aware-rdb2rdf-query-rewriting/index.html",
+      "title": "Efficient Inference-aware RDB2RDF Query Rewriting",
+      "section": "material-used-papers"
+    },
+    {
+      "path": "index.php/en/material-used-papers/234-characterising-emergent-semantics-twitter-lists/index.html",
+      "title": "Characterising Emergent Semantics in Twitter Lists",
+      "section": "material-used-papers"
+    },
+    {
+      "path": "index.php/en/material-used-papers/253-semantic-grounding-tags-sem4tags/index.html",
+      "title": "Semantic Grounding of Tags (sem4tags)",
+      "section": "material-used-papers"
+    },
+    {
+      "path": "index.php/en/material-used-papers/307-detecting-common-scientific-workflow-fragments-using-templates-execution-provenance/index.html",
+      "title": "Detecting common scientific workflow fragments using templates and execution provenance",
+      "section": "material-used-papers"
+    },
+    {
+      "path": "index.php/en/material-used-papers/index.html",
+      "title": "Detecting common scientific workflow fragments using templates and execution provenance",
+      "section": "material-used-papers"
+    },
+    {
+      "path": "index.php/en/methodologies/59-neon-methodology/index.html",
+      "title": "The NeOn Methodology",
+      "section": "methodologies"
+    },
+    {
+      "path": "index.php/en/methodologies/index.html",
+      "title": "The NeOn Methodology",
+      "section": "methodologies"
+    },
+    {
+      "path": "index.php/en/old-technologies/16-owldoc/index.html",
+      "title": "OWLDoc",
+      "section": "old-technologies"
+    },
+    {
+      "path": "index.php/en/old-technologies/57-nor2o/index.html",
+      "title": "NOR2O",
+      "section": "old-technologies"
+    },
+    {
+      "path": "index.php/en/old-technologies/60-webode/index.html",
+      "title": "WebODE",
+      "section": "old-technologies"
+    },
+    {
+      "path": "index.php/en/old-technologies/74-odesew/index.html",
+      "title": "ODESeW",
+      "section": "old-technologies"
+    },
+    {
+      "path": "index.php/en/old-technologies/76-wsdaiont/index.html",
+      "title": "WS-DAIOnt-RDF(S)",
+      "section": "old-technologies"
+    },
+    {
+      "path": "index.php/en/old-technologies/9-r2o-odemapster/index.html",
+      "title": "R2O and ODEMapster (deprecated)",
+      "section": "old-technologies"
+    },
+    {
+      "path": "index.php/en/old-technologies/index.html",
+      "title": "NOR2O",
+      "section": "old-technologies"
+    },
+    {
+      "path": "index.php/en/ontologies/106-icps-ontologies/index.html",
+      "title": "ICPS Ontology Network",
+      "section": "ontologies"
+    },
+    {
+      "path": "index.php/en/ontologies/107-hydrontology/index.html",
+      "title": "hydrOntology: a global ontology of the hydrographical domain",
+      "section": "ontologies"
+    },
+    {
+      "path": "index.php/en/ontologies/152-phenomenontology/index.html",
+      "title": "PhenomenOntology",
+      "section": "ontologies"
+    },
+    {
+      "path": "index.php/en/ontologies/177-normv/index.html",
+      "title": "Non-Ontological Resource Metadata Vocabulary (NoRMV)",
+      "section": "ontologies"
+    },
+    {
+      "path": "index.php/en/ontologies/224-buscamedia-ontologies-m3/index.html",
+      "title": "Buscamedia Ontologies: M3",
+      "section": "ontologies"
+    },
+    {
+      "path": "index.php/en/ontologies/288-ontologies-user-generated-classification-systems/index.html",
+      "title": "Ontologies from User-Generated Classification Systems",
+      "section": "ontologies"
+    },
+    {
+      "path": "index.php/en/ontologies/75-omv/index.html",
+      "title": "OMV - Ontology Metadata Vocabulary",
+      "section": "ontologies"
+    },
+    {
+      "path": "index.php/en/ontologies/81-research-proj-ontologies/index.html",
+      "title": "FP Research project ontologies",
+      "section": "ontologies"
+    },
+    {
+      "path": "index.php/en/ontologies/82-mio-ontologies/index.html",
+      "title": "mIO! ontology network",
+      "section": "ontologies"
+    },
+    {
+      "path": "index.php/en/ontologies/83-geobuddies-ontologies/index.html",
+      "title": "Geobuddies ontology network",
+      "section": "ontologies"
+    },
+    {
+      "path": "index.php/en/ontologies/84-lir-ontology/index.html",
+      "title": "LIR - Ontology",
+      "section": "ontologies"
+    },
+    {
+      "path": "index.php/en/ontologies/85-metascheduler-ontologies/index.html",
+      "title": "Metascheduler ontology",
+      "section": "ontologies"
+    },
+    {
+      "path": "index.php/en/ontologies/86-omv-ontology/index.html",
+      "title": "OMV - Ontology",
+      "section": "ontologies"
+    },
+    {
+      "path": "index.php/en/ontologies/99-hrmontology/index.html",
+      "title": "Human Resources Management Ontology",
+      "section": "ontologies"
+    },
+    {
+      "path": "index.php/en/ontologies/index.html",
+      "title": "Buscamedia Ontologies: M3",
+      "section": "ontologies"
+    },
+    {
+      "path": "index.php/en/past-collaborators/index.html",
+      "title": "Collaborators",
+      "section": "past-collaborators"
+    },
+    {
+      "path": "index.php/en/past-news/110-researchers-oeg-develop-system-preventdepletion-fishery-resources/index.html",
+      "title": "Researchers from the School of Computing are partnering the development of a computer system to prevent the depletion of world fishery resources",
+      "section": "past-news"
+    },
+    {
+      "path": "index.php/en/past-news/111-european-project-applies-semantic-grid-satellites-insurance-companies/index.html",
+      "title": "A European project applies the Semantic Grid to satellites and insurance companies",
+      "section": "past-news"
+    },
+    {
+      "path": "index.php/en/past-news/112-two-articles-oeg-researchers-among-most-cited-ieee-intelligent-systems-journal/index.html",
+      "title": "Two articles by UPM Facultad de Informática researchers listed among the most cited articles of the IEEE Intelligent Systems journal",
+      "section": "past-news"
+    },
+    {
+      "path": "index.php/en/past-news/113-sisth-european-summer-school-ontological-engineering-semantic-web-start-cercedilla-next-week/index.html",
+      "title": "The 6th European Summer School on Ontological Engineering and Semantic Web to start in Cercedilla next week",
+      "section": "past-news"
+    },
+    {
+      "path": "index.php/en/past-news/114-methodology-developed-underpins-geospatial-ontology-deployed-forestry-management-cuba/index.html",
+      "title": "A methodology developed at the UPM's Facultad de Informática underpins the geospatial ontology deployed for forestry management in Cuba",
+      "section": "past-news"
+    },
+    {
+      "path": "index.php/en/past-news/115-5-eswc-organized-oeg-kicksoff-tenerife/index.html",
+      "title": "The 5th European Semantic Web Conference, organized by the Facultad de Informática's OEG, kicks off at Tenerife",
+      "section": "past-news"
+    },
+    {
+      "path": "index.php/en/past-news/116-researcher-asun-interviewed-video-madri-d/index.html",
+      "title": "Researcher Asunción Gómez, interviewed in a video of madri+d",
+      "section": "past-news"
+    },
+    {
+      "path": "index.php/en/past-news/117-research-developed-fiupm-empowers-web-data/index.html",
+      "title": "Research developed at the Facultad de Informática empowers the Web of Data",
+      "section": "past-news"
+    },
+    {
+      "path": "index.php/en/past-news/118-warning-system-predicting-floods-forest-fires/index.html",
+      "title": "An early warning system for predicting floods and forest fires",
+      "section": "past-news"
+    },
+    {
+      "path": "index.php/en/past-news/119-new-european-project-boost-multilingual-internet-use/index.html",
+      "title": "A new European project to boost multilingual Internet use",
+      "section": "past-news"
+    },
+    {
+      "path": "index.php/en/past-news/120-asun-semantic-web-revolution/index.html",
+      "title": "Asunción Gómez: \"The Semantic Web is a revolution\"",
+      "section": "past-news"
+    },
+    {
+      "path": "index.php/en/past-news/129-new-jobs-opportunities/index.html",
+      "title": "New job opportunities",
+      "section": "past-news"
+    },
+    {
+      "path": "index.php/en/past-news/20-geobuddies-portal/index.html",
+      "title": "GeoBuddies.net portal announcement",
+      "section": "past-news"
+    },
+    {
+      "path": "index.php/en/past-news/21-sssw09-finished/index.html",
+      "title": "SSSW09 finished",
+      "section": "past-news"
+    },
+    {
+      "path": "index.php/en/past-news/index.html",
+      "title": "New job opportunities",
+      "section": "past-news"
+    },
+    {
+      "path": "index.php/en/people/9-pastcollaborators/index.html",
+      "title": "About us",
+      "section": "people"
+    },
+    {
+      "path": "index.php/en/people/index.html",
+      "title": "Asunción Gómez Pérez",
+      "section": "people"
+    },
+    {
+      "path": "index.php/en/phd/353-pcalleja/index.html",
+      "title": "Pablo Calleja",
+      "section": "phd"
+    },
+    {
+      "path": "index.php/en/phd/385-dchaves/index.html",
+      "title": "David Chaves Fraga",
+      "section": "phd"
+    },
+    {
+      "path": "index.php/en/phd/389-acimmino/index.html",
+      "title": "Andrea Cimmino",
+      "section": "phd"
+    },
+    {
+      "path": "index.php/en/phd/400-jarenas/index.html",
+      "title": "Julián Arenas Guerrero",
+      "section": "phd"
+    },
+    {
+      "path": "index.php/en/phd/401-eruckhaus/index.html",
+      "title": "Edna Ruckhaus",
+      "section": "phd"
+    },
+    {
+      "path": "index.php/en/phd/54-jarg/index.html",
+      "title": "Jose Ángel Ramos Gargantilla",
+      "section": "phd"
+    },
+    {
+      "path": "index.php/en/phd/index.html",
+      "title": "Pablo Calleja",
+      "section": "phd"
+    },
+    {
+      "path": "index.php/en/phd-research-oeg/352/index.html",
+      "title": "Join us",
+      "section": "phd-research-oeg"
+    },
+    {
+      "path": "index.php/en/phd-research-oeg/index.html",
+      "title": "Undertaking PhD research at OEG",
+      "section": "phd-research-oeg"
+    },
+    {
+      "path": "index.php/en/phdstudents/354-cbadenes/index.html",
+      "title": "Carlos Badenes-Olmedo",
+      "section": "phdstudents"
+    },
+    {
+      "path": "index.php/en/phdstudents/386-mnavas/index.html",
+      "title": "María Navas Loro",
+      "section": "phdstudents"
+    },
+    {
+      "path": "index.php/en/phdstudents/387-aalobaid/index.html",
+      "title": "Ahmad Alobaid",
+      "section": "phdstudents"
+    },
+    {
+      "path": "index.php/en/phdstudents/390-pmchozas/index.html",
+      "title": "Patricia Martín Chozas",
+      "section": "phdstudents"
+    },
+    {
+      "path": "index.php/en/phdstudents/391-eamador/index.html",
+      "title": "Elvira Amador Domínguez",
+      "section": "phdstudents"
+    },
+    {
+      "path": "index.php/en/phdstudents/393-aiglesias/index.html",
+      "title": "Ana Iglesias Molina",
+      "section": "phdstudents"
+    },
+    {
+      "path": "index.php/en/phdstudents/394-besteves/index.html",
+      "title": "Beatriz Esteves",
+      "section": "phdstudents"
+    },
+    {
+      "path": "index.php/en/phdstudents/395-mzichichi/index.html",
+      "title": "Mirko Zichichi",
+      "section": "phdstudents"
+    },
+    {
+      "path": "index.php/en/phdstudents/396-jucanbe/index.html",
+      "title": "Juan Cano de Benito",
+      "section": "phdstudents"
+    },
+    {
+      "path": "index.php/en/phdstudents/397-rsaniei/index.html",
+      "title": "Rana Saniei",
+      "section": "phdstudents"
+    },
+    {
+      "path": "index.php/en/phdstudents/398-schavez/index.html",
+      "title": "Serge Chávez Feria",
+      "section": "phdstudents"
+    },
+    {
+      "path": "index.php/en/phdstudents/399-sgonzalez/index.html",
+      "title": "Salvador González Gerpe",
+      "section": "phdstudents"
+    },
+    {
+      "path": "index.php/en/phdstudents/index.html",
+      "title": "Ahmad Alobaid",
+      "section": "phdstudents"
+    },
+    {
+      "path": "index.php/en/pressnotes/121-geolinkeddata-presented-deri/index.html",
+      "title": "GeoLinkedData (.es) is presented at DERI",
+      "section": "pressnotes"
+    },
+    {
+      "path": "index.php/en/pressnotes/197-entrevista-a-carlos-buil-en-el-ddc-de-uchile/index.html",
+      "title": "Entrevista a Carlos Buil  en el DCC de UChile",
+      "section": "pressnotes"
+    },
+    {
+      "path": "index.php/en/pressnotes/22-new-mobile-application-for-pilgrims/index.html",
+      "title": "A new application for mobile phones that will assist pilgrims in the Way  of St. James",
+      "section": "pressnotes"
+    },
+    {
+      "path": "index.php/en/pressnotes/23-ign-information-integrated-linked-open-data/index.html",
+      "title": "Integrated the information of the Nation Geographic Institute with Linked Open Data",
+      "section": "pressnotes"
+    },
+    {
+      "path": "index.php/en/pressnotes/232-oscar-corcho-en-hacia-una-web-de-datos/index.html",
+      "title": "Óscar Corcho en Hacia una web de datos",
+      "section": "pressnotes"
+    },
+    {
+      "path": "index.php/en/pressnotes/299-ocorcho-inicia-ciclo-revolucion-datos/index.html",
+      "title": "Óscar Corcho inicia el ciclo \"La revolución de los datos\"",
+      "section": "pressnotes"
+    },
+    {
+      "path": "index.php/en/pressnotes/373-ld-multilinguismo-linguistica-humanidades/index.html",
+      "title": "Datos enlazados y multilingüismo para la lingüística y las humanidades digitales",
+      "section": "pressnotes"
+    },
+    {
+      "path": "index.php/en/pressnotes/index.html",
+      "title": "Datos enlazados y multilingüismo para la lingüística y las humanidades digitales",
+      "section": "pressnotes"
+    },
+    {
+      "path": "index.php/en/publications/index.html",
+      "title": "Publications",
+      "section": "publications"
+    },
+    {
+      "path": "index.php/en/researchareas/2-ontologicalengineering/index.html",
+      "title": "Ontological Engineering",
+      "section": "researchareas"
+    },
+    {
+      "path": "index.php/en/researchareas/3-semanticscience/index.html",
+      "title": "Semantic e-Science",
+      "section": "researchareas"
+    },
+    {
+      "path": "index.php/en/researchareas/303/index.html",
+      "title": "Research Object for Scholarly Communication Community Group",
+      "section": "researchareas"
+    },
+    {
+      "path": "index.php/en/researchareas/303-w3c-ro-scholarly-communication-community-group/index.html",
+      "title": "Research Object for Scholarly Communication Community Group",
+      "section": "researchareas"
+    },
+    {
+      "path": "index.php/en/researchareas/4-semanticweb/index.html",
+      "title": "Semantic Web and Linked Data",
+      "section": "researchareas"
+    },
+    {
+      "path": "index.php/en/researchareas/5-internetofthings/index.html",
+      "title": "Data Integration (Big Data and Real World Internet)",
+      "section": "researchareas"
+    },
+    {
+      "path": "index.php/en/researchareas/5-internetofthings-bigdata/index.html",
+      "title": "Data Integration (Big Data and Real World Internet)",
+      "section": "researchareas"
+    },
+    {
+      "path": "index.php/en/researchareas/6-naturallanguageprocessing/index.html",
+      "title": "Natural Language Processing",
+      "section": "researchareas"
+    },
+    {
+      "path": "index.php/en/researchareas/index.html",
+      "title": "Ontological Engineering",
+      "section": "researchareas"
+    },
+    {
+      "path": "index.php/en/researchareaslink/index.html",
+      "title": "Ontological Engineering",
+      "section": "researchareaslink"
+    },
+    {
+      "path": "index.php/en/services/322-spanish-chapter-dbpedia/index.html",
+      "title": "Spanish Chapter of DBpedia",
+      "section": "services"
+    },
+    {
+      "path": "index.php/en/services/index.html",
+      "title": "Spanish Chapter of DBpedia",
+      "section": "services"
+    },
+    {
+      "path": "index.php/en/standardization-activities/168-w3c-provenance-incubator-group/index.html",
+      "title": "W3C Provenance Working Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/en/standardization-activities/169-w3c-egovernment-interest-group/index.html",
+      "title": "W3C eGovernment Interest Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/en/standardization-activities/170-rdb2rdf-working-group/index.html",
+      "title": "RDB2RDF Working Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/en/standardization-activities/176-dcmi-metadata-provenance-task-group/index.html",
+      "title": "DCMI Metadata Provenance Task Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/en/standardization-activities/185/index.html",
+      "title": "W3C Government Linked Data Working Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/en/standardization-activities/185-w3c-gld-working-group/index.html",
+      "title": "W3C Government Linked Data Working Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/en/standardization-activities/185-w3c-sparql-working-group/index.html",
+      "title": "W3C Government Linked Data Working Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/en/standardization-activities/186-w3c-ssn-incubator-group/index.html",
+      "title": "W3C Semantic Sensor Network Incubator Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/en/standardization-activities/187-w3c-library-linked-data-incubator-group/index.html",
+      "title": "W3C Library Linked Data Incubator Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/en/standardization-activities/188-w3c-media-annotations-working-group/index.html",
+      "title": "W3C Media Annotations Working Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/en/standardization-activities/193-iso-tc-37/index.html",
+      "title": "ISO TC 37",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/en/standardization-activities/277-semantic-sensor-networks-community-group/index.html",
+      "title": "Semantic Sensor Networks Community Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/en/standardization-activities/278-semantic-news-community-group/index.html",
+      "title": "Semantic News Community Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/en/standardization-activities/279-networked-data-community-group/index.html",
+      "title": "Networked Data Community Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/en/standardization-activities/281-actividades-de-estandarizacion/index.html",
+      "title": "Standardization activities",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/en/standardization-activities/300/index.html",
+      "title": "W3C Provenance Incubator Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/en/standardization-activities/300-w3c-provenance-incub-group/index.html",
+      "title": "W3C Provenance Incubator Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/en/standardization-activities/303/index.html",
+      "title": "Research Object for Scholarly Communication Community Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/en/standardization-activities/303-w3c-ro-scholarly-communication-community-group/index.html",
+      "title": "Research Object for Scholarly Communication Community Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/en/standardization-activities/index.html",
+      "title": "Standardization activities",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/en/t-teaching/239-other-courses/index.html",
+      "title": "Other courses",
+      "section": "t-teaching"
+    },
+    {
+      "path": "index.php/en/t-teaching/240-summer-school-ontology-engineering-semantic-web/index.html",
+      "title": "Summer School on Ontology Engineering and the Semantic Web",
+      "section": "t-teaching"
+    },
+    {
+      "path": "index.php/en/t-teaching/241-previous-courses/index.html",
+      "title": "Previous courses",
+      "section": "t-teaching"
+    },
+    {
+      "path": "index.php/en/t-teaching/242-course-2011-2012/index.html",
+      "title": "Course 2011-2012",
+      "section": "t-teaching"
+    },
+    {
+      "path": "index.php/en/t-teaching/index.html",
+      "title": "Course 2011-2012",
+      "section": "t-teaching"
+    },
+    {
+      "path": "index.php/en/teachers/11-ocorcho/index.html",
+      "title": "Oscar Corcho",
+      "section": "teachers"
+    },
+    {
+      "path": "index.php/en/teachers/12-rgarcia/index.html",
+      "title": "Raul Garcia-Castro",
+      "section": "teachers"
+    },
+    {
+      "path": "index.php/en/teachers/14-mpoveda/index.html",
+      "title": "María Poveda Villalón",
+      "section": "teachers"
+    },
+    {
+      "path": "index.php/en/teachers/194-asun/index.html",
+      "title": "Asunción Gómez Pérez",
+      "section": "teachers"
+    },
+    {
+      "path": "index.php/en/teachers/284-vrodriguez/index.html",
+      "title": "Víctor Rodríguez Doncel",
+      "section": "teachers"
+    },
+    {
+      "path": "index.php/en/teachers/30-dgarijo/index.html",
+      "title": "Daniel Garijo",
+      "section": "teachers"
+    },
+    {
+      "path": "index.php/en/teachers/33-mcsuarez/index.html",
+      "title": "Mari Carmen Suárez-Figueroa",
+      "section": "teachers"
+    },
+    {
+      "path": "index.php/en/teachers/356-jbajo/index.html",
+      "title": "Javier Bajo",
+      "section": "teachers"
+    },
+    {
+      "path": "index.php/en/teachers/389-emilioserrano/index.html",
+      "title": "Emilio Serrano",
+      "section": "teachers"
+    },
+    {
+      "path": "index.php/en/teachers/40-marianorico/index.html",
+      "title": "Mariano Rico",
+      "section": "teachers"
+    },
+    {
+      "path": "index.php/en/teachers/43-mperez/index.html",
+      "title": "María S. Pérez-Hernández",
+      "section": "teachers"
+    },
+    {
+      "path": "index.php/en/teachers/52-emontiel/index.html",
+      "title": "Elena Montiel Ponsoda",
+      "section": "teachers"
+    },
+    {
+      "path": "index.php/en/teachers/index.html",
+      "title": "Asunción Gómez Pérez",
+      "section": "teachers"
+    },
+    {
+      "path": "index.php/en/technologies/109-rdfresource/index.html",
+      "title": "OGSA-DAI RDF Resource",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/en/technologies/122-sitemap4rdf/index.html",
+      "title": "sitemap4rdf",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/en/technologies/138-sem4tags/index.html",
+      "title": "Sem4Tags",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/en/technologies/151-geometry2rdf/index.html",
+      "title": "geometry2rdf",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/en/technologies/166-sparql-dqp/index.html",
+      "title": "SPARQL-DQP",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/en/technologies/17-labeltranslator/index.html",
+      "title": "LabelTranslator",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/en/technologies/172-map4rdf/index.html",
+      "title": "map4rdf",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/en/technologies/228-marimba/index.html",
+      "title": "MARiMbA",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/en/technologies/273-vocab-express/index.html",
+      "title": "vocab-express",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/en/technologies/292-oops/index.html",
+      "title": "OOPS! – OntOlogy Pitfall Scanner!",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/en/technologies/314-kyrie/index.html",
+      "title": "Kyrie",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/en/technologies/315-morph-rdb/index.html",
+      "title": "morph-RDB",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/en/technologies/316-morph-gft/index.html",
+      "title": "Morph-GFT",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/en/technologies/320-morph-streams/index.html",
+      "title": "morph-streams",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/en/technologies/327-cider-cl/index.html",
+      "title": "CIDER-CL",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/en/technologies/328-lemon/index.html",
+      "title": "Lexical Model for ONtologies (lemon)",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/en/technologies/331-morph-ldp/index.html",
+      "title": "morph-LDP",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/en/technologies/334-morph/index.html",
+      "title": "morph",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/en/technologies/345-ldp4j/index.html",
+      "title": "LDP4j",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/en/technologies/350-software-catalog/index.html",
+      "title": "SOFTWARE CATALOG",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/en/technologies/61-gontt/index.html",
+      "title": "gOntt",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/en/technologies/63-lir/index.html",
+      "title": "LIR - Linguistic Information Repository",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/en/technologies/75-omv/index.html",
+      "title": "OMV - Ontology Metadata Vocabulary",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/en/technologies/76-wsdaiont/index.html",
+      "title": "WS-DAIOnt-RDF(S)",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/en/technologies/index.html",
+      "title": "SOFTWARE CATALOG",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/en/universitystaff/15-magarcia/index.html",
+      "title": "Miguel Angel Garcia Delgado",
+      "section": "universitystaff"
+    },
+    {
+      "path": "index.php/en/universitystaff/390-eguardia/index.html",
+      "title": "Esteban González Guardia",
+      "section": "universitystaff"
+    },
+    {
+      "path": "index.php/en/universitystaff/400-fyedro/index.html",
+      "title": "Francisco Yedro Martínez",
+      "section": "universitystaff"
+    },
+    {
+      "path": "index.php/en/universitystaff/401-jutande/index.html",
+      "title": "Juan Utande",
+      "section": "universitystaff"
+    },
+    {
+      "path": "index.php/en/universitystaff/402-vdepablo/index.html",
+      "title": "Virginia de Pablo Llorente",
+      "section": "universitystaff"
+    },
+    {
+      "path": "index.php/en/universitystaff/405-golivares/index.html",
+      "title": "Gustavo Olivares",
+      "section": "universitystaff"
+    },
+    {
+      "path": "index.php/en/universitystaff/406-kvazquez/index.html",
+      "title": "Karen Leticia Vázquez Flores",
+      "section": "universitystaff"
+    },
+    {
+      "path": "index.php/en/universitystaff/407-cwang/index.html",
+      "title": "Clark Wang",
+      "section": "universitystaff"
+    },
+    {
+      "path": "index.php/en/universitystaff/408-lcamacho/index.html",
+      "title": "Laura Camacho",
+      "section": "universitystaff"
+    },
+    {
+      "path": "index.php/en/universitystaff/96-ralcazar/index.html",
+      "title": "Raúl Álcazar Valdaracete",
+      "section": "universitystaff"
+    },
+    {
+      "path": "index.php/en/universitystaff/index.html",
+      "title": "Miguel Angel Garcia Delgado",
+      "section": "universitystaff"
+    },
+    {
+      "path": "index.php/es/activeprojects/386-retele/index.html",
+      "title": "ReTeLe",
+      "section": "activeprojects"
+    },
+    {
+      "path": "index.php/es/activeprojects/500-slidewiki/index.html",
+      "title": "SlideWiki",
+      "section": "activeprojects"
+    },
+    {
+      "path": "index.php/es/activeprojects/501-mobileage/index.html",
+      "title": "MobileAge",
+      "section": "activeprojects"
+    },
+    {
+      "path": "index.php/es/activeprojects/502-clarity/index.html",
+      "title": "CLARITY",
+      "section": "activeprojects"
+    },
+    {
+      "path": "index.php/es/activeprojects/504-stars4all/index.html",
+      "title": "STARS4ALL",
+      "section": "activeprojects"
+    },
+    {
+      "path": "index.php/es/activeprojects/505-vicinity/index.html",
+      "title": "VICINITY",
+      "section": "activeprojects"
+    },
+    {
+      "path": "index.php/es/activeprojects/506-oasis/index.html",
+      "title": "OASIS",
+      "section": "activeprojects"
+    },
+    {
+      "path": "index.php/es/activeprojects/507-esTextAnalytics/index.html",
+      "title": "esTextAnalytics",
+      "section": "activeprojects"
+    },
+    {
+      "path": "index.php/es/activeprojects/508-transformingtransport/index.html",
+      "title": "TransformingTransport",
+      "section": "activeprojects"
+    },
+    {
+      "path": "index.php/es/activeprojects/509-TBFY/index.html",
+      "title": "TheyBuyForYou",
+      "section": "activeprojects"
+    },
+    {
+      "path": "index.php/es/activeprojects/510-hcommonk/index.html",
+      "title": "HcommonK",
+      "section": "activeprojects"
+    },
+    {
+      "path": "index.php/es/activeprojects/index.html",
+      "title": "HcommonK",
+      "section": "activeprojects"
+    },
+    {
+      "path": "index.php/es/awards/index.html",
+      "title": "Premios",
+      "section": "awards"
+    },
+    {
+      "path": "index.php/es/benchmarks/index.html",
+      "title": "Federated SPARQL query benchmark",
+      "section": "benchmarks"
+    },
+    {
+      "path": "index.php/es/collaborations-agreement/130-convenio-ign-2007-actualidad/index.html",
+      "title": "Instituto Geográfico Nacional",
+      "section": "collaborations-agreement"
+    },
+    {
+      "path": "index.php/es/collaborations-agreement/131-agreement-rae/index.html",
+      "title": "Real Academia Española",
+      "section": "collaborations-agreement"
+    },
+    {
+      "path": "index.php/es/collaborations-agreement/71-icps/index.html",
+      "title": "Organización Mundial de la Salud, Ontología sobre Seguridad del Paciente",
+      "section": "collaborations-agreement"
+    },
+    {
+      "path": "index.php/es/collaborations-agreement/index.html",
+      "title": "Organización Mundial de la Salud, Ontología sobre Seguridad del Paciente",
+      "section": "collaborations-agreement"
+    },
+    {
+      "path": "index.php/es/completedprojects/136-wf4ever/index.html",
+      "title": "Wf4Ever",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/137-babeldata/index.html",
+      "title": "BabelData",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/145-mybigdata/index.html",
+      "title": "myBigData",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/163-redtematica/index.html",
+      "title": "Red Temática de Linked Data",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/237-ciudad2020/index.html",
+      "title": "CIUDAD2020",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/282-otalex/index.html",
+      "title": "OTALEX",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/291-almistack/index.html",
+      "title": "ALM iStack",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/329-doctorinventor/index.html",
+      "title": "DrInventor",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/332-ready4smartcities/index.html",
+      "title": "READY4SmartCities",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/336-lider/index.html",
+      "title": "LIDER",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/344-snomed-ct/index.html",
+      "title": "Anotación de fichas técnicas con SNOMED-CT",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/503-simon/index.html",
+      "title": "SIMON",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/56-semsorgrid/index.html",
+      "title": "SemsorGrid4Env",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/58-planetdata/index.html",
+      "title": "PlanetData",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/62-mio/index.html",
+      "title": "mIO!",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/64-scalus/index.html",
+      "title": "SCALUS",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/65-webenemasuno/index.html",
+      "title": "WEB n+1",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/66-buscamedia/index.html",
+      "title": "BUSCAMEDIA",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/67-reimdoc/index.html",
+      "title": "Reimdoc",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/68-seemp/index.html",
+      "title": "SEEMP",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/69-monnet/index.html",
+      "title": "MONNET",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/7-admire/index.html",
+      "title": "ADMIRE",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/70-dynalearn/index.html",
+      "title": "DynaLearn",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/72-autores30/index.html",
+      "title": "Autores 3.0",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/77-esperonto/index.html",
+      "title": "Esperonto",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/8-neon/index.html",
+      "title": "NeOn",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/80-ontogrid/index.html",
+      "title": "OntoGrid",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/87-virtual-spain/index.html",
+      "title": "España Virtual",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/88-seals/index.html",
+      "title": "SEALS",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/89-semantic-services/index.html",
+      "title": "Servicios semánticos",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/90-knowledge-web/index.html",
+      "title": "Knowledge Web",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/97-geobuddies/index.html",
+      "title": "Geobuddies",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/98-upgrid/index.html",
+      "title": "UpGrid",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/completedprojects/index.html",
+      "title": "SolarChem",
+      "section": "completedprojects"
+    },
+    {
+      "path": "index.php/es/contact/index.html",
+      "title": "Contacto",
+      "section": "contact"
+    },
+    {
+      "path": "index.php/es/dissemination/index.html",
+      "title": "Oscar Corcho recibe el Premio Juan López de Peñalver de la Real Academia de Ingeniería",
+      "section": "dissemination"
+    },
+    {
+      "path": "index.php/es/downloads/151-geometry2rdf/index.html",
+      "title": "geometry2rdf",
+      "section": "downloads"
+    },
+    {
+      "path": "index.php/es/downloads/16-owldoc/index.html",
+      "title": "OWLDoc",
+      "section": "downloads"
+    },
+    {
+      "path": "index.php/es/downloads/166-sparql-dqp/index.html",
+      "title": "SPARQL-DQP",
+      "section": "downloads"
+    },
+    {
+      "path": "index.php/es/downloads/17-labeltranslator/index.html",
+      "title": "LabelTranslator",
+      "section": "downloads"
+    },
+    {
+      "path": "index.php/es/downloads/172-map4rdf/index.html",
+      "title": "map4rdf",
+      "section": "downloads"
+    },
+    {
+      "path": "index.php/es/downloads/228-marimba/index.html",
+      "title": "MARiMbA",
+      "section": "downloads"
+    },
+    {
+      "path": "index.php/es/downloads/61-gontt/index.html",
+      "title": "gOntt",
+      "section": "downloads"
+    },
+    {
+      "path": "index.php/es/downloads/75-omv/index.html",
+      "title": "OMV - Ontology Metadata Vocabulary",
+      "section": "downloads"
+    },
+    {
+      "path": "index.php/es/downloads/9-r2o-odempaster/index.html",
+      "title": "R2O y ODEMapster",
+      "section": "downloads"
+    },
+    {
+      "path": "index.php/es/downloads/index.html",
+      "title": "Resultados",
+      "section": "downloads"
+    },
+    {
+      "path": "index.php/es/events/222-sssw12/index.html",
+      "title": "SSSW12",
+      "section": "events"
+    },
+    {
+      "path": "index.php/es/events/255-semantic-technologies-rdfs-sparql-languages/index.html",
+      "title": "Lenguajes RDF(S) y SPARQL (1 ECTS)",
+      "section": "events"
+    },
+    {
+      "path": "index.php/es/events/256-semantic-technologies-linked-data/index.html",
+      "title": "Datos Enlazados (1 ECTS)",
+      "section": "events"
+    },
+    {
+      "path": "index.php/es/events/257-semantic-technologies-linked-data-open-government/index.html",
+      "title": "Datos Enlazados y gobierno abierto (1 ECTS)",
+      "section": "events"
+    },
+    {
+      "path": "index.php/es/events/258-semantic-technologies-ontology-development/index.html",
+      "title": "Desarrollo de Ontologías (1 ECTS)",
+      "section": "events"
+    },
+    {
+      "path": "index.php/es/events/259-semantic-technologies-owl-language/index.html",
+      "title": "Lenguaje OWL (1 ECTS)",
+      "section": "events"
+    },
+    {
+      "path": "index.php/es/events/260-semantic-technologies-linked-data-librarys-digital-repositories/index.html",
+      "title": "Datos Enlazados en Bibliotecas y Repositorios Digitales (1 ECTS)",
+      "section": "events"
+    },
+    {
+      "path": "index.php/es/events/261-semantic-technologies-linked-data-geography/index.html",
+      "title": "Datos Enlazados en Geografía (1 ECTS)",
+      "section": "events"
+    },
+    {
+      "path": "index.php/es/events/262-semantic-technologies-linked-data-statistical-data/index.html",
+      "title": "Datos Enlazados y Datos Estadísticos (1 ECTS)",
+      "section": "events"
+    },
+    {
+      "path": "index.php/es/events/272-conferenciatke2012/index.html",
+      "title": "Conferencia TKE 2012",
+      "section": "events"
+    },
+    {
+      "path": "index.php/es/events/294-sssw13/index.html",
+      "title": "SSSW13",
+      "section": "events"
+    },
+    {
+      "path": "index.php/es/events/343-sd-llod-15/index.html",
+      "title": "1st Summer Datathon on Linguistic Linked Open Data (SD-LLOD-15)",
+      "section": "events"
+    },
+    {
+      "path": "index.php/es/events/346-sssw15/index.html",
+      "title": "SSSW15",
+      "section": "events"
+    },
+    {
+      "path": "index.php/es/events/349-ld4sc-15/index.html",
+      "title": "1st Summer School on Smart Cities and Linked Open Data (LD4SC-15)",
+      "section": "events"
+    },
+    {
+      "path": "index.php/es/events/372-7-lider-roadmapping-workshop-madrid/index.html",
+      "title": "7th LIDER Roadmapping Workshop at Madrid",
+      "section": "events"
+    },
+    {
+      "path": "index.php/es/events/index.html",
+      "title": "7th LIDER Roadmapping Workshop at Madrid",
+      "section": "events"
+    },
+    {
+      "path": "index.php/es/index.html",
+      "title": "Ontology Engineering Group",
+      "section": "index.html"
+    },
+    {
+      "path": "index.php/es/jobopportunities/721-contrato-inesdata/index.html",
+      "title": "Investigador en ciencia de datos para tecnologías del lenguaje. Deadline 8-03-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/es/jobopportunities/722-contrato-everse/index.html",
+      "title": "Investigador en resultados científicos. Deadline 8-03-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/es/jobopportunities/723-contrato-jovenes/index.html",
+      "title": "2 puestos de Investigador en resultados científicos. Deadline 08-03-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/es/jobopportunities/725-contrato-inesdata/index.html",
+      "title": "Investigador en ciencia de datos para tecnologías del lenguaje . Deadline 29-03-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/es/jobopportunities/726-beca-everse/index.html",
+      "title": "Beca de estudiante para el proyecto EVERSE - Deadline 12-04-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/es/jobopportunities/727-contrato-inesdata/index.html",
+      "title": "Investigador en ciencia de datos para tecnologías del lenguaje . Deadline 16-04-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/es/jobopportunities/728-contrato-fundacion/index.html",
+      "title": "Generación y edición de vídeos docentes - Deadline 15-05-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/es/jobopportunities/729-beca-estudiante/index.html",
+      "title": "Beca de estudiante en Desarrollo de Herramientas de Procesamiento de Lenguaje Natural - Deadline 23-05-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/es/jobopportunities/730/index.html",
+      "title": "Student Scholarship in Software Metadata - Deadline 08-08-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/es/jobopportunities/731/index.html",
+      "title": "Beca en Explicabilidad de IA - Fecha límite 14-08-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/es/jobopportunities/732/index.html",
+      "title": "Beca en servicios FAIR y demostrador FAIRO - Fecha límite 14-08-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/es/jobopportunities/733/index.html",
+      "title": "Beca en patrones y antipatrones FAIR - Fecha límite 14-08-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/es/jobopportunities/734/index.html",
+      "title": "Beca en Ciencia Abierta - Fecha límite 01-10-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/es/jobopportunities/735/index.html",
+      "title": "Beca en Lectrua Fácil - Fecha límite 25-10-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/es/jobopportunities/736/index.html",
+      "title": "Beca en Ciencia Abierta - Fecha límite 25-10-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/es/jobopportunities/737/index.html",
+      "title": "Beca - Fecha límite 24-11-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/es/jobopportunities/738/index.html",
+      "title": "Beca - Fecha límite 24-11-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/es/jobopportunities/739/index.html",
+      "title": "Beca - Fecha límite 24-11-2024",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/es/jobopportunities/740/index.html",
+      "title": "Beca - Fecha límite 05-03-2025",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/es/jobopportunities/741/index.html",
+      "title": "Beca - Fecha límite 20-03-2025",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/es/jobopportunities/742/index.html",
+      "title": "Beca - Fecha límite 11-04-2025",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/es/jobopportunities/index.html",
+      "title": "Oferta de Beca - Fecha límite 15-12-2026",
+      "section": "jobopportunities"
+    },
+    {
+      "path": "index.php/es/join-us/index.html",
+      "title": "Únete",
+      "section": "join-us"
+    },
+    {
+      "path": "index.php/es/last-news/103-asun-analyze-linkeddata-challenge/index.html",
+      "title": "Asunción Gómez-Pérez analiza el reto de los Datos Enlazados en la Web",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/123-ocorcho-mrico-interviewed-by-semantic-web-blog/index.html",
+      "title": "Óscar Corcho y Mariano Rico entrevistados por The Semantic Web Blog",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/125-asun-oscar-participated-third-edition-ontobras/index.html",
+      "title": "Asunción Gómez y Óscar Corcho participan en la 3ª edición de ONTOBRAS",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/126-geolinkeddata-gets-honorary-metion-in-triplification-challenge-2010/index.html",
+      "title": "GeoLinkedData (.es) recibe mención honorífica en el Triplification Challenge 2010",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/139-sssw11-announcement/index.html",
+      "title": "El OEG anuncia la octava edición de la SSSW  (2011)",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/141-oeg-participates-wop-2010-atiswc-2010/index.html",
+      "title": "El OEG participa en el WOP 2010 dentro del ISWC 2010",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/143-oeg-workshop-iwest-iswc-2010/index.html",
+      "title": "El OEG co-organiza el workshop IWEST 2010 en el ISWC 2010",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/144-two-oeg-papers-iswc-2010/index.html",
+      "title": "Dos artículos del OEG en el ISWC 2010",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/155-elena-montiel-ponsoda-defends-phd-thesis/index.html",
+      "title": "Elena Montiel-Ponsoda defiende su tesis doctoral",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/167-cbuil-developes-sparql-dqp-system/index.html",
+      "title": "Carlos Buil desarrolla el sistema SPARQL-DQP",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/173-geomtry2rdf-released/index.html",
+      "title": "Lanzado geometry2rdf",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/174-map4rdf-released/index.html",
+      "title": "Lanzado map4rdf",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/175-oeg-announces-benchmark-for-federated-sparql-query-applications/index.html",
+      "title": "OEG anuncia un benchmark para evaluar el rendimiento de aplicaciones con consultas federadas en SPARQL",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/178-ogsa-dai-project-released-version-4-1/index.html",
+      "title": "El proyecto OGSA-DAI ha liberado la versión 4.1 de su software",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/180-three-oeg-papers-eswc-2011/index.html",
+      "title": "Tres artículos del OEG en el ESWC 2011",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/181-boris-defends-phd-thesis/index.html",
+      "title": "Boris Villazón-Terrazas defiende su tesis doctoral",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/183-two-oeg-papers-seke-2011/index.html",
+      "title": "Dos artículos del OEG en SEKE 2011",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/189-luis-manuel-vilches-defends-phd-thesis/index.html",
+      "title": "Luis Manuel Vilches Blázquez defiende su tesis doctoral",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/19-geolinkeddata-portal/index.html",
+      "title": "Lanzado el portal GeoLinkedData.es",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/190-new-semantic-model-improves-mobile-telephone-user-experience/index.html",
+      "title": "Un nuevo modelo semántico mejora la experiencia del usuario de telefonía móvil",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/196-informe-final-del-w3c-semantic-sensor-network-incubator/index.html",
+      "title": "Informe Final del W3C Semantic Sensor Network Incubator",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/199-daniel-vila-suero-publica-en-el-ifla/index.html",
+      "title": "Daniel Vila Suero publica en el IFLA",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/202-el-viajero-wins-open-track-triplification-challenge-2011/index.html",
+      "title": "El Viajero Linked Data gana el Open Track en el Triplification Challenge 2011",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/203-oeg-receives-two-awards-at-i-semantics-2011/index.html",
+      "title": "El OEG recibe dos premios en la conferencia internacional I-SEMANTICS 2011",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/205-el-oeg-presenta-un-articulo-en-la-conferencia-dc-2011-dublin-core-metadata-initiative/index.html",
+      "title": "El OEG presenta un artículo en la conferencia DC-2011 (Dublin Core Metadata Initiative)",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/206-eelena-montiel-ponsoda-participa-en-la-organizacion-de-la-segunda-edicion-del-workshop-multilingual-semantic-web-en-la-conferencia-iswc-2011/index.html",
+      "title": "Elena Montiel-Ponsoda participa en la organización de la segunda edición del workshop Multilingual Semantic Web en la conferencia ISWC 2011",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/207-conferencia-semantic-workflows-for-large-scale-scientific-data-analysis/index.html",
+      "title": "Conferencia Semantic Workflows for Large-Scale Scientific Data Analysis",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/208-a-provenance-aware-linked-data-application-for-trip-management-and-organization/index.html",
+      "title": "A Provenance-Aware Linked Data Application for Trip Management and Organization",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/211-ingenieria-ontologica-anuncio-de-libro/index.html",
+      "title": "Ingeniería Ontológica: Anuncio de Libro",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/214-oscar-corcho-abre-jornadas-ingenieria-software-ull/index.html",
+      "title": "Óscar Corcho abre las IV Jornadas de Ingeniería de Software de la ULL",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/215-luis-m-vilches-participa-en-la-semana-de-la-ciencia-2011/index.html",
+      "title": "Luis M. Vilches participa en la Semana de la Ciencia 2011",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/216-entrevista-a-luis-m-vilches-en-el-contexto-de-las-ii-jornadas-ibericas-de-infraestructuras-de-datos-espaciales/index.html",
+      "title": "Entrevista a Luis M. Vilches en el contexto de las II Jornadas Ibéricas de Infraestructuras de Datos Espaciales (JIIDE)",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/217-inmaculada-alvarez-de-mon-abrio-new-trends-in-english-studies-vii-en-la-coruna/index.html",
+      "title": "Inmaculada Álvarez de Mon abrió el ciclo de conferencias New Trends in English Studies VII en La Coruña",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/225-a-datos-enlazados-en-la-biblioteca-nacional-de-espana/index.html",
+      "title": "Datos enlazados en la Biblioteca Nacional de España",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/226-mcsuarez-premio-extraordinario-tesis-doctoral/index.html",
+      "title": "Mari Carmen Suárez de Figueroa Baonza recibe un Premio Extraordinario por su Tesis Doctoral",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/231-datosbnees/index.html",
+      "title": "OEG presenta la inciativa datos.bne.es",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/233-dvila-presents-second-symposium-information-public-sector/index.html",
+      "title": "Daniel Vila presenta en la \"II Jornada sobre reutilización de la información del sector público\"",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/244-philippcimiano-imparte-el-seminario/index.html",
+      "title": "Philipp Cimiano imparte el seminario Statistical Natural Language Processing",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/254-ontology-engineering-in-a-networked-world/index.html",
+      "title": "Ontology Engineering in a Networked World",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/285-3rd-best-paper-award-for-oeg-members-at-seke2012-conference/index.html",
+      "title": "3rd Best Paper Award for OEG members at SEKE2012 conference",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/295-oeg-talk-datos-gob-es/index.html",
+      "title": "El OEG en las acciones formativas de datos.gob.es",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/296-dvila-gives-web-seminar-lodataims/index.html",
+      "title": "Daniel Vila Suero impartirá el seminario web LOD@AIMS",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/298-lmvilches-premio-extraordinario-tesis-doctoral/index.html",
+      "title": "Luis Manuel Vilches recibe un Premio Extraordinario por su Tesis Doctoral",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/301-created-w3c-recommendation-sparql11-federated-query/index.html",
+      "title": "Creado el \"W3C Recommendation SPARQL1.1 Federated Query\"",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/309-herramienta-global-monitoring-system-monitorizar-servicios-cloud-computing/index.html",
+      "title": "Herramienta Global Monitoring System permite monitorizar los servicios de cloud computing",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/312-miembros-oeg-consiguen-mencion-especial-concurso-datos-abiertos-castilla-leon/index.html",
+      "title": "Miembros del oeg consiguen mención especial en el concurso \"Datos Abiertos de Castilla y León\" para dispositivos móviles",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/317-oeg-6-position-upm-research-groups/index.html",
+      "title": "EL OEG en sexta posición de los grupos de investigación de la UPM",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/348-registration-open-ld4sc-15/index.html",
+      "title": "Abierto registro para la LD4SC-15",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/358-asun-award-ada-byron-2015/index.html",
+      "title": "Asunción Gómez-Pérez premio Ada Byron a la mujer tecnóloga 2015",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/362-miembros-oeg-premio-innovacion-fujitsu-laboratories-europe-innovation-award/index.html",
+      "title": "Miembros del OEG reciben el premio especial de Innovación \"Fujitsu Laboratories of Europe Innovation Award\"",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/366-overview-ld4sc-2015/index.html",
+      "title": "Overview of the 1st Summer School on Smart Cities and Linked Open Data",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/369-overview-sd-llod-15/index.html",
+      "title": "Overview of the 1st Summer Datathon on Linguistic Linked Open Data",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/381-asun-premio-upm-investigacion-2015/index.html",
+      "title": "Asunción Gómez, Premio UPM de Investigación 2015",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/382-valentina-tamma-talk-9-february/index.html",
+      "title": "Charla \"Anytime ontology alignment in opportunistic environments\" de Valentina Tamma el 9 de febrero",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/396-2016-04-15-10-51-47/index.html",
+      "title": "La directora del OEG, Asunción Gómez Pérez, galardonada con el Premio Aritmel 2015",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/397-2016-04-15-11-01-54/index.html",
+      "title": "Asunción Gómez Pérez, Head of the OEG, awarded with Artimel Prize 2015",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/398-asun-vice-rector-research-innovation-doctoral-studies-upm/index.html",
+      "title": "Asunción Gómez-Pérez, nombrada Vicerrectora de Investigación, Innovación y Doctorado de la UPM",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/399-mobile-age-senior-citizens-open-government-data/index.html",
+      "title": "Mobile Age, datos abiertos y tecnología para los mayores, de la mano del OEG",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/400-article-european-legal-framework-linkeddata/index.html",
+      "title": "Un artículo del OEG analiza el marco legal europeo para la publicación y consumo de datos enlazados",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/401-asun-premio-nacional-aritmel-2015/index.html",
+      "title": "La profesora de la UPM Asunción Gómez-Pérez, premio Nacional de Informática Aritmel 2015",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/402-entrevista-asun/index.html",
+      "title": "“Debemos atraer a los investigadores jóvenes a la UPM” Entrevista a Asunción Gómez-Pérez",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/403-discurso-asun/index.html",
+      "title": "\"Investigación, innovación y docencia, los tres ejes de la vida académica\" discurso de agradecimiento de Asunción Gómez-Pérez",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/404-oscar-corcho-premio-raing-2016/index.html",
+      "title": "Oscar Corcho recibe el Premio Juan López de Peñalver de la Real Academia de Ingeniería",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/405-entrevista-oscar-corcho/index.html",
+      "title": "\"Todos llevamos un trocito de científico dentro”. Entrevista a Oscar Corcho",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/406-acercando-ciencia-ciudadana/index.html",
+      "title": "Acercando la ciencia a estudiantes de secundaria y bachillerato con SlideWiki y STARS4ALL",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/407-proyectos-oeg/index.html",
+      "title": "Tres proyectos del OEG, entre las diez mejores ideas seleccionadas por el “Desafío Aporta 2017”",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/408-mariano-rico-galardonado/index.html",
+      "title": "Mariano Rico, investigador del Ontology Engineering Group, galardonado con el III premio del concurso Aporta",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/409-modelo-captura-datos/index.html",
+      "title": "Un nuevo modelo de captura de datos permite videojuegos “superconectados”",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/410-guadalupe-aguado-aesla/index.html",
+      "title": "Guadalupe Aguado, profesora de la UPM, ve reconocida su trayectoria profesional al dar nombre a un galardón para jóvenes investigadores",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/411-pymes-barreras-legales/index.html",
+      "title": "Un proyecto europeo de innovación facilitará que las pymes sorteen las barreras lingüísticas y legales",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/412-summer-code-2018/index.html",
+      "title": "La UPM trae por primera vez a España el Open Summer Code 2018",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/413-agp-academy-sciences/index.html",
+      "title": "Asunción Goméz Perez ingresa en la European Academy of Sciences",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/414-climathon-2018/index.html",
+      "title": "El OEG organiza el Climathon Madrid por segundo año consecutivo",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/415-datosbne-award/index.html",
+      "title": "El proyecto Datos.bne.es, desarrollado por el Grupo de Ingeniería Ontológica de la UPM, galardonado por el Consejo de Cooperación Bibliotecaria",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/416-premio-know-square/index.html",
+      "title": "Asunción Gómez Pérez recibe el Premio Know Square a la Trayectoria Divulgativa Ejemplar 2018",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/417-xxxii-conferencia-conocimento/index.html",
+      "title": "El OEG organiza la XXXII edición de la Conferencia Internacional sobre Conocimiento Jurídico y Sistemas de Información",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/418-dia-datos-abiertos/index.html",
+      "title": "El OEG organiza, junto a ODI Madrid y el Ayuntamiento de Alcobendas, el Día Internacional de los Datos Abiertos en Madrid",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/419-drugs-4-covid/index.html",
+      "title": "#DRUGS4COVID, un proyecto para procesar, clasificar, validar y publicar la literatura científica sobre COVID-19",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/420-ciencia-colaboracion/index.html",
+      "title": "Hay que colaborar, no competir. La Ciencia está relacionada con la colaboración",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/421-drugs4covid/index.html",
+      "title": "Intentamos “beber” de todas las publicaciones científicas para facilitar la búsqueda de información",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/422-elmundo-drugs4covid/index.html",
+      "title": "El diario El Mundo se hace eco del proyecto DRUGS4COVID",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/last-news/index.html",
+      "title": "El diario El Mundo se hace eco del proyecto DRUGS4COVID",
+      "section": "last-news"
+    },
+    {
+      "path": "index.php/es/linkeddata/347-linkeddata-es/index.html",
+      "title": "LinkedData.es",
+      "section": "linkeddata"
+    },
+    {
+      "path": "index.php/es/linkeddata/73-geolinkeddata/index.html",
+      "title": "GeoLinked Data",
+      "section": "linkeddata"
+    },
+    {
+      "path": "index.php/es/linkeddata/index.html",
+      "title": "LinkedData.es",
+      "section": "linkeddata"
+    },
+    {
+      "path": "index.php/es/m-teaching/index.html",
+      "title": "Docencia",
+      "section": "m-teaching"
+    },
+    {
+      "path": "index.php/es/masterstudents/108-ghis/index.html",
+      "title": "Ghislain Auguste Atemezing",
+      "section": "masterstudents"
+    },
+    {
+      "path": "index.php/es/masterstudents/132-fradulovic/index.html",
+      "title": "Filip Radulovic",
+      "section": "masterstudents"
+    },
+    {
+      "path": "index.php/es/masterstudents/14-mpoveda/index.html",
+      "title": "María Poveda Villalón",
+      "section": "masterstudents"
+    },
+    {
+      "path": "index.php/es/masterstudents/28-dgarijo/index.html",
+      "title": "Daniel Garijo",
+      "section": "masterstudents"
+    },
+    {
+      "path": "index.php/es/masterstudents/354-cbadenes/index.html",
+      "title": "Carlos Badenes",
+      "section": "masterstudents"
+    },
+    {
+      "path": "index.php/es/masterstudents/37-isantana/index.html",
+      "title": "Idafen Santana Pérez",
+      "section": "masterstudents"
+    },
+    {
+      "path": "index.php/es/masterstudents/index.html",
+      "title": "Estudiantes de máster",
+      "section": "masterstudents"
+    },
+    {
+      "path": "index.php/es/material-used-papers/146-collaborative-ontology-editing-framework-usability-survey/index.html",
+      "title": "Collaborative Ontology Editing Framework - Usability Survey",
+      "section": "material-used-papers"
+    },
+    {
+      "path": "index.php/es/material-used-papers/195-efficient-inference-aware-rdb2rdf-query-rewriting/index.html",
+      "title": "Efficient Inference-aware RDB2RDF Query Rewriting",
+      "section": "material-used-papers"
+    },
+    {
+      "path": "index.php/es/material-used-papers/234-characterising-emergent-semantics-twitter-lists/index.html",
+      "title": "Characterising Emergent Semantics in Twitter Lists",
+      "section": "material-used-papers"
+    },
+    {
+      "path": "index.php/es/material-used-papers/253-semantic-grounding-tags-sem4tags/index.html",
+      "title": "Semantic Grounding of Tags (sem4tags)",
+      "section": "material-used-papers"
+    },
+    {
+      "path": "index.php/es/material-used-papers/307-detecting-common-scientific-workflow-fragments-using-templates-execution-provenance/index.html",
+      "title": "Detecting common scientific workflow fragments using templates and execution provenance",
+      "section": "material-used-papers"
+    },
+    {
+      "path": "index.php/es/material-used-papers/index.html",
+      "title": "Detecting common scientific workflow fragments using templates and execution provenance",
+      "section": "material-used-papers"
+    },
+    {
+      "path": "index.php/es/methodologies/59-neon-methodology/index.html",
+      "title": "La Metodología NeOn",
+      "section": "methodologies"
+    },
+    {
+      "path": "index.php/es/methodologies/index.html",
+      "title": "La Metodología NeOn",
+      "section": "methodologies"
+    },
+    {
+      "path": "index.php/es/old-technologies/16-owldoc/index.html",
+      "title": "OWLDoc",
+      "section": "old-technologies"
+    },
+    {
+      "path": "index.php/es/old-technologies/57-nor2o/index.html",
+      "title": "NOR2O",
+      "section": "old-technologies"
+    },
+    {
+      "path": "index.php/es/old-technologies/60-webode/index.html",
+      "title": "WebODE",
+      "section": "old-technologies"
+    },
+    {
+      "path": "index.php/es/old-technologies/74-odesew/index.html",
+      "title": "ODESeW",
+      "section": "old-technologies"
+    },
+    {
+      "path": "index.php/es/old-technologies/76-wsdaiont/index.html",
+      "title": "WS-DAIOnt-RDF(S)",
+      "section": "old-technologies"
+    },
+    {
+      "path": "index.php/es/old-technologies/9-r2o-odemapster/index.html",
+      "title": "R2O y ODEMapster",
+      "section": "old-technologies"
+    },
+    {
+      "path": "index.php/es/old-technologies/index.html",
+      "title": "NOR2O",
+      "section": "old-technologies"
+    },
+    {
+      "path": "index.php/es/ontologies/106-icps-ontologies/index.html",
+      "title": "Red de ontologías ICPS",
+      "section": "ontologies"
+    },
+    {
+      "path": "index.php/es/ontologies/107-hydrontology/index.html",
+      "title": "hydrOntology: una ontología global del dominio hidrográfico",
+      "section": "ontologies"
+    },
+    {
+      "path": "index.php/es/ontologies/152-phenomenontology/index.html",
+      "title": "PhenomenOntology",
+      "section": "ontologies"
+    },
+    {
+      "path": "index.php/es/ontologies/177-normv/index.html",
+      "title": "Non-Ontological Resource Metadata Vocabulary (NoRMV)",
+      "section": "ontologies"
+    },
+    {
+      "path": "index.php/es/ontologies/224-buscamedia-ontologies-m3/index.html",
+      "title": "Buscamedia Ontologies: M3",
+      "section": "ontologies"
+    },
+    {
+      "path": "index.php/es/ontologies/288-ontologies-user-generated-classification-systems/index.html",
+      "title": "Ontologies from User-Generated Classification Systems",
+      "section": "ontologies"
+    },
+    {
+      "path": "index.php/es/ontologies/75-omv/index.html",
+      "title": "OMV - Ontology Metadata Vocabulary",
+      "section": "ontologies"
+    },
+    {
+      "path": "index.php/es/ontologies/81-research-proj-ontologies/index.html",
+      "title": "FP Research project ontologies",
+      "section": "ontologies"
+    },
+    {
+      "path": "index.php/es/ontologies/82-mio-ontologies/index.html",
+      "title": "Red de ontologías mIO!",
+      "section": "ontologies"
+    },
+    {
+      "path": "index.php/es/ontologies/83-geobuddies-ontologies/index.html",
+      "title": "Red de ontologías GeoBuddies",
+      "section": "ontologies"
+    },
+    {
+      "path": "index.php/es/ontologies/84-lir-ontology/index.html",
+      "title": "LIR - Ontología",
+      "section": "ontologies"
+    },
+    {
+      "path": "index.php/es/ontologies/85-metascheduler-ontologies/index.html",
+      "title": "Ontologías metaplanificador",
+      "section": "ontologies"
+    },
+    {
+      "path": "index.php/es/ontologies/86-omv-ontology/index.html",
+      "title": "OMV - Ontología",
+      "section": "ontologies"
+    },
+    {
+      "path": "index.php/es/ontologies/99-hrmontology/index.html",
+      "title": "Ontología Gestión de Recursos Humanos",
+      "section": "ontologies"
+    },
+    {
+      "path": "index.php/es/ontologies/index.html",
+      "title": "Buscamedia Ontologies: M3",
+      "section": "ontologies"
+    },
+    {
+      "path": "index.php/es/past-collaborators/index.html",
+      "title": "Colaboradores",
+      "section": "past-collaborators"
+    },
+    {
+      "path": "index.php/es/past-news/110-researchers-oeg-develop-system-preventdepletion-fishery-resources/index.html",
+      "title": "Investigadores de la Facultad colaboran en el desarrollo de un sistema informático de prevención del agotamiento de los recursos pesqueros mundiales",
+      "section": "past-news"
+    },
+    {
+      "path": "index.php/es/past-news/111-european-project-applies-semantic-grid-satellites-insurance-companies/index.html",
+      "title": "Un proyecto europeo aplica la Grid semántica a satélites y compañías de seguros",
+      "section": "past-news"
+    },
+    {
+      "path": "index.php/es/past-news/112-two-articles-oeg-researchers-among-most-cited-ieee-intelligent-systems-journal/index.html",
+      "title": "Dos artículos de investigadores de la FIUPM, entre los más citados de la revista IEEE Intelligent Systems",
+      "section": "past-news"
+    },
+    {
+      "path": "index.php/es/past-news/113-sisth-european-summer-school-ontological-engineering-semantic-web-start-cercedilla-next-week/index.html",
+      "title": "La próxima semana comienza en Cercedilla la VI Escuela Europea de Verano sobre Ingeniería Ontológica y Web Semántica",
+      "section": "past-news"
+    },
+    {
+      "path": "index.php/es/past-news/114-methodology-developed-underpins-geospatial-ontology-deployed-forestry-management-cuba/index.html",
+      "title": "Una metodología desarrollada en la FIUPM sustenta la ontología geoespacial forestal implantada en Cuba",
+      "section": "past-news"
+    },
+    {
+      "path": "index.php/es/past-news/115-5-eswc-organized-oeg-kicksoff-tenerife/index.html",
+      "title": "Comienza en Tenerife la V Conferencia Europea sobre Web Semántica",
+      "section": "past-news"
+    },
+    {
+      "path": "index.php/es/past-news/116-researcher-asun-interviewed-video-madri-d/index.html",
+      "title": "La investigadora de la Facultad Asunción Gómez, entrevistada en un video de madri+d",
+      "section": "past-news"
+    },
+    {
+      "path": "index.php/es/past-news/117-research-developed-fiupm-empowers-web-data/index.html",
+      "title": "Una investigación desarrollada en la Facultad potencia la Web de Datos",
+      "section": "past-news"
+    },
+    {
+      "path": "index.php/es/past-news/118-warning-system-predicting-floods-forest-fires/index.html",
+      "title": "Un sistema de alerta temprana anticipa inundaciones e incendios forestales",
+      "section": "past-news"
+    },
+    {
+      "path": "index.php/es/past-news/119-new-european-project-boost-multilingual-internet-use/index.html",
+      "title": "Un nuevo proyecto europeo potencia el uso multilingüe de Internet",
+      "section": "past-news"
+    },
+    {
+      "path": "index.php/es/past-news/120-asun-semantic-web-revolution/index.html",
+      "title": "Asunción Gómez: \"La web semántica es una revolución\"",
+      "section": "past-news"
+    },
+    {
+      "path": "index.php/es/past-news/129-new-jobs-opportunities/index.html",
+      "title": "Nuevas oportunidades de trabajo",
+      "section": "past-news"
+    },
+    {
+      "path": "index.php/es/past-news/20-geobuddies-portal/index.html",
+      "title": "Lanzado el portal GeoBuddies.net",
+      "section": "past-news"
+    },
+    {
+      "path": "index.php/es/past-news/21-sssw09-finished/index.html",
+      "title": "Finalizada SSSW09",
+      "section": "past-news"
+    },
+    {
+      "path": "index.php/es/past-news/index.html",
+      "title": "Nuevas oportunidades de trabajo",
+      "section": "past-news"
+    },
+    {
+      "path": "index.php/es/people/9-pastcollaborators/index.html",
+      "title": "Quiénes somos",
+      "section": "people"
+    },
+    {
+      "path": "index.php/es/people/index.html",
+      "title": "Asunción Gómez Pérez (Directora)",
+      "section": "people"
+    },
+    {
+      "path": "index.php/es/phd-research-oeg/352/index.html",
+      "title": "Únete",
+      "section": "phd-research-oeg"
+    },
+    {
+      "path": "index.php/es/phd-research-oeg/index.html",
+      "title": "Realizar el doctorado en nuestro grupo",
+      "section": "phd-research-oeg"
+    },
+    {
+      "path": "index.php/es/pressnotes/121-geolinkeddata-presented-deri/index.html",
+      "title": "GeoLinkedData (.es) se presenta en DERI",
+      "section": "pressnotes"
+    },
+    {
+      "path": "index.php/es/pressnotes/197-entrevista-a-carlos-buil-en-el-ddc-de-uchile/index.html",
+      "title": "Entrevista a Carlos Buil  en el DCC de UChile",
+      "section": "pressnotes"
+    },
+    {
+      "path": "index.php/es/pressnotes/22-new-mobile-application-for-pilgrims/index.html",
+      "title": "Una aplicación informática para móviles asistirá a los peregrinos del Camino de Santiago",
+      "section": "pressnotes"
+    },
+    {
+      "path": "index.php/es/pressnotes/23-ign-information-integrated-linked-open-data/index.html",
+      "title": "La información del Instituto Geográfico Nacional se integra en Linked Open Data",
+      "section": "pressnotes"
+    },
+    {
+      "path": "index.php/es/pressnotes/232-oscar-corcho-en-hacia-una-web-de-datos/index.html",
+      "title": "Óscar Corcho en Hacia una web de datos",
+      "section": "pressnotes"
+    },
+    {
+      "path": "index.php/es/pressnotes/299-ocorcho-inicia-ciclo-revolucion-datos/index.html",
+      "title": "Óscar Corcho inicia el ciclo \"La revolución de los datos\"",
+      "section": "pressnotes"
+    },
+    {
+      "path": "index.php/es/pressnotes/373-ld-multilinguismo-linguistica-humanidades/index.html",
+      "title": "Datos enlazados y multilingüismo para la lingüística y las humanidades digitales",
+      "section": "pressnotes"
+    },
+    {
+      "path": "index.php/es/pressnotes/index.html",
+      "title": "Datos enlazados y multilingüismo para la lingüística y las humanidades digitales",
+      "section": "pressnotes"
+    },
+    {
+      "path": "index.php/es/publications/index.html",
+      "title": "Publicaciones",
+      "section": "publications"
+    },
+    {
+      "path": "index.php/es/researchareas/2-ontologicalengineering/index.html",
+      "title": "Ingeniería Ontológica",
+      "section": "researchareas"
+    },
+    {
+      "path": "index.php/es/researchareas/3-semanticscience/index.html",
+      "title": "e-Ciencia Semántica",
+      "section": "researchareas"
+    },
+    {
+      "path": "index.php/es/researchareas/303/index.html",
+      "title": "Research Object for Scholarly Communication Community Group",
+      "section": "researchareas"
+    },
+    {
+      "path": "index.php/es/researchareas/303-w3c-ro-scholarly-communication-community-group/index.html",
+      "title": "Research Object for Scholarly Communication Community Group",
+      "section": "researchareas"
+    },
+    {
+      "path": "index.php/es/researchareas/4-semanticweb/index.html",
+      "title": "Web Semántica y Linked Data",
+      "section": "researchareas"
+    },
+    {
+      "path": "index.php/es/researchareas/5-internetofthings/index.html",
+      "title": "Integración de datos (Big Data e Internet del Futuro)",
+      "section": "researchareas"
+    },
+    {
+      "path": "index.php/es/researchareas/5-internetofthings-bigdata/index.html",
+      "title": "Integración de datos (Big Data e Internet del Futuro)",
+      "section": "researchareas"
+    },
+    {
+      "path": "index.php/es/researchareas/6-naturallanguageprocessing/index.html",
+      "title": "Ingeniería lingüística",
+      "section": "researchareas"
+    },
+    {
+      "path": "index.php/es/researchareas/index.html",
+      "title": "Ingeniería Ontológica",
+      "section": "researchareas"
+    },
+    {
+      "path": "index.php/es/researchareaslink/index.html",
+      "title": "Ingeniería Ontológica",
+      "section": "researchareaslink"
+    },
+    {
+      "path": "index.php/es/services/322-spanish-chapter-dbpedia/index.html",
+      "title": "esDBpedia",
+      "section": "services"
+    },
+    {
+      "path": "index.php/es/services/index.html",
+      "title": "esDBpedia",
+      "section": "services"
+    },
+    {
+      "path": "index.php/es/standardization-activities/168-w3c-provenance-incubator-group/index.html",
+      "title": "W3C Provenance Working Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/es/standardization-activities/169-w3c-egovernment-interest-group/index.html",
+      "title": "W3C eGovernment Interest Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/es/standardization-activities/170-rdb2rdf-working-group/index.html",
+      "title": "RDB2RDF Working Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/es/standardization-activities/176-dcmi-metadata-provenance-task-group/index.html",
+      "title": "DCMI Metadata Provenance Task Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/es/standardization-activities/185/index.html",
+      "title": "W3C Government Linked Data Working Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/es/standardization-activities/185-w3c-gld-working-group/index.html",
+      "title": "W3C Government Linked Data Working Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/es/standardization-activities/185-w3c-sparql-working-group/index.html",
+      "title": "W3C Government Linked Data Working Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/es/standardization-activities/186-w3c-ssn-incubator-group/index.html",
+      "title": "W3C Semantic Sensor Network Incubator Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/es/standardization-activities/187-w3c-library-linked-data-incubator-group/index.html",
+      "title": "W3C Library Linked Data Incubator Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/es/standardization-activities/188-w3c-media-annotations-working-group/index.html",
+      "title": "W3C Media Annotations Working Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/es/standardization-activities/193-iso-tc-37/index.html",
+      "title": "ISO TC 37",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/es/standardization-activities/277-semantic-sensor-networks-community-group/index.html",
+      "title": "Semantic Sensor Networks Community Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/es/standardization-activities/278-semantic-news-community-group/index.html",
+      "title": "Semantic News Community Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/es/standardization-activities/279-networked-data-community-group/index.html",
+      "title": "Networked Data Community Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/es/standardization-activities/281-actividades-de-estandarizacion/index.html",
+      "title": "Actividades de Estandarización",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/es/standardization-activities/300/index.html",
+      "title": "W3C Provenance Incubator Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/es/standardization-activities/300-w3c-provenance-incub-group/index.html",
+      "title": "W3C Provenance Incubator Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/es/standardization-activities/303/index.html",
+      "title": "Research Object for Scholarly Communication Community Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/es/standardization-activities/303-w3c-ro-scholarly-communication-community-group/index.html",
+      "title": "Research Object for Scholarly Communication Community Group",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/es/standardization-activities/index.html",
+      "title": "Actividades de Estandarización",
+      "section": "standardization-activities"
+    },
+    {
+      "path": "index.php/es/t-teaching/239-other-courses/index.html",
+      "title": "Otros cursos",
+      "section": "t-teaching"
+    },
+    {
+      "path": "index.php/es/t-teaching/240-summer-school-ontology-engineering-semantic-web/index.html",
+      "title": "Summer School on Ontology Engineering and the Semantic Web",
+      "section": "t-teaching"
+    },
+    {
+      "path": "index.php/es/t-teaching/241-previous-courses/index.html",
+      "title": "Cursos anteriores",
+      "section": "t-teaching"
+    },
+    {
+      "path": "index.php/es/t-teaching/242-course-2011-2012/index.html",
+      "title": "Curso 2011-2012",
+      "section": "t-teaching"
+    },
+    {
+      "path": "index.php/es/t-teaching/index.html",
+      "title": "Curso 2011-2012",
+      "section": "t-teaching"
+    },
+    {
+      "path": "index.php/es/technologies/109-rdfresource/index.html",
+      "title": "OGSA-DAI RDF Resource",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/es/technologies/122-sitemap4rdf/index.html",
+      "title": "sitemap4rdf",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/es/technologies/138-sem4tags/index.html",
+      "title": "Sem4Tags",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/es/technologies/151-geometry2rdf/index.html",
+      "title": "geometry2rdf",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/es/technologies/166-sparql-dqp/index.html",
+      "title": "SPARQL-DQP",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/es/technologies/17-labeltranslator/index.html",
+      "title": "LabelTranslator",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/es/technologies/172-map4rdf/index.html",
+      "title": "map4rdf",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/es/technologies/228-marimba/index.html",
+      "title": "MARiMbA",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/es/technologies/273-vocab-express/index.html",
+      "title": "vocab-express",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/es/technologies/292-oops/index.html",
+      "title": "OOPS! – OntOlogy Pitfall Scanner!",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/es/technologies/314-kyrie/index.html",
+      "title": "Kyrie",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/es/technologies/315-morph-rdb/index.html",
+      "title": "morph-RDB",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/es/technologies/316-morph-gft/index.html",
+      "title": "morph-GFT",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/es/technologies/320-morph-streams/index.html",
+      "title": "morph-streams",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/es/technologies/327-cider-cl/index.html",
+      "title": "CIDER-CL",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/es/technologies/328-lemon/index.html",
+      "title": "Lexical Model for ONtologies (lemon)",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/es/technologies/331-morph-ldp/index.html",
+      "title": "morph-LDP",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/es/technologies/334-morph/index.html",
+      "title": "morph",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/es/technologies/345-ldp4j/index.html",
+      "title": "LDP4j",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/es/technologies/350-software-catalog/index.html",
+      "title": "SOFTWARE CATALOG",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/es/technologies/61-gontt/index.html",
+      "title": "gOntt",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/es/technologies/63-lir/index.html",
+      "title": "LIR - Linguistic Information Repository",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/es/technologies/75-omv/index.html",
+      "title": "OMV - Ontology Metadata Vocabulary",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/es/technologies/76-wsdaiont/index.html",
+      "title": "WS-DAIOnt-RDF(S)",
+      "section": "technologies"
+    },
+    {
+      "path": "index.php/es/technologies/index.html",
+      "title": "SOFTWARE CATALOG",
+      "section": "technologies"
+    }
+  ]
+}

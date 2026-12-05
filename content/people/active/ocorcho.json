@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "ocorcho",
+  "slug": "ocorcho",
+  "title": {
+    "en": "Óscar Corcho",
+    "es": "Óscar Corcho"
+  },
+  "description": {
+    "en": "Oscar Corcho is Full Professor at Universidad Politécnica de Madrid (UPM). He belongs to the Department of Artificial Intelligence at Escuela Técnica Superior de Ingenieros Informáticos, and co-leads the Ontology Engineering Group (OEG). Previously, he worked as a Marie Curie research fellow at the University of Manchester and as a research manager at iSOCO.\nAcademic background: BSc in Computer Science (2000) with honours –Third National Award on Computer Science conferred by the Spanish Ministry of Education–, MSc in Software Engineering (2001) and PhD in Computer Science and Artificial Intelligence (2004) at UPM –with UPM's PhD award–. Research areas: My research activities are focused on the Semantic  Web and the Web of Linked Data, Ontological Engineering and the application of semantic technologies to different domains, such as Semantic e-Science and Open Science. In all of these areas, I combine foundational and applied research.",
+    "es": "Óscar Corcho es catedrático de la Universidad Politécnica de Madrid e investigador del Departamento de Inteligencia Artificial. Su trabajo combina investigación básica y aplicada en Web Semántica, Linked Data, ingeniería ontológica y ciencia abierta. Su trayectoria incluye una etapa como investigador Marie Curie en la Universidad de Manchester."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/teachers/11-ocorcho/",
+  "researchAreaIds": [
+    "semantic-web",
+    "semantic-science",
+    "data-integration"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "roles": [
+    {
+      "en": "Full Professor",
+      "es": "Catedrático/a"
+    }
+  ],
+  "photo": "/media/ocorcho.jpg",
+  "affiliationId": "upm",
+  "snapshot": true
+}

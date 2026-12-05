@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "morph-rdb",
+  "slug": "morph-rdb",
+  "title": {
+    "en": "morph-RDB",
+    "es": "morph-RDB"
+  },
+  "description": {
+    "en": "Access relational databases as RDF with R2RML mappings.",
+    "es": "Acceso a bases de datos relacionales como RDF mediante mapeos R2RML."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/downloads/",
+  "researchAreaIds": [
+    "data-integration"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": true,
+  "type": "software",
+  "url": "https://github.com/oeg-upm/morph-rdb",
+  "photo": "/branding/r2o.png"
+}

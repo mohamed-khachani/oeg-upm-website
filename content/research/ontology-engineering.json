@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "ontology-engineering",
+  "slug": "ontology-engineering",
+  "title": {
+    "en": "Ontology Engineering",
+    "es": "Ingeniería ontológica"
+  },
+  "description": {
+    "en": "Methods, languages and tools for building, evaluating and reusing ontologies.",
+    "es": "Métodos, lenguajes y herramientas para construir, evaluar y reutilizar ontologías."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/researchareas/2-ontologicalengineering/",
+  "researchAreaIds": [],
+  "personIds": [
+    "mcsuarez"
+  ],
+  "projectIds": [],
+  "featured": true,
+  "tags": [
+    "OWL",
+    "RDF",
+    "Ontology design"
+  ]
+}

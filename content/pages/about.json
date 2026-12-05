@@ -1,0 +1,11 @@
+{
+  "id": "about",
+  "title": {
+    "en": "Research with a shared purpose.",
+    "es": "Investigación con un propósito compartido."
+  },
+  "description": {
+    "en": "We are the Ontology Engineering Group at Universidad Politécnica de Madrid. Our work connects ontologies, language, data and open science.",
+    "es": "Somos el Ontology Engineering Group de la Universidad Politécnica de Madrid. Nuestro trabajo conecta ontologías, lenguaje, datos y ciencia abierta."
+  }
+}

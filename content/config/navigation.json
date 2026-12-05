@@ -1,0 +1,51 @@
+[
+  {
+    "slug": "",
+    "title": {
+      "en": "Home",
+      "es": "Inicio"
+    }
+  },
+  {
+    "slug": "about",
+    "title": {
+      "en": "About",
+      "es": "El grupo"
+    }
+  },
+  {
+    "slug": "research",
+    "title": {
+      "en": "Research",
+      "es": "Investigación"
+    }
+  },
+  {
+    "slug": "people",
+    "title": {
+      "en": "People",
+      "es": "Equipo"
+    }
+  },
+  {
+    "slug": "publications",
+    "title": {
+      "en": "Publications",
+      "es": "Publicaciones"
+    }
+  },
+  {
+    "slug": "blog",
+    "title": {
+      "en": "News",
+      "es": "Actualidad"
+    }
+  },
+  {
+    "slug": "contact",
+    "title": {
+      "en": "Contact",
+      "es": "Contacto"
+    }
+  }
+]

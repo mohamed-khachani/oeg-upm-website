@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "mcsuarez",
+  "slug": "mcsuarez",
+  "title": {
+    "en": "Mari Carmen Suárez-Figueroa",
+    "es": "Mari Carmen Suárez-Figueroa"
+  },
+  "description": {
+    "en": "PhD. Mari Carmen Suárez-Figueroa is a teaching assistant at the Departamento de Inteligencia Artificial, Facultad de Informática, Universidad Politécnica de Madrid (Artificial Intelligence Department, School of Computer Science, UPM). She is also a senior researcher at the Ontology Engineering Group (OEG). She graduated in Computer Science from UPM in 2001. She got the PhD in Artificial Intelligence in UPM in June 2010. She has received an Outstanding Award granted by the Commission on Graduate Doctorate from the UPM.",
+    "es": "Mari Carmen Suárez-Figueroa es investigadora del Ontology Engineering Group y docente del Departamento de Inteligencia Artificial de la UPM. Se licenció en Informática en la UPM y obtuvo el doctorado en Inteligencia Artificial en 2010. Su trabajo se vincula a la ingeniería ontológica."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/teachers/33-mcsuarez/",
+  "researchAreaIds": [
+    "ontology-engineering",
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "roles": [
+    {
+      "en": "Associate Professor",
+      "es": "Profesor/a titular"
+    }
+  ],
+  "photo": "/media/mc-suarez.png",
+  "affiliationId": "upm",
+  "snapshot": true
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://oeg.fi.upm.es/sitemap-index.xml

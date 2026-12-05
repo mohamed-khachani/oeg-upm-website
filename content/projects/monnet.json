@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "monnet",
+  "slug": "monnet",
+  "title": {
+    "en": "MONNET",
+    "es": "MONNET"
+  },
+  "description": {
+    "en": "Multilingual ontologies for networked knowledge.",
+    "es": "Ontologías multilingües para el conocimiento en red."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/completedprojects/69-monnet/",
+  "researchAreaIds": [
+    "natural-language"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": true,
+  "status": "historical",
+  "photo": "/media/monnet.png"
+}

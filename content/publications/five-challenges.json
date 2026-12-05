@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "five-challenges",
+  "slug": "five-challenges",
+  "title": {
+    "en": "Five Challenges for the Semantic Sensor Web",
+    "es": "Five Challenges for the Semantic Sensor Web"
+  },
+  "description": {
+    "en": "Bibliographic record migrated from the official OEG website. Consult the original source for the full text.",
+    "es": "Registro bibliográfico migrado de la web oficial de OEG. Consulta la fuente original para acceder al texto completo."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/teachers/12-rgarcia/",
+  "researchAreaIds": [
+    "data-integration"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": true,
+  "authors": [
+    {
+      "name": "Oscar Corcho",
+      "personId": "ocorcho"
+    },
+    {
+      "name": "Raúl García-Castro",
+      "personId": "rgarcia"
+    }
+  ],
+  "year": 2010,
+  "venue": "Semantic Web",
+  "doi": null,
+  "type": "article",
+  "openAccess": false,
+  "bibtex": "@article{five-challenges2010,\n  title = {Five Challenges for the Semantic Sensor Web},\n  author = {Oscar Corcho and Raúl García-Castro},\n  year = {2010},\n  journal = {Semantic Web}\n}"
+}

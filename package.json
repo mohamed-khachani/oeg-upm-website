@@ -1,0 +1,33 @@
+{
+  "name": "oeg-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev --host 127.0.0.1",
+    "validate": "node --import tsx scripts/validate-content.ts",
+    "check": "astro check",
+    "build": "npm run types && npm run validate && astro check && astro build",
+    "preview": "astro preview --host 127.0.0.1",
+    "test": "node --import tsx --test scripts/integrity.test.ts",
+    "types": "node scripts/generate-types.mjs",
+    "content": "node --import tsx scripts/content.ts"
+  },
+  "dependencies": {
+    "@astrojs/mdx": "^8.1.6",
+    "@astrojs/sitemap": "^3.7.7",
+    "@lucide/astro": "^1.88.0",
+    "@tailwindcss/vite": "^4.1.0",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "astro": "^7.4.14",
+    "json-schema-to-typescript": "^16.0.0",
+    "tailwindcss": "^4.1.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.4",
+    "cheerio": "^1.1.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}

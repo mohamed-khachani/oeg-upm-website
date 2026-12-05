@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "neon",
+  "slug": "neon",
+  "title": {
+    "en": "NeOn",
+    "es": "NeOn"
+  },
+  "description": {
+    "en": "Lifecycle support for networked ontologies.",
+    "es": "Soporte al ciclo de vida de redes de ontologías."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/completedprojects/8-neon/",
+  "researchAreaIds": [
+    "ontology-engineering"
+  ],
+  "personIds": [
+    "rgarcia",
+    "mcsuarez"
+  ],
+  "projectIds": [],
+  "featured": true,
+  "status": "historical",
+  "photo": "/media/neon.png"
+}

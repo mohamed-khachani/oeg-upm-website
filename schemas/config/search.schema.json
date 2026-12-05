@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "weights": {
+      "type": "object",
+      "properties": {
+        "exact": {
+          "type": "number",
+          "minimum": 0
+        },
+        "title": {
+          "type": "number",
+          "minimum": 0
+        },
+        "author": {
+          "type": "number",
+          "minimum": 0
+        },
+        "tags": {
+          "type": "number",
+          "minimum": 0
+        },
+        "description": {
+          "type": "number",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "exact",
+        "title",
+        "author",
+        "tags",
+        "description"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "weights"
+  ],
+  "additionalProperties": false
+}

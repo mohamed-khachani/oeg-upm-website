@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "shortName": {
+      "type": "string"
+    },
+    "university": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string"
+    },
+    "address": {
+      "type": "string"
+    },
+    "street": {
+      "type": "string"
+    },
+    "github": {
+      "type": "string"
+    },
+    "linkedin": {
+      "type": "string"
+    },
+    "sourceDate": {
+      "type": "string"
+    },
+    "email": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "name",
+    "shortName",
+    "university",
+    "url",
+    "address",
+    "street",
+    "github",
+    "linkedin",
+    "sourceDate",
+    "email"
+  ],
+  "additionalProperties": false
+}

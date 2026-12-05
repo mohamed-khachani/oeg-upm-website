@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "id": "ssn",
+  "slug": "ssn",
+  "title": {
+    "en": "The SSN ontology of the W3C semantic sensor network incubator group",
+    "es": "The SSN ontology of the W3C semantic sensor network incubator group"
+  },
+  "description": {
+    "en": "Bibliographic record migrated from the official OEG website. Consult the original source for the full text.",
+    "es": "Registro bibliográfico migrado de la web oficial de OEG. Consulta la fuente original para acceder al texto completo."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/teachers/12-rgarcia/",
+  "researchAreaIds": [
+    "data-integration"
+  ],
+  "personIds": [],
+  "projectIds": [],
+  "featured": true,
+  "authors": [
+    {
+      "name": "Michael Compton",
+      "personId": null
+    },
+    {
+      "name": "Payam Barnaghi",
+      "personId": null
+    },
+    {
+      "name": "Luis Bermudez",
+      "personId": null
+    },
+    {
+      "name": "Raúl García-Castro",
+      "personId": "rgarcia"
+    },
+    {
+      "name": "Oscar Corcho",
+      "personId": "ocorcho"
+    },
+    {
+      "name": "Simon Cox",
+      "personId": null
+    },
+    {
+      "name": "John Graybeal",
+      "personId": null
+    },
+    {
+      "name": "Manfred Hauswirth",
+      "personId": null
+    },
+    {
+      "name": "Cory Henson",
+      "personId": null
+    },
+    {
+      "name": "Arthur Herzog",
+      "personId": null
+    },
+    {
+      "name": "Vincent Huang",
+      "personId": null
+    },
+    {
+      "name": "Krzysztof Janowicz",
+      "personId": null
+    },
+    {
+      "name": "W. David Kelsey",
+      "personId": null
+    },
+    {
+      "name": "Danh Le Phuoc",
+      "personId": null
+    },
+    {
+      "name": "Laurent Lefort",
+      "personId": null
+    },
+    {
+      "name": "Myriam Leggieri",
+      "personId": null
+    },
+    {
+      "name": "Holger Neuhaus",
+      "personId": null
+    },
+    {
+      "name": "Andriy Nikolov",
+      "personId": null
+    },
+    {
+      "name": "Kevin Page",
+      "personId": null
+    },
+    {
+      "name": "Alexandre Passant",
+      "personId": null
+    },
+    {
+      "name": "Amit Sheth",
+      "personId": null
+    },
+    {
+      "name": "Kerry Taylor",
+      "personId": null
+    }
+  ],
+  "year": 2012,
+  "venue": "Web Semantics: Science, Services and Agents on the World Wide Web",
+  "doi": "10.1016/j.websem.2012.05.003",
+  "type": "article",
+  "openAccess": false,
+  "bibtex": "@article{ssn2012,\n  title = {The SSN ontology of the W3C semantic sensor network incubator group},\n  author = {Michael Compton and Payam Barnaghi and Luis Bermudez and Raúl García-Castro and Oscar Corcho and Simon Cox and John Graybeal and Manfred Hauswirth and Cory Henson and Arthur Herzog and Vincent Huang and Krzysztof Janowicz and W. David Kelsey and Danh Le Phuoc and Laurent Lefort and Myriam Leggieri and Holger Neuhaus and Andriy Nikolov and Kevin Page and Alexandre Passant and Amit Sheth and Kerry Taylor},\n  year = {2012},\n  journal = {Web Semantics: Science, Services and Agents on the World Wide Web},\n  doi = {10.1016/j.websem.2012.05.003}\n}"
+}

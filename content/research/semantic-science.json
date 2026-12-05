@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "semantic-science",
+  "slug": "semantic-science",
+  "title": {
+    "en": "Open & Semantic Science",
+    "es": "Ciencia abierta y semántica"
+  },
+  "description": {
+    "en": "Making scientific methods, data and research outputs easier to share and reuse.",
+    "es": "Facilitamos que los métodos, datos y resultados científicos se compartan y reutilicen."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/researchareas/3-semanticscience/",
+  "researchAreaIds": [],
+  "personIds": [
+    "ocorcho",
+    "dgarijo"
+  ],
+  "projectIds": [],
+  "featured": true,
+  "tags": [
+    "Open science",
+    "Provenance",
+    "FAIR"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "slidewiki",
+  "slug": "slidewiki",
+  "title": {
+    "en": "SlideWiki",
+    "es": "SlideWiki"
+  },
+  "description": {
+    "en": "Open, collaborative educational content authoring.",
+    "es": "Creación abierta y colaborativa de contenidos educativos."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/activeprojects/500-slidewiki/",
+  "researchAreaIds": [
+    "semantic-web"
+  ],
+  "personIds": [
+    "ocorcho",
+    "marianorico"
+  ],
+  "projectIds": [],
+  "featured": true,
+  "status": "historical",
+  "photo": "/media/slidewiki.png"
+}

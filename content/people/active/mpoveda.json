@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "mpoveda",
+  "slug": "mpoveda",
+  "title": {
+    "en": "María Poveda Villalón",
+    "es": "María Poveda Villalón"
+  },
+  "description": {
+    "en": "María Poveda Villalón is a researcher at the Ontology Engineering Group of Universidad Politécnica de Madrid. Her research focuses on Ontology Engineering, Knowledge Representation and the Semantic Web.",
+    "es": "María Poveda Villalón desarrolla su actividad investigadora en el Ontology Engineering Group de la Universidad Politécnica de Madrid. Sus líneas de trabajo abarcan ingeniería ontológica, representación del conocimiento y Web Semántica."
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/teachers/14-mpoveda/",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "roles": [
+    {
+      "en": "Faculty member",
+      "es": "Personal docente"
+    }
+  ],
+  "photo": "/media/mpoveda.png",
+  "affiliationId": "upm",
+  "snapshot": true
+}

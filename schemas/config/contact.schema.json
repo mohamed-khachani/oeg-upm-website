@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "enabled": {
+      "type": "boolean"
+    },
+    "endpoint": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "method": {
+      "const": "POST"
+    },
+    "timeout": {
+      "type": "integer",
+      "minimum": 1000
+    }
+  },
+  "required": [
+    "enabled",
+    "endpoint",
+    "method",
+    "timeout"
+  ],
+  "additionalProperties": false
+}

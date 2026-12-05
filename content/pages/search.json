@@ -1,0 +1,11 @@
+{
+  "id": "search",
+  "title": {
+    "en": "Find your connection.",
+    "es": "Encuentra tu conexión."
+  },
+  "description": {
+    "en": "Search research, people, publications and resources.",
+    "es": "Busca líneas de investigación, personas, publicaciones y recursos."
+  }
+}

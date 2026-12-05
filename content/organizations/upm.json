@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "upm",
+  "slug": "upm",
+  "title": {
+    "en": "Universidad Politécnica de Madrid",
+    "es": "Universidad Politécnica de Madrid"
+  },
+  "description": {
+    "en": "Technical University of Madrid",
+    "es": "Universidad Politécnica de Madrid"
+  },
+  "source": "https://oeg.fi.upm.es/index.php/en/",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "url": "https://www.upm.es",
+  "photo": "/branding/upm.jpg"
+}
