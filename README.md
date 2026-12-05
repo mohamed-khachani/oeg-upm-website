@@ -32,9 +32,9 @@ Astro muestra la URL y el puerto elegidos. Versiones fijadas mediante `package-l
 
 ## Contenidos y estado de la migración
 
-La copia del 3 de diciembre de 2026 contiene material de distintas épocas. Se migraron cinco líneas de investigación, doce perfiles docentes, seis proyectos históricos, cuatro registros bibliográficos, cuatro recursos y tres noticias. No se afirma que estas sean todas las personas o publicaciones actuales del grupo. El catálogo completo restante está identificado en `docs/migration-inventory.json`. El grupo debe confirmar miembros y roles vigentes, completar la bibliografía y revisar el contenido antes de sustituir la web institucional. Los enlaces a las fuentes se conservan en cada entidad.
+La copia del 3 de diciembre de 2026 contiene material de distintas épocas. El catálogo incluye cinco líneas de investigación, veintisiete perfiles, diecinueve proyectos, dieciséis publicaciones científicas, nueve recursos y seis artículos/noticias. No se afirma que estas sean todas las personas o publicaciones actuales del grupo. El catálogo completo restante está identificado en `docs/migration-inventory.json`. El grupo debe confirmar miembros y roles vigentes, completar la bibliografía y revisar el contenido antes de sustituir la web institucional. Los enlaces a las fuentes se conservan en cada entidad.
 
-Las biografías inglesas proceden de la fuente; las españolas son resúmenes identificables del perfil institucional, sin atribuir logros no verificados. Los artículos cuyo original solo estaba en español tienen un resumen editorial en inglés. No se inventan abstracts, fechas, puestos abiertos, presupuestos ni indicadores de impacto. Los contadores se calculan sobre los archivos migrados y se presentan como tales.
+Las biografías inglesas proceden de la fuente; las españolas son resúmenes identificables del perfil institucional, sin atribuir logros no verificados. Las noticias cuyo original solo estaba en español tienen un resumen editorial en inglés. Se añadieron tres artículos divulgativos originales bilingües. No se inventan abstracts, fechas, puestos abiertos, presupuestos ni indicadores de impacto. Los contadores se calculan sobre los archivos migrados y se presentan como tales.
 
 La importación inicial queda documentada en `scripts/migrate.mjs`, `setup-model.mjs`, `refine-content.mjs` y `extend-model.mjs`; son herramientas de inicialización, no deben volver a ejecutarse sobre contenido editado, ya que sobrescriben datos.
 
@@ -61,7 +61,7 @@ Las relaciones se escriben una sola vez en la entidad correspondiente; los perfi
 
 `npm run build` regenera tipos, valida datos y relaciones, comprueba TypeScript y genera las rutas. Falla ante traducciones estructuradas ausentes, identificadores o slugs duplicados, referencias inválidas, imágenes ausentes, artículos MDX incompletos, fechas de oferta incoherentes y archivos de personas archivadas sin fecha de salida.
 
-Los tests comprueban relevancia de búsqueda, límites de publicación, relaciones científicas, ausencia de archivos privados y enlaces locales de todas las páginas generadas. Ejecutarlos después del build. No se han certificado puntuaciones Lighthouse.
+Los nueve tests comprueban relevancia de búsqueda, límites de publicación, relaciones científicas, ausencia de archivos privados, enlaces e imágenes locales, jerarquía del directorio, miniaturas de relaciones y nombres de transición compartidos del blog. Ejecutarlos después del build. No se han certificado puntuaciones Lighthouse.
 
 ## Internacionalización y temas
 
@@ -73,9 +73,9 @@ Inglés por defecto. El selector mantiene ruta equivalente, filtros y fragmento;
 
 ## Contacto
 
-**El endpoint real se configura en `content/config/contact.json`.** No hay uno facilitado; el formulario se entrega desactivado y lo comunica al visitante. Para habilitarlo, establece `enabled: true`, un endpoint HTTPS y el tiempo de espera. Acepta un POST JSON con `name`, `email`, `organisation`, `subject`, `type`, `message`, `consent` y `website` (honeypot).
+**El endpoint real se configura en `content/config/contact.json`.** No hay uno facilitado; el formulario no aparece en la interfaz hasta que haya un endpoint habilitado. Para habilitarlo, establece `enabled: true`, un endpoint HTTPS y el tiempo de espera. Acepta un POST JSON con `name`, `email`, `organisation`, `subject`, `type`, `message`, `consent` y `website` (honeypot).
 
-El receptor debe habilitar CORS para el dominio final, validar los datos, limitar la frecuencia, filtrar spam y definir su política de privacidad. El cliente valida campos, evita envíos dobles, aplica timeout y solo confirma envío si el HTTP es correcto. Revisa `privacy.json` y los textos legales antes de habilitar datos personales. No se incluye un correo institucional no verificado.
+El receptor debe habilitar CORS para el dominio final, validar los datos, limitar la frecuencia, filtrar spam y definir su política de privacidad. Cuando se habilita el formulario, el cliente valida campos, evita envíos dobles, aplica timeout y solo confirma envío si el HTTP es correcto. Revisa `privacy.json` y los textos legales antes de habilitar datos personales. No se incluye un correo institucional no verificado.
 
 ## Artículos y oportunidades
 
@@ -99,3 +99,19 @@ Website designed and developed by Mohamed Khachani.
 
 - GitHub: https://github.com/mohamed-khachani
 - LinkedIn: pendiente de configuración; no se ha facilitado una URL verificada.
+
+## Segunda versión: identidad editorial y contenido ampliado
+
+El catálogo actual contiene **27 personas, 19 proyectos, 16 publicaciones, 9 recursos, 5 líneas de investigación y 6 artículos/noticias**. Se priorizó el directorio español actualizado de la copia local y se contrastaron retratos, enlaces y bibliografía con páginas institucionales, personales y editoriales. Las fuentes permanecen en los JSON; la interfaz pública presenta el contenido académico sin mensajes técnicos de migración.
+
+El directorio se organiza en Dirección, Profesorado, Investigación, Doctorado, Ingeniería y Coordinación. La configuración de secciones está en `content/config/directory.json`. Los retratos conservan su color y usan el punto focal configurado en `photoPosition`. Los perfiles muestran enlaces reales a sitios personales, Scholar, ORCID, GitHub, LinkedIn y otros servicios cuando están disponibles; no se generan cuentas supuestas.
+
+`content/config/media.json` configura fotografías locales para portada, grupo, investigación y artículos. Consulta `docs/media-sources.md` para créditos y licencias. No se han generado imágenes con IA. Las imágenes genéricas ilustran conceptos y no se presentan como instalaciones de OEG. Se mantienen los créditos de las fotografías CC BY-SA.
+
+Los artículos `knowledge-graphs-in-practice`, `ontology-quality-by-design` y `from-data-to-reusable-science` son textos divulgativos originales bilingües preparados para esta edición. No anuncian eventos o resultados ficticios ni atribuyen su autoría a investigadores concretos.
+
+Astro ClientRouter ofrece navegación con transiciones y portadas compartidas entre tarjetas del blog y artículos. El JavaScript se reinicializa en `astro:page-load`, cancelando manejadores del documento anteriores. Los filtros y la paginación animan los resultados, respetan movimiento reducido y mantienen el estado de navegación de Astro al actualizar la URL.
+
+Los filtros de publicaciones separan búsqueda, filtros frecuentes y filtros avanzados, con chips de selección y limpieza. El directorio filtra dentro de sus categorías y oculta las categorías sin coincidencias. Contacto muestra vías académicas utilizables; solo presenta el formulario cuando su endpoint está habilitado. Nunca simula un envío correcto.
+
+Se inicializó Git en `main`. El primer commit conserva la versión inicial; los siguientes separan ampliación de contenidos y rediseño. No se ha creado un repositorio remoto ni un servidor Git, conforme a la aclaración del usuario.

@@ -4270,3 +4270,9 @@ nav > a {
     font-size: 0.85rem;
   }
 }
+/* The search field must yield space to its filter button on narrow screens. */
+.filter-panel .filter-search-row .filter-input {
+  min-width: 0;
+  flex: 1 1 0;
+  width: auto;
+}
