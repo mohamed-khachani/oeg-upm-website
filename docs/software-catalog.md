@@ -53,3 +53,5 @@ npm test
 ```
 
 La operación es idempotente por identidad del repositorio. Revisa el diff antes de aceptar una actualización. Para otra revisión de la fuente, proporciona el SHA de 40 caracteres mediante `OEG_CATALOG_COMMIT` y actualiza la fecha de snapshot del importador. El script mantiene IDs y relaciones, actualiza metadatos de los registros del catálogo y descarga imágenes únicamente desde hosts GitHub conocidos. Los archivos originales de 45 MB no forman parte del repositorio ni del resultado estático.
+
+Para una actualización validada con Python, usa `python3 scripts/data.py catalog-sync SOURCE_DIRECTORY --commit SHA --date YYYY-MM-DD --dry-run --diff`. La operación se realiza primero en una copia temporal y admite backups y recuperación; consulta [python-data-tools.md](python-data-tools.md). El importador acepta `OEG_CATALOG_DATE` para conservar la fecha explícita del nuevo snapshot.

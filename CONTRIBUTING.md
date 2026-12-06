@@ -2,6 +2,20 @@
 
 No necesitas editar componentes para actualizar contenidos. Utiliza un editor de texto o la interfaz de GitHub. Todos los cambios deben revisarse mediante pull request.
 
+## Herramientas Python
+
+La interfaz recomendada para gestionar datos es `python3 scripts/data.py` (`npm run data --` también funciona). Cubre todos los tipos de entidades, artículos bilingües, páginas, configuración, traducciones, imágenes, relaciones, archivado, importación/exportación y recuperación de backups. Consulta [la guía completa](docs/python-data-tools.md). Los comandos admiten `--dry-run --diff`, validan antes de escribir y no publican ni hacen commits automáticamente.
+
+```sh
+python3 scripts/data.py types
+python3 scripts/data.py template person nuevo-miembro > /tmp/nuevo-miembro.json
+python3 scripts/new_person.py nuevo-miembro --data /tmp/nuevo-miembro.json --dry-run
+python3 scripts/data.py check --build
+npm run test:data
+```
+
+Completa los datos de la plantilla antes de crear el registro. Los comandos `npm run content` descritos más abajo siguen disponibles para compatibilidad; Python amplía su cobertura y añade validación previa y recuperación.
+
 ## Actualizar un perfil
 
 1. Abre `content/people/active/<id>.json`.

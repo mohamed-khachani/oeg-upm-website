@@ -20,3 +20,12 @@ El catálogo contiene 27 personas, 19 proyectos, 16 publicaciones, 331 recursos,
 - Se comprobó a 390 px la contención del contenido. Una restricción de tamaño intrínseco de la rejilla causaba desbordamiento: `min-width: 0` permite ahora que diagramas, tablas y código se desplacen dentro de sus contenedores.
 - READY4SmartCities muestra la fotografía de IoT en Investigación y comparte `research-image-data-integration` con la cabecera de la línea; la navegación termina con scroll 0.
 - Pruebas visuales: `preview-notebook.png`, `preview-notebook-map.png` y `preview-notebook-mobile.png`. El archivo temporal de QA se eliminó antes de ejecutar la comprobación completa de enlaces e imágenes.
+
+## Python data tooling · 6 December 2026
+
+- 15 Python integration tests passed against isolated copies of the real data: every record family, blog publication readiness, archive/restore, identity stability, relationships, configuration, translations, images, ZIP round trips and traversal rejection, backups/undo, rollback after a simulated disk failure, locks and concurrent edits.
+- Catalogue wrapper staging and explicit source SHA/date were tested with a controlled importer boundary; this validation did not refresh the live catalogue or download new logos.
+- Creation shortcut smoke test completed with `--dry-run --diff`; no test article, profile or other data was written to the working repository.
+- The CLI's full validation passes on the existing 424 data files and 405 entities.
+- Website build still generates 838 routes with 0 errors, warnings or hints; all 19 existing site integrity tests pass. No website UI changes were made for this tooling work.
+- Python scripts compile with the standard library only. Mutation validation reuses the installed Node/AJV validator; the catalogue importer also passes Node's syntax check.
