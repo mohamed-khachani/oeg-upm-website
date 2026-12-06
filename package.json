@@ -11,7 +11,9 @@
     "preview": "astro preview --host 127.0.0.1",
     "test": "node --import tsx --test scripts/integrity.test.ts",
     "types": "node scripts/generate-types.mjs",
-    "content": "node --import tsx scripts/content.ts"
+    "content": "node --import tsx scripts/content.ts",
+    "data": "python3 scripts/data.py",
+    "test:data": "python3 -m unittest discover -s scripts/python -p 'test_*.py' -v"
   },
   "dependencies": {
     "@astrojs/mdx": "^8.1.6",

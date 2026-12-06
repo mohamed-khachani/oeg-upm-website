@@ -3,3 +3,9 @@ dist/
 .astro/
 .env
 .DS_Store
+
+# Recoverable local data operations
+.content-backups/
+.content-tools.lock
+__pycache__/
+*.pyc

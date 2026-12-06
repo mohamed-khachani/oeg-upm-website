@@ -10,7 +10,7 @@ import {load} from 'cheerio';
 const sourceDirectory=path.resolve(process.argv[2]||'/tmp/oeg-catalog-import/software_catalog-main');
 const catalogRepository='https://github.com/oeg-upm/software_catalog';
 const catalogCommit=process.env.OEG_CATALOG_COMMIT||'bb8245bfc352a31772a2acc17ac823cdfa20ac0f';
-const catalogUpdatedAt='2026-12-05';
+const catalogUpdatedAt=process.env.OEG_CATALOG_DATE||'2026-12-05';
 const cards=JSON.parse(readFileSync(path.join(sourceDirectory,'cards_data.json'),'utf8'));
 if(!Array.isArray(cards)||!cards.length)throw Error('cards_data.json must be a non-empty array');
 const bi=(en,es)=>({en,es});
