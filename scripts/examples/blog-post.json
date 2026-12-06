@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "",
+  "slug": "",
+  "title": {
+    "en": "",
+    "es": ""
+  },
+  "description": {
+    "en": "",
+    "es": ""
+  },
+  "source": "",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "category": "technical",
+  "status": "draft",
+  "publishedAt": null,
+  "sourceDate": null,
+  "authorIds": [],
+  "mentionedPersonIds": [],
+  "photo": null
+}

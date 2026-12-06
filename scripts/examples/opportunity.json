@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "",
+  "slug": "",
+  "title": {
+    "en": "",
+    "es": ""
+  },
+  "description": {
+    "en": "",
+    "es": ""
+  },
+  "source": "",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "type": "",
+  "status": "closed",
+  "publishedAt": "",
+  "applicationDeadline": null,
+  "contactEmail": null,
+  "applicationUrl": null
+}

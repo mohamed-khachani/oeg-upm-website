@@ -29,3 +29,7 @@ El catálogo contiene 27 personas, 19 proyectos, 16 publicaciones, 331 recursos,
 - The CLI's full validation passes on the existing 424 data files and 405 entities.
 - Website build still generates 838 routes with 0 errors, warnings or hints; all 19 existing site integrity tests pass. No website UI changes were made for this tooling work.
 - Python scripts compile with the standard library only. Mutation validation reuses the installed Node/AJV validator; the catalogue importer also passes Node's syntax check.
+
+## Simplified Python scripts
+
+The earlier CLI is archived in `scripts/archive/previous_data_cli/`. Separate standard-library Python scripts now accept metadata JSON files and, for blog articles, two Markdown/MDX files. On an isolated copy of the repository, checks covered creating a person and blog draft, rejecting duplicates, archive/restore, publish/unpublish, body replacement, identity-preserving edits, translations, images, featured projects, deletion and rejection of a referenced person's deletion. The scripts perform basic input checks; the complete existing website validator remains the authoritative schema and relationship check. The site build produced 838 pages and all 19 site integrity tests passed.

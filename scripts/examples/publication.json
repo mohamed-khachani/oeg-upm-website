@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "",
+  "slug": "",
+  "title": {
+    "en": "",
+    "es": ""
+  },
+  "description": {
+    "en": "",
+    "es": ""
+  },
+  "source": "",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "authors": [
+    {
+      "name": "",
+      "personId": null
+    }
+  ],
+  "year": null,
+  "venue": "",
+  "doi": null,
+  "type": "article",
+  "openAccess": false,
+  "bibtex": ""
+}

@@ -1,3 +1,5 @@
+> Archived previous implementation. These instructions describe the old CLI and its original paths. Use docs/python-content-scripts.md for the current scripts.
+
 # Python data tools
 
 Use `python3 scripts/data.py` to maintain the website's data without editing Astro components. Two shortcuts are also available: `scripts/new_blog.py` and `scripts/new_person.py`.

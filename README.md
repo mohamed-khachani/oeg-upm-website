@@ -130,8 +130,6 @@ Cada sección tiene rutas explícitas bajo `src/pages/[lang]/`, con un listado y
 
 El artículo bilingüe **De los datos a un grafo conectado: un cuaderno práctico** muestra diagramas SVG, fotografías con créditos, tablas, CSV descargable, código RDF/SPARQL, un archivo real de GitHub con revisión fija y un mapa de Google Maps. Los componentes están preparados para reutilizarlos en otros MDX; véase [docs/article-components.md](docs/article-components.md).
 
-## Python data management
+## Managing content with Python
 
-Run `python3 scripts/data.py --help` (or `npm run data -- --help`) for schema-backed creation and editing of blogs, people, research areas, projects, publications, resources, opportunities, organizations, awards, pages, configuration, translations and local assets. `scripts/new_blog.py` and `scripts/new_person.py` provide creation shortcuts. Python needs no third-party packages; validation reuses the site's installed Node/AJV tools.
-
-Every write supports `--dry-run` and `--diff`, validates a temporary copy first and creates a recoverable local backup. The tools also handle relationships, archive/restore, draft/publish, ZIP import/export and software catalogue updates. See [docs/python-data-tools.md](docs/python-data-tools.md) for examples and recovery instructions. Run their isolated integration suite with `npm run test:data`.
+Use the small scripts in `scripts/` to create and update content. See [docs/python-content-scripts.md](docs/python-content-scripts.md) for examples. The previous data CLI is preserved in `scripts/archive/previous_data_cli/`.

@@ -1,7 +1,15 @@
 #!/usr/bin/env python3
-"""Convenience command: python3 scripts/new_person.py ID [creation options]."""
-import sys
-from data import main
+"""Create a person from a JSON file: python3 scripts/new_person.py /path/to/data.json"""
+import argparse
+from content_utils import create, run
+
+
+def main():
+    parser = argparse.ArgumentParser(description='Create a person from a JSON file.')
+    parser.add_argument('json_file', help='Path to the JSON file containing the person data')
+    args = parser.parse_args()
+    create('person', args.json_file)
+
 
 if __name__ == '__main__':
-    raise SystemExit(main(['new', *sys.argv[1:]], fixed_type='person'))
+    run(main)

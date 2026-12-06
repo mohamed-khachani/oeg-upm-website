@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "",
+  "slug": "",
+  "title": {
+    "en": "",
+    "es": ""
+  },
+  "description": {
+    "en": "",
+    "es": ""
+  },
+  "source": "",
+  "researchAreaIds": [],
+  "personIds": [],
+  "projectIds": [],
+  "featured": false,
+  "roles": [
+    {
+      "en": "",
+      "es": ""
+    }
+  ],
+  "photo": null,
+  "affiliationId": "",
+  "snapshot": false
+}
