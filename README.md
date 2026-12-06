@@ -132,4 +132,4 @@ El artículo bilingüe **De los datos a un grafo conectado: un cuaderno práctic
 
 ## Managing content with Python
 
-Use the small scripts in `scripts/` to create and update content. See [docs/python-content-scripts.md](docs/python-content-scripts.md) for examples. The previous data CLI is preserved in `scripts/archive/previous_data_cli/`.
+Use the small scripts in `scripts/content_management/` to create and update content. See [docs/python-content-scripts.md](docs/python-content-scripts.md) for examples. The previous data CLI is preserved in `scripts/archive/previous_data_cli/`.

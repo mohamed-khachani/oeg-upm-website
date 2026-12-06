@@ -3,7 +3,8 @@ import json
 from pathlib import Path
 import re
 
-ROOT = Path(__file__).resolve().parent.parent
+# La raíz del proyecto está dos niveles por encima de esta carpeta.
+ROOT = Path(__file__).resolve().parents[2]
 CONTENT = ROOT / 'content'
 TYPES = {
     'person': ('people/active', 'person'), 'research': ('research', 'research'),
@@ -15,10 +16,12 @@ TYPES = {
 
 
 def load(path):
+    """Lee un archivo JSON en UTF-8 y devuelve su contenido como objeto Python."""
     return json.loads(Path(path).read_text(encoding='utf-8'))
 
 
 def save(path, data, overwrite=False):
+    """Guarda datos como JSON; evita sobrescribir archivos salvo que se indique."""
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open('w' if overwrite else 'x', encoding='utf-8') as file:
         json.dump(data, file, ensure_ascii=False, indent=2)
@@ -27,17 +30,20 @@ def save(path, data, overwrite=False):
 
 
 def identifier(value):
+    """Comprueba que un identificador o slug solo contiene letras, números y guiones."""
     if not isinstance(value, str) or not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9-]*', value):
         raise ValueError('IDs and slugs must use letters, numbers and hyphens only')
     return value
 
 
 def validate_record(kind, data):
+    """Comprueba los campos esenciales; la validación completa la realiza la web."""
     if not isinstance(data, dict):
         raise ValueError('The JSON file must contain an object')
     identifier(data.get('id'))
     if kind != 'page':
         identifier(data.get('slug'))
+    # Consulta el esquema para exigir todos los campos obligatorios.
     schema = load(ROOT / 'schemas' / (TYPES[kind][1] + '.schema.json'))
     missing = [key for key in schema['required'] if key not in data]
     if missing:
@@ -51,6 +57,7 @@ def validate_record(kind, data):
         for field in ('researchAreaIds', 'personIds', 'projectIds'):
             if not isinstance(data.get(field), list):
                 raise ValueError(f'{field} must be a list')
+    # Evita guardar rutas de fotografías que no existen en public/.
     photo = data.get('photo')
     if photo:
         if not isinstance(photo, str) or not photo.startswith('/') or '..' in Path(photo).parts or not (ROOT / 'public' / photo.lstrip('/')).is_file():
@@ -58,6 +65,7 @@ def validate_record(kind, data):
 
 
 def create(kind, filename):
+    """Crea un registro nuevo a partir de un archivo JSON y comprueba duplicados."""
     data = load(filename)
     validate_record(kind, data)
     directory = CONTENT / TYPES[kind][0]
@@ -80,7 +88,9 @@ def create(kind, filename):
 
 
 def locate(kind, item_id, archived=False):
+    """Busca el archivo de un registro por tipo e ID, incluidos archivos si se solicita."""
     identifier(item_id)
+    # Cada categoría tiene su propia ubicación; el blog usa carpetas por artículo.
     if kind == 'config':
         path = CONTENT / 'config' / (item_id + '.json')
     elif kind == 'blog':
@@ -99,6 +109,7 @@ def locate(kind, item_id, archived=False):
 
 
 def run(action):
+    """Ejecuta una operación y muestra errores habituales de forma legible."""
     try:
         action()
     except (ValueError, OSError, KeyError, json.JSONDecodeError) as error:

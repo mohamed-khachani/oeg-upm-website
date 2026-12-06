@@ -6,6 +6,8 @@ from content_utils import CONTENT, TYPES, load, locate, run
 
 
 def main():
+    """Lee los argumentos necesarios para eliminar un registro sin referencias."""
+    # Define los argumentos que recibe este script desde la terminal.
     parser = argparse.ArgumentParser(description='Delete a record after checking structured references.')
     parser.add_argument('type', choices=[kind for kind in TYPES if kind != 'page'])
     parser.add_argument('id')
@@ -14,6 +16,7 @@ def main():
     if args.confirm != args.id:
         raise ValueError('Confirmation must match the ID')
     path = locate(args.type, args.id, archived=True)
+    # Revisa las relaciones estructuradas antes de eliminar el registro.
     groups = {'person': ['personIds', 'authorIds', 'mentionedPersonIds'],
               'research': ['researchAreaIds'], 'project': ['projectIds'],
               'resource': ['resourceIds'], 'publication': ['publicationIds'],
@@ -35,6 +38,7 @@ def main():
             references.append(str(other.relative_to(CONTENT)) + ': featured')
     if references:
         raise ValueError('Record is referenced by:\n' + '\n'.join(references))
+    # Los artículos tienen su propia carpeta; los demás registros son JSON.
     if args.type == 'blog':
         shutil.rmtree(path.parent)
     else:
@@ -42,5 +46,6 @@ def main():
     print(f'Deleted {args.type}: {args.id}')
 
 
+# Solo ejecuta la operación cuando este archivo se lanza directamente.
 if __name__ == '__main__':
     run(main)

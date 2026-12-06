@@ -5,11 +5,14 @@ from content_utils import TYPES, load, locate, run, save, validate_record
 
 
 def main():
+    """Lee los argumentos necesarios para actualizar un registro o configuración."""
+    # Define los argumentos que recibe este script desde la terminal.
     parser = argparse.ArgumentParser(description='Update one existing record using a complete JSON file.')
     parser.add_argument('type', choices=[*TYPES, 'config'])
     parser.add_argument('id')
     parser.add_argument('json_file')
     args = parser.parse_args()
+    # Lee los datos actuales y comprueba que la identidad siga siendo la misma.
     path = locate(args.type, args.id, archived=True)
     old = load(path)
     new = load(args.json_file)
@@ -22,5 +25,6 @@ def main():
     save(path, new, overwrite=True)
 
 
+# Solo ejecuta la operación cuando este archivo se lanza directamente.
 if __name__ == '__main__':
     run(main)
