@@ -49,5 +49,9 @@
   "repositoryUpdatedAt": "2026-10-30",
   "repositoryStatus": null,
   "documentationUrl": "https://github.com/oeg-upm/morph-rdb/tree/master/README.md",
-  "downloadUrl": "https://github.com/oeg-upm/morph-rdb/releases"
+  "downloadUrl": "https://github.com/oeg-upm/morph-rdb/releases",
+  "categories": [
+    "software",
+    "tools"
+  ]
 }

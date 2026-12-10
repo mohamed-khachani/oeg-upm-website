@@ -33,6 +33,20 @@ export interface Resource {
   repositoryUpdatedAt?: string | null;
   repositoryStatus?: string | null;
   keywords?: string[];
+  categories?: ("datasets" | "software" | "tools" | "ontologies")[];
+  contributors?: {
+    name: string;
+    personId?: string | null;
+    url?: string | null;
+    orcid?: string | null;
+  }[];
+  releaseDate?: string | null;
+  publishedAt?: string | null;
+  year?: number | null;
+  doi?: string | null;
+  zenodoUrl?: string | null;
+  officialWebsiteUrl?: string | null;
+  externalUrl?: string | null;
 }
 export interface LocalizedText {
   en: string;

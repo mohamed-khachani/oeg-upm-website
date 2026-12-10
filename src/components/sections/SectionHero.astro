@@ -10,7 +10,13 @@ import {
 } from '../../lib/content';
 import { media } from '../../lib/editorial';
 import { BookOpen } from '@lucide/astro';
-const { lang, section } = Astro.props as { lang: Lang; section: string };
+const { lang, section, title, description, breadcrumb } = Astro.props as {
+  lang: Lang;
+  section: string;
+  title?: string;
+  description?: string;
+  breadcrumb?: string;
+};
 const page = pageData[section]!;
 const group = section as Group;
 const isGroup = groups.includes(group);
@@ -35,23 +41,33 @@ const entryImage =
     <div class="breadcrumb">
       <a href={href(lang, '')}>{ui(lang, 'home')}</a>
       <span>/</span>
-      <span>
-        {isGroup
-          ? labels[group][lang]
-          : section === 'about'
-            ? ui(lang, 'about')
-            : section === 'contact'
-              ? ui(lang, 'contact')
-              : section === 'search'
-                ? ui(lang, 'search')
-                : ui(lang, 'privacy')}
-      </span>
+      {breadcrumb ? (
+        <a href={href(lang, section)}>{labels[group][lang]}</a>
+      ) : (
+        <span>
+          {isGroup
+            ? labels[group][lang]
+            : section === 'about'
+              ? ui(lang, 'about')
+              : section === 'contact'
+                ? ui(lang, 'contact')
+                : section === 'search'
+                  ? ui(lang, 'search')
+                  : ui(lang, 'privacy')}
+        </span>
+      )}
+      {breadcrumb && (
+        <>
+          <span>/</span>
+          <span>{breadcrumb}</span>
+        </>
+      )}
     </div>
     <div class="section-hero-grid">
       <div>
         <p class="eyebrow">ONTOLOGY ENGINEERING GROUP · UPM</p>
-        <h1>{page.title[lang]}</h1>
-        <p class="page-description">{page.description[lang]}</p>
+        <h1>{title || page.title[lang]}</h1>
+        <p class="page-description">{description || page.description[lang]}</p>
       </div>
       {entryImage && (
         <figure class="section-hero-photo">

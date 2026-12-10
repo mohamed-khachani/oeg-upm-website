@@ -19,5 +19,9 @@
   "featured": false,
   "type": "software",
   "url": "https://ontoology.linkeddata.es/",
-  "photo": null
+  "photo": null,
+  "categories": [
+    "software",
+    "tools"
+  ]
 }

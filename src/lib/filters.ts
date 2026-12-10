@@ -15,6 +15,8 @@ export function setupFilters(lang: 'en' | 'es') {
     'author',
     'project',
     'access',
+    'license',
+    'membership',
   ] as const;
   const sort = bar.querySelector<HTMLSelectElement>('[data-sort]')!;
   const grouped = list.dataset.grouped === 'true';
@@ -108,7 +110,11 @@ export function setupFilters(lang: 'en' | 'es') {
                   ? (e.dataset.authors || '').split('|').includes(value)
                   : k === 'project'
                     ? (e.dataset.projects || '').split(',').includes(value)
-                    : e.dataset[k] === value);
+                    : k === 'kind' && value === 'tools'
+                      ? (e.dataset.categories || '')
+                          .split(',')
+                          .includes('tools')
+                      : e.dataset[k] === value);
       });
       if (show) matches.push(e);
       e.hidden = true;
@@ -137,8 +143,26 @@ export function setupFilters(lang: 'en' | 'es') {
     document.querySelector<HTMLElement>('[data-no-results]')!.hidden =
       count > 0;
     pagination.replaceChildren();
-    if (pages > 1)
-      for (let i = 1; i <= pages; i++) {
+    if (pages > 1) {
+      const pageNumbers =
+        pages <= 7
+          ? Array.from({ length: pages }, (_, index) => index + 1)
+          : [
+              ...new Set(
+                [1, page - 1, page, page + 1, pages].filter(
+                  (number) => number >= 1 && number <= pages,
+                ),
+              ),
+            ].sort((a, b) => a - b);
+      let previous = 0;
+      for (const i of pageNumbers) {
+        if (previous && i - previous > 1) {
+          const gap = document.createElement('span');
+          gap.textContent = '…';
+          gap.setAttribute('aria-hidden', 'true');
+          pagination.append(gap);
+        }
+        previous = i;
         const b = document.createElement('button');
         b.textContent = String(i);
         b.setAttribute('aria-label', ui(lang, 'page') + i);
@@ -153,6 +177,7 @@ export function setupFilters(lang: 'en' | 'es') {
         });
         pagination.append(b);
       }
+    }
     const chips = bar!.querySelector<HTMLElement>('[data-active-filters]');
     chips?.replaceChildren();
     fields.forEach((k) => {

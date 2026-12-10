@@ -1,16 +1,9 @@
 ---
-import SectionLayout from '../../../layouts/SectionLayout.astro';
-import Filters from '../../../components/Filters.astro';
-import EntityList from '../../../components/EntityList.astro';
+import ResourceCollection from '../../../components/sections/ResourceCollection.astro';
 import { languagePaths } from '../../../lib/routes';
-import { data, type Lang } from '../../../lib/content';
-
+import type { Lang } from '../../../lib/content';
 export const getStaticPaths = languagePaths;
 const lang = Astro.params.lang as Lang;
-const items = data['resources'];
 ---
 
-<SectionLayout lang={lang} section="resources">
-  <Filters items={items} lang={lang} group="resources" />
-  <EntityList items={items} lang={lang} group="resources" filter />
-</SectionLayout>
+<ResourceCollection lang={lang} />

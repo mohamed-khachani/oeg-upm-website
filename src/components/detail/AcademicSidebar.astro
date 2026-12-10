@@ -1,4 +1,5 @@
 ---
+import ResourceMetadata from './ResourceMetadata.astro';
 import { ui } from '../../lib/i18n';
 import { href, type Entity, type Lang } from '../../lib/content';
 import { labels, type Group } from '../../lib/content';
@@ -34,10 +35,11 @@ const linkLabels = academicLinkLabels(lang);
           : ui(lang, 'scientific-publication')
         : labels[group][lang]}
     </h2>
-    {e.year && (
+    {e.year && group !== 'resources' && (
       <p>
         <BookOpen size={17} />
-        {e.year} · {e.venue}
+        {e.year}
+        {e.venue && <> · {e.venue}</>}
       </p>
     )}
     {e.startDate && (
@@ -52,32 +54,7 @@ const linkLabels = academicLinkLabels(lang);
     )}
     {group === 'resources' && (
       <>
-        <dl class="resource-facts">
-          {e.license && (
-            <>
-              <dt>{ui(lang, 'license')}</dt>
-              <dd>{e.license}</dd>
-            </>
-          )}
-          {e.version && (
-            <>
-              <dt>{ui(lang, 'version')}</dt>
-              <dd>{e.version}</dd>
-            </>
-          )}
-          {e.programmingLanguages?.length && (
-            <>
-              <dt>{ui(lang, 'technologies')}</dt>
-              <dd>{e.programmingLanguages.join(', ')}</dd>
-            </>
-          )}
-          {e.repositoryOwner && (
-            <>
-              <dt>{ui(lang, 'organization')}</dt>
-              <dd>{e.repositoryOwner}</dd>
-            </>
-          )}
-        </dl>
+        <ResourceMetadata entity={e} lang={lang} />
         {e.repositoryUrl && (
           <a
             class="sidebar-link"

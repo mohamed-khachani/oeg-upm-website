@@ -35,6 +35,13 @@
     }
   },
   {
+    "slug": "resources",
+    "title": {
+      "en": "Open Resources",
+      "es": "Recursos abiertos"
+    }
+  },
+  {
     "slug": "blog",
     "title": {
       "en": "News",

@@ -1,0 +1,59 @@
+---
+import SectionLayout from '../../layouts/SectionLayout.astro';
+import EntityList from '../EntityList.astro';
+import Filters from '../Filters.astro';
+import { data, href, type Lang } from '../../lib/content';
+import { ui } from '../../lib/i18n';
+import {
+  resourceCategories,
+  resourceCategoryLabels,
+  resourceCategoryDescriptions,
+  categoriesForResource,
+  type ResourceCategory,
+} from '../../lib/resources';
+const { lang, category } = Astro.props as {
+  lang: Lang;
+  category?: ResourceCategory;
+};
+const items = data.resources
+  .filter((e) => !category || categoriesForResource(e).includes(category))
+  .sort((a, b) => Number(b.featured) - Number(a.featured));
+---
+
+<SectionLayout
+  lang={lang}
+  section="resources"
+  title={category ? resourceCategoryLabels[category][lang] : undefined}
+  description={
+    category ? resourceCategoryDescriptions[category][lang] : undefined
+  }
+  breadcrumb={category ? resourceCategoryLabels[category][lang] : undefined}
+>
+  <nav class="resource-categories" aria-label={ui(lang, 'resource-categories')}>
+    {resourceCategories.map((key) => (
+      <a
+        href={href(lang, 'resources', key)}
+        aria-current={category === key ? 'page' : undefined}
+      >
+        <strong>{resourceCategoryLabels[key][lang]}</strong>
+        <span>{resourceCategoryDescriptions[key][lang]}</span>
+        <small>
+          {
+            data.resources.filter((e) => categoriesForResource(e).includes(key))
+              .length
+          }{' '}
+          {ui(lang, 'resources-available')}
+        </small>
+      </a>
+    ))}
+  </nav>
+  {category && (
+    <p class="resource-back">
+      <a class="text-link" href={href(lang, 'resources')}>
+        {ui(lang, 'all-open-resources')}
+      </a>
+    </p>
+  )}
+  <Filters items={items} lang={lang} group="resources" />
+  <EntityList items={items} lang={lang} group="resources" filter />
+</SectionLayout>

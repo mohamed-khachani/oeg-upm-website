@@ -1,4 +1,10 @@
 ---
+import { membershipLabels } from '../lib/people';
+import {
+  contentYear,
+  contributorNames,
+  categoriesForResource,
+} from '../lib/resources';
 import { ui } from '../lib/i18n';
 import { data, type Entity, type Group, type Lang } from '../lib/content';
 import {
@@ -16,6 +22,63 @@ const { items, group, lang } = Astro.props as {
 };
 const compact = ['people', 'blog'].includes(group);
 const advanced = group === 'publications';
+const years = [
+  ...new Set(items.map(contentYear).filter((year): year is number => !!year)),
+].sort((a, b) => b - a);
+const availableAreas = data.research.filter((area) =>
+  items.some((e) => e.researchAreaIds.includes(area.id)),
+);
+const resourceKinds = [
+  ...new Set(items.map((e) => e.type).filter(Boolean)),
+  ...(items.some((e) => categoriesForResource(e).includes('tools'))
+    ? ['tools']
+    : []),
+].filter((kind) => kind !== 'tool');
+const canFilterResourceType =
+  new Set(items.map((e) => e.type)).size > 1 ||
+  (items.some((e) => categoriesForResource(e).includes('tools')) &&
+    !items.every((e) => categoriesForResource(e).includes('tools')));
+const resourceKindLabels: Record<string, string> = {
+  software: 'Software',
+  dataset: ui(lang, 'datasets'),
+  ontology: ui(lang, 'ontologies'),
+  tools: ui(lang, 'tools'),
+  website: ui(lang, 'web-applications'),
+  api: 'API',
+};
+const memberships = [
+  ...new Set(items.map((e) => e.membershipStatus || 'current')),
+];
+const licenses = [
+  ...new Set(items.map((e) => e.license).filter((v): v is string => !!v)),
+].sort();
+const contributors = [...new Set(items.flatMap(contributorNames))].sort();
+const statuses = [
+  ...new Set(
+    items
+      .map((e) => e.status)
+      .filter((v): v is NonNullable<Entity['status']> => !!v),
+  ),
+];
+const publicationTypes = [
+  ...new Set(
+    items
+      .map((e) => e.type)
+      .filter((v): v is NonNullable<Entity['type']> => !!v),
+  ),
+];
+const typeLabels: Record<string, string> = {
+  article: ui(lang, 'journal-article'),
+  conference: ui(lang, 'conference'),
+  book: ui(lang, 'book'),
+  preprint: 'Preprint',
+  thesis: ui(lang, 'thesis'),
+};
+const statusLabels: Record<string, string> = {
+  active: ui(lang, 'ongoing'),
+  completed: ui(lang, 'completed'),
+  historical: ui(lang, 'historical'),
+};
 ---
 
 <div
@@ -108,6 +171,17 @@ const advanced = group === 'publications';
       )}
     </div>
     <div class="filter-fields primary-filter-fields" hidden={group === 'blog'}>
+      {group === 'people' && memberships.length > 1 && (
+        <label class="filter-field">
+          <span>{ui(lang, 'membership')}</span>
+          <select data-filter-membership>
+            <option value="">{ui(lang, 'all-members')}</option>
+            {memberships.map((status) => (
+              <option value={status}>{membershipLabels[status][lang]}</option>
+            ))}
+          </select>
+        </label>
+      )}
       {group === 'people' && (
         <label class="filter-field">
           <span>{ui(lang, 'academic-role')}</span>
@@ -123,12 +197,12 @@ const advanced = group === 'publications';
           </select>
         </label>
       )}
-      {!['research', 'blog'].includes(group) && (
+      {!['research', 'blog'].includes(group) && availableAreas.length > 0 && (
         <label class="filter-field">
           <span>{ui(lang, 'research-area')}</span>
           <select data-filter-area>
             <option value="">{ui(lang, 'all-areas')}</option>
-            {data.research.map((r) => (
+            {availableAreas.map((r) => (
               <option value={r.id}>{r.title[lang]}</option>
             ))}
           </select>
@@ -152,24 +226,65 @@ const advanced = group === 'publications';
             <span>{ui(lang, 'publication-type')}</span>
             <select data-filter-kind>
               <option value="">{ui(lang, 'all-types')}</option>
-              <option value="article">{ui(lang, 'journal-article')}</option>
-              <option value="conference">{ui(lang, 'conference')}</option>
-              <option value="book">{ui(lang, 'book')}</option>
-              <option value="preprint">Preprint</option>
+              {publicationTypes.map((kind) => (
+                <option value={kind}>{typeLabels[kind] || kind}</option>
+              ))}
             </select>
           </label>
         </>
       )}
-      {group === 'resources' && (
+      {group === 'resources' && canFilterResourceType && (
         <label class="filter-field">
           <span>{ui(lang, 'resource-type')}</span>
           <select data-filter-kind>
             <option value="">{ui(lang, 'all-types')}</option>
-            <option value="software">Software</option>
-            <option value="dataset">{ui(lang, 'datasets')}</option>
-            <option value="ontology">{ui(lang, 'ontologies')}</option>
-            <option value="website">{ui(lang, 'web-applications')}</option>
-            <option value="tool">{ui(lang, 'tools')}</option>
+            {resourceKinds.map((kind) => (
+              <option value={kind}>{resourceKindLabels[kind!] || kind}</option>
+            ))}
+          </select>
+        </label>
+      )}
+      {group === 'projects' && statuses.length > 1 && (
+        <label class="filter-field">
+          <span>{ui(lang, 'status')}</span>
+          <select data-filter-kind>
+            <option value="">{ui(lang, 'all-statuses')}</option>
+            {statuses.map((status) => (
+              <option value={status}>{statusLabels[status] || status}</option>
+            ))}
+          </select>
+        </label>
+      )}
+      {['resources', 'projects'].includes(group) && years.length > 0 && (
+        <label class="filter-field">
+          <span>{ui(lang, 'year')}</span>
+          <select data-filter-year>
+            <option value="">{ui(lang, 'any-year')}</option>
+            {years.map((year) => (
+              <option value={year}>{year}</option>
+            ))}
+          </select>
+        </label>
+      )}
+      {group === 'resources' && contributors.length > 0 && (
+        <label class="filter-field">
+          <span>{ui(lang, 'contributors')}</span>
+          <select data-filter-author>
+            <option value="">{ui(lang, 'all-contributors')}</option>
+            {contributors.map((name) => (
+              <option value={name}>{name}</option>
+            ))}
+          </select>
+        </label>
+      )}
+      {group === 'resources' && licenses.length > 1 && (
+        <label class="filter-field">
+          <span>{ui(lang, 'license')}</span>
+          <select data-filter-license>
+            <option value="">{ui(lang, 'all-licenses')}</option>
+            {licenses.map((license) => (
+              <option value={license}>{license}</option>
+            ))}
           </select>
         </label>
       )}

@@ -34,6 +34,13 @@ for (const { g, f, e } of records) {
         throw Error(`${f}: invalid ${field}: ${id}`);
     }
   }
+  for (const contributor of e.contributors || []) {
+    if (
+      contributor.personId &&
+      entities.get(contributor.personId)?.g !== 'people'
+    )
+      throw Error(`${f}: unknown contributor ${contributor.personId}`);
+  }
   for (const a of e.authors || []) {
     if (a.personId && entities.get(a.personId)?.g !== 'people')
       throw Error(`${f}: unknown author ${a.personId}`);

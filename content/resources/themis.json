@@ -46,5 +46,9 @@
   "repositoryStatus": null,
   "version": "v2.0",
   "documentationUrl": "https://github.com/oeg-upm/Themis/tree/master/README.md",
-  "downloadUrl": "https://github.com/oeg-upm/Themis/releases"
+  "downloadUrl": "https://github.com/oeg-upm/Themis/releases",
+  "categories": [
+    "software",
+    "tools"
+  ]
 }

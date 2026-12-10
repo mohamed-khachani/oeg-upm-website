@@ -46,5 +46,9 @@
   "repositoryUpdatedAt": "2026-11-09",
   "repositoryStatus": null,
   "documentationUrl": "https://github.com/oeg-upm/OOPS/tree/master/README.md",
-  "downloadUrl": "https://github.com/oeg-upm/OOPS/releases"
+  "downloadUrl": "https://github.com/oeg-upm/OOPS/releases",
+  "categories": [
+    "software",
+    "tools"
+  ]
 }

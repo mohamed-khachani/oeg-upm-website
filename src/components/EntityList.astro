@@ -1,4 +1,10 @@
 ---
+import {
+  categoriesForResource,
+  contributorNames,
+  contentYear,
+  resourceTypeLabel,
+} from '../lib/resources';
 import { articleDate } from '../lib/dates';
 import { ui } from '../lib/i18n';
 import {
@@ -47,13 +53,21 @@ const { items, group, lang, compact = false, filter = false } = Astro.props;
         class="entity"
         data-entry
         data-title={e.title[lang]}
-        data-filter={`${e.title[lang]} ${e.description[lang]} ${e.authors?.map((a) => a.name).join(' ') || ''} ${keywords(e, lang).join(' ')} ${(e.programmingLanguages || []).join(' ')}`}
+        data-filter={`${e.title[lang]} ${e.description[lang]} ${e.authors?.map((a) => a.name).join(' ') || ''} ${contributorNames(e).join(' ')} ${keywords(e, lang).join(' ')} ${(e.programmingLanguages || []).join(' ')}`}
         data-areas={e.researchAreaIds.join(',')}
         data-role={e.roles?.map((r) => r[lang]).join(',')}
-        data-authors={e.authors?.map((a) => a.name).join('|')}
+        data-authors={(group === 'resources'
+          ? contributorNames(e)
+          : e.authors?.map((a) => a.name) || []
+        ).join('|')}
         data-projects={e.projectIds.join(',')}
         data-access={String(e.openAccess)}
-        data-year={e.year}
+        data-year={contentYear(e)}
+        data-license={e.license}
+        data-categories={
+          group === 'resources' ? categoriesForResource(e).join(',') : undefined
+        }
+        data-membership={e.membershipStatus || 'current'}
         data-kind={e.type || e.status || e.category}
       >
         {group === 'people' && (
@@ -202,21 +216,23 @@ const { items, group, lang, compact = false, filter = false } = Astro.props;
               <span>{tags(e, lang).join(' / ')}</span>
             ) : (
               <span>
-                {group === 'projects'
-                  ? e.status === 'active'
-                    ? ui(lang, 'ongoing')
-                    : ui(lang, 'research-innovation')
-                  : group === 'blog'
-                    ? e.category === 'technical'
-                      ? ui(lang, 'ideas-methods')
-                      : ui(lang, 'group-news')
-                    : e.type === 'dataset'
-                      ? ui(lang, 'open-data')
-                      : e.type === 'ontology'
-                        ? ui(lang, 'ontology-label')
-                        : e.type === 'website'
-                          ? ui(lang, 'website-label')
-                          : ui(lang, 'research-software')}
+                {group === 'resources'
+                  ? resourceTypeLabel(e, lang)
+                  : group === 'projects'
+                    ? e.status === 'active'
+                      ? ui(lang, 'ongoing')
+                      : ui(lang, 'research-innovation')
+                    : group === 'blog'
+                      ? e.category === 'technical'
+                        ? ui(lang, 'ideas-methods')
+                        : ui(lang, 'group-news')
+                      : e.type === 'dataset'
+                        ? ui(lang, 'open-data')
+                        : e.type === 'ontology'
+                          ? ui(lang, 'ontology-label')
+                          : e.type === 'website'
+                            ? ui(lang, 'website-label')
+                            : ui(lang, 'research-software')}
               </span>
             )}
           </div>

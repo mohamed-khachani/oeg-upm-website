@@ -38,5 +38,9 @@
   "repositoryUpdatedAt": "2025-04-29",
   "repositoryStatus": null,
   "documentationUrl": "https://github.com/oeg-upm/helio/tree/master/README.md",
-  "downloadUrl": "https://github.com/oeg-upm/helio/releases"
+  "downloadUrl": "https://github.com/oeg-upm/helio/releases",
+  "categories": [
+    "software",
+    "tools"
+  ]
 }

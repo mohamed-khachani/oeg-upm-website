@@ -41,5 +41,9 @@
   "repositoryUpdatedAt": "2026-09-29",
   "repositoryStatus": null,
   "documentationUrl": "https://github.com/oeg-upm/astrea/tree/master/README.md",
-  "downloadUrl": "https://github.com/oeg-upm/astrea/releases"
+  "downloadUrl": "https://github.com/oeg-upm/astrea/releases",
+  "categories": [
+    "software",
+    "tools"
+  ]
 }

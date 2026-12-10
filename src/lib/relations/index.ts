@@ -13,6 +13,8 @@ export function related(entity: Entity, group: Group) {
       (entity.researchAreaIds.includes(e.id) ||
         e.researchAreaIds.includes(entity.id) ||
         entity.personIds.includes(e.id) ||
+        entity.contributors?.some((p) => p.personId === e.id) ||
+        entity.maintainerIds?.includes(e.id) ||
         e.personIds.includes(entity.id) ||
         entity.projectIds.includes(e.id) ||
         entity.resourceIds?.includes(e.id) ||

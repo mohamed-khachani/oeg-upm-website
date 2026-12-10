@@ -1,0 +1,129 @@
+---
+import {
+  href,
+  data,
+  keywords,
+  type Entity,
+  type Lang,
+} from '../../lib/content';
+import { resourceTypeLabel } from '../../lib/resources';
+import { ui } from '../../lib/i18n';
+const { entity: e, lang } = Astro.props as { entity: Entity; lang: Lang };
+const contributors = e.contributors || [];
+const release = e.releaseDate || e.publishedAt;
+const terms = keywords(e, lang);
+const website = e.officialWebsiteUrl || e.url;
+---
+
+<dl class="resource-facts">
+  <dt>{ui(lang, 'resource-type')}</dt>
+  <dd>{resourceTypeLabel(e, lang)}</dd>
+  {contributors.length > 0 && (
+    <>
+      <dt>{ui(lang, 'contributors')}</dt>
+      <dd>
+        {contributors.map((person, i) => (
+          <>
+            {i > 0 && ', '}
+            {person.personId &&
+            data.people.some((p) => p.id === person.personId) ? (
+              <a
+                href={href(
+                  lang,
+                  'people',
+                  data.people.find((p) => p.id === person.personId)!.slug,
+                )}
+              >
+                {person.name}
+              </a>
+            ) : person.url ? (
+              <a href={person.url} target="_blank" rel="noopener noreferrer">
+                {person.name}
+              </a>
+            ) : (
+              person.name
+            )}
+          </>
+        ))}
+      </dd>
+    </>
+  )}
+  {release && (
+    <>
+      <dt>{ui(lang, 'release-date')}</dt>
+      <dd>
+        <time datetime={release}>
+          {new Date(release + 'T12:00:00Z').toLocaleDateString(lang, {
+            dateStyle: 'long',
+          })}
+        </time>
+      </dd>
+    </>
+  )}
+  {!release && e.year && (
+    <>
+      <dt>{ui(lang, 'year')}</dt>
+      <dd>{e.year}</dd>
+    </>
+  )}
+  {e.license && (
+    <>
+      <dt>{ui(lang, 'license')}</dt>
+      <dd>{e.license}</dd>
+    </>
+  )}
+  {e.version && (
+    <>
+      <dt>{ui(lang, 'version')}</dt>
+      <dd>{e.version}</dd>
+    </>
+  )}
+  {e.programmingLanguages?.length && (
+    <>
+      <dt>{ui(lang, 'technologies')}</dt>
+      <dd>{e.programmingLanguages.join(', ')}</dd>
+    </>
+  )}
+  {e.repositoryOwner && (
+    <>
+      <dt>{ui(lang, 'organization')}</dt>
+      <dd>{e.repositoryOwner}</dd>
+    </>
+  )}
+  {terms.length > 0 && (
+    <>
+      <dt>{ui(lang, 'keywords')}</dt>
+      <dd>{terms.join(', ')}</dd>
+    </>
+  )}
+</dl>
+{e.zenodoUrl && (
+  <a
+    class="sidebar-link"
+    href={e.zenodoUrl}
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    Zenodo
+  </a>
+)}
+{website && (
+  <a
+    class="sidebar-link"
+    href={website}
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    {ui(lang, 'official-website')}
+  </a>
+)}
+{e.externalUrl && e.externalUrl !== website && (
+  <a
+    class="sidebar-link"
+    href={e.externalUrl}
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    {ui(lang, 'external-resource')}
+  </a>
+)}

@@ -21,5 +21,9 @@
   "featured": false,
   "type": "software",
   "url": "https://github.com/dgarijo/Widoco",
-  "photo": null
+  "photo": null,
+  "categories": [
+    "software",
+    "tools"
+  ]
 }
