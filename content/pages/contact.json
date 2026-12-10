@@ -1,11 +1,11 @@
 {
   "id": "contact",
   "title": {
-    "en": "Let’s connect.",
-    "es": "Conectemos."
+    "en": "Contact",
+    "es": "Contacto"
   },
   "description": {
-    "en": "Find us at the Montegancedo campus of Universidad Politécnica de Madrid.",
-    "es": "Encuéntranos en el campus de Montegancedo de la Universidad Politécnica de Madrid."
+    "en": "CESVIMA building · Laboratory L-7201 · Montegancedo campus.",
+    "es": "Edificio CESVIMA · Laboratorio L-7201 · Campus de Montegancedo."
   }
 }

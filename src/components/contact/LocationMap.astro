@@ -1,0 +1,36 @@
+---
+import { ui } from '../../lib/i18n';
+import { site, type Lang } from '../../lib/content';
+import {
+  location,
+  googleLocationUrl,
+  googleEmbedUrl,
+} from '../../lib/location';
+const { lang } = Astro.props as { lang: Lang };
+---
+
+<figure class="location-map">
+  <div class="location-map-heading">
+    <strong>{site.name}</strong>
+    <span>
+      {ui(lang, 'cesvima-building')} · {ui(lang, 'laboratory')}{' '}
+      {location.laboratory}
+    </span>
+  </div>
+  <iframe
+    src={`${googleEmbedUrl}&hl=${lang}`}
+    title={ui(lang, 'oeg-location-map')}
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+  ></iframe>
+  <figcaption>
+    <a href={googleLocationUrl} target="_blank" rel="noopener noreferrer">
+      {ui(lang, 'open-exact-location')}
+    </a>
+    <span>
+      <a href={googleLocationUrl} target="_blank" rel="noopener noreferrer">
+        Google Maps
+      </a>
+    </span>
+  </figcaption>
+</figure>

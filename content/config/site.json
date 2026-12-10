@@ -3,10 +3,19 @@
   "shortName": "OEG",
   "university": "Universidad Politécnica de Madrid",
   "url": "https://oeg.fi.upm.es",
-  "address": "ETSI Informáticos · Campus de Montegancedo",
-  "street": "Avda. de Montepríncipe, s/n · 28660 Boadilla del Monte, Madrid",
+  "address": "Edificio CESVIMA · Laboratorio L-7201",
+  "street": "Campus de Montegancedo, s/n · 28223 Pozuelo de Alarcón, Madrid",
   "github": "https://github.com/oeg-upm",
   "linkedin": "https://www.linkedin.com/company/ontologyengineeringgroup",
   "sourceDate": "2026-12-03",
-  "email": null
+  "email": null,
+  "location": {
+    "latitude": 40.404347,
+    "longitude": -3.834653,
+    "building": "CESVIMA",
+    "laboratory": "L-7201",
+    "coordinateSource": "https://www.cesvima.upm.es/about/contact",
+    "addressSource": "https://www.cesvima.upm.es/about/contact",
+    "roomSource": "OEG website maintainer confirmation, 2026-12-10"
+  }
 }

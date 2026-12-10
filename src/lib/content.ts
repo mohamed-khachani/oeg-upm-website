@@ -17,6 +17,15 @@ export const site = read<{
   github: string;
   linkedin: string;
   sourceDate: string;
+  location: {
+    latitude: number;
+    longitude: number;
+    building: string;
+    laboratory: string;
+    coordinateSource: string;
+    addressSource: string;
+    roomSource: string;
+  };
   email: string | null;
 }>('content/config/site.json');
 export const navigation = read<{ slug: string; title: Localized }[]>(
@@ -96,7 +105,7 @@ export const labels: Record<Group, Localized> = {
   people: { en: 'People', es: 'Equipo' },
   projects: { en: 'Projects', es: 'Proyectos' },
   publications: { en: 'Publications', es: 'Publicaciones' },
-  resources: { en: 'Resources', es: 'Recursos' },
+  resources: { en: 'Open Resources', es: 'Recursos abiertos' },
   blog: { en: 'News', es: 'Actualidad' },
   'join-us': { en: 'Opportunities', es: 'Oportunidades' },
 };

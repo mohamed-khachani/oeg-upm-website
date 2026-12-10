@@ -1,8 +1,10 @@
 ---
+import { location } from '../lib/location';
 import { ui } from '../lib/i18n';
 import '../styles/global.css';
 import '../styles/redesign.css';
 import '../styles/interactions.css';
+import '../styles/feedback.css';
 import { ClientRouter } from 'astro:transitions';
 import { site, navigation, href, type Lang } from '../lib/content';
 import {
@@ -88,16 +90,6 @@ const alt = localPath.replace(/^\/(en|es)/, es ? '/en' : '/es');
     <a class="skip-link" href="#main">
       {ui(lang, 'skip-to-content')}
     </a>
-    <div class="institution-bar">
-      <div class="container">
-        <a href="https://www.upm.es" target="_blank" rel="noopener noreferrer">
-          {site.university}
-        </a>
-        <span>
-          {ui(lang, 'escuela-t-cnica-superior-de-ingenieros-inform-ticos')}
-        </span>
-      </div>
-    </div>
     <header
       class="site-header"
       transition:name="oeg-header"
@@ -188,7 +180,8 @@ const alt = localPath.replace(/^\/(en|es)/, es ? '/en' : '/es');
             {site.university}
           </p>
           <a class="footer-address" href={href(lang, 'contact')}>
-            {site.address}
+            {ui(lang, 'cesvima-building')} · {ui(lang, 'laboratory')}{' '}
+            {location.laboratory}
             <br />
             {site.street}
           </a>
@@ -200,6 +193,7 @@ const alt = localPath.replace(/^\/(en|es)/, es ? '/en' : '/es');
             <a href={href(lang, 'people')}>{ui(lang, 'people')}</a>
             <a href={href(lang, 'publications')}>{ui(lang, 'publications')}</a>
             <a href={href(lang, 'projects')}>{ui(lang, 'projects')}</a>
+            <a href={href(lang, 'resources')}>{ui(lang, 'open-resources')}</a>
           </div>
           <div>
             <span>{ui(lang, 'connect')}</span>
