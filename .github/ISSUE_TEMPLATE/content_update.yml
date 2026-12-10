@@ -1,0 +1,21 @@
+name: Correct website information
+description: Report outdated, incorrect or missing content.
+labels: ["content"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page or URL
+      placeholder: Paste the page URL, if relevant
+  - type: textarea
+    id: details
+    attributes:
+      label: What information needs updating?
+      description: Give the corrected information and a verified source if available.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional information
+      description: You may add screenshots, browser/device details or links to sources.

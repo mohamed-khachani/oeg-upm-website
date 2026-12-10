@@ -1,0 +1,21 @@
+name: Share website feedback
+description: General feedback from OEG members and visitors.
+labels: ["feedback"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page or URL
+      placeholder: Paste the page URL, if relevant
+  - type: textarea
+    id: details
+    attributes:
+      label: Your feedback
+      description: Tell us what works well or what could be improved.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional information
+      description: You may add screenshots, browser/device details or links to sources.

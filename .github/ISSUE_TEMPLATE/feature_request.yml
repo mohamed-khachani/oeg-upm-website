@@ -1,0 +1,21 @@
+name: Suggest an improvement
+description: Request functionality or a design improvement.
+labels: ["enhancement"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page or URL
+      placeholder: Paste the page URL, if relevant
+  - type: textarea
+    id: details
+    attributes:
+      label: What would you like to improve?
+      description: Explain the need and who would benefit.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional information
+      description: You may add screenshots, browser/device details or links to sources.

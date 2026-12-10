@@ -1,0 +1,21 @@
+name: Report a problem
+description: Something on the website is not working.
+labels: ["bug"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page or URL
+      placeholder: Paste the page URL, if relevant
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened?
+      description: Describe what you expected and what actually happened.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional information
+      description: You may add screenshots, browser/device details or links to sources.
