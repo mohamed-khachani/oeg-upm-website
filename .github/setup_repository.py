@@ -2,9 +2,11 @@
 """Run after installing/authenticating gh to apply the requested repository setup.
 
 Usage: python3 .github/setup_repository.py
+Read-only status report: python3 .github/setup_repository.py --check [--json]
 This checks open AND closed issues before creating any issue with the same title.
 It does not close issues or push/merge code. Review completed work before closure.
 """
+import argparse
 import json
 from pathlib import Path
 import subprocess
@@ -33,7 +35,18 @@ def gh(*args, json_output=False, input_json=None):
 
 
 def main():
-    """Preserve existing labels/topics/issues, then create missing requested items."""
+    """Dispatch a read-only check, or apply the requested repository setup."""
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--check', action='store_true', help='Report tracked issue resolution without changing GitHub.')
+    parser.add_argument('--json', action='store_true', help='Output the --check report as JSON.')
+    args = parser.parse_args()
+    # Return before setup so checking cannot create issues or change repository settings.
+    if args.check:
+        from check_issues import main as check_issues
+        return check_issues(['--json'] if args.json else [])
+    if args.json:
+        parser.error('--json requires --check')
+
     gh('auth', 'status')
     gh('repo', 'view', REPO)
     labels = gh('label', 'list', '--repo', REPO, '--limit', '1000', '--json', 'name', json_output=True)
@@ -44,9 +57,10 @@ def main():
     # Inspect all states so a completed issue is not created again.
     existing = gh('issue', 'list', '--repo', REPO, '--state', 'all', '--limit', '10000', '--json', 'number,title,url,state', json_output=True)
     by_title = {item['title'].casefold(): item for item in existing}
+    by_number = {item['number']: item for item in existing}
     issue_urls = []
     for item in json.loads(Path(__file__).with_name('feedback-issues.json').read_text()):
-        old = by_title.get(item['title'].casefold())
+        old = by_number.get(item.get('number')) or by_title.get(item['title'].casefold())
         if old:
             issue_urls.append(old['url'])
             print('Existing:', old['url'], old['state'])
@@ -89,4 +103,4 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    raise SystemExit(main())

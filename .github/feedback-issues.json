@@ -5,7 +5,12 @@
       "design",
       "feedback"
     ],
-    "body": "## Requirement\n\nRemove the institutional top strip and align the existing header.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nDesktop, tablet and mobile navigation remain usable; language, theme and search controls work.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n"
+    "body": "## Requirement\n\nRemove the institutional top strip and align the existing header.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nDesktop, tablet and mobile navigation remain usable; language, theme and search controls work.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n",
+    "number": 1,
+    "local_review": {
+      "date": "2026-12-10",
+      "note": "Implementation recorded in 30373ac; review acceptance criteria and deployment before closure."
+    }
   },
   {
     "title": "Update the official OEG logo in the navigation header",
@@ -13,7 +18,12 @@
       "design",
       "content"
     ],
-    "body": "## Requirement\n\nUse a verified official OEG logo with original proportions.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nThe header uses an official asset in both themes.\n\n## Dependencies / approvals\n\nRequires access to official branding assets if none are available.\n"
+    "body": "## Requirement\n\nUse a verified official OEG logo with original proportions.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nThe header uses an official asset in both themes.\n\n## Dependencies / approvals\n\nRequires access to official branding assets if none are available.\n",
+    "number": 2,
+    "local_review": {
+      "date": "2026-12-10",
+      "note": "Awaiting verified official OEG logo assets and usage approval."
+    }
   },
   {
     "title": "Replace the incorrect footer logo",
@@ -21,7 +31,12 @@
       "design",
       "content"
     ],
-    "body": "## Requirement\n\nReplace the improvised footer wordmark with the official OEG logo.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nThe footer uses the official identity in both themes.\n\n## Dependencies / approvals\n\nRequires verified official logo assets.\n"
+    "body": "## Requirement\n\nReplace the improvised footer wordmark with the official OEG logo.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nThe footer uses the official identity in both themes.\n\n## Dependencies / approvals\n\nRequires verified official logo assets.\n",
+    "number": 3,
+    "local_review": {
+      "date": "2026-12-10",
+      "note": "Awaiting verified official OEG logo assets and usage approval."
+    }
   },
   {
     "title": "Obtain access to the official OEG branding assets",
@@ -29,7 +44,12 @@
       "content",
       "needs approval"
     ],
-    "body": "## Requirement\n\nRequest the official transparent SVG logo variants for light and dark backgrounds.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nThe group supplies approved SVG files and usage guidance.\n\n## Dependencies / approvals\n\nOEG must supply/approve the assets; do not generate or redesign them.\n"
+    "body": "## Requirement\n\nRequest the official transparent SVG logo variants for light and dark backgrounds.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nThe group supplies approved SVG files and usage guidance.\n\n## Dependencies / approvals\n\nOEG must supply/approve the assets; do not generate or redesign them.\n",
+    "number": 4,
+    "local_review": {
+      "date": "2026-12-10",
+      "note": "Awaiting verified official OEG logo assets and usage approval."
+    }
   },
   {
     "title": "Add Open Resources to the main navigation",
@@ -37,14 +57,24 @@
       "enhancement",
       "design"
     ],
-    "body": "## Requirement\n\nAdd bilingual Open Resources / Recursos abiertos navigation.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nThe link is reachable on desktop and mobile and points to the resource landing page.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n"
+    "body": "## Requirement\n\nAdd bilingual Open Resources / Recursos abiertos navigation.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nThe link is reachable on desktop and mobile and points to the resource landing page.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n",
+    "number": 5,
+    "local_review": {
+      "date": "2026-12-10",
+      "note": "Implementation recorded in ae4990d; review acceptance criteria and deployment before closure."
+    }
   },
   {
     "title": "Implement the Open Resources landing page",
     "labels": [
       "enhancement"
     ],
-    "body": "## Requirement\n\nPresent the existing scientific resources with category navigation and search.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nDatasets, Software, Tools and Ontologies lead to their own pages.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n"
+    "body": "## Requirement\n\nPresent the existing scientific resources with category navigation and search.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nDatasets, Software, Tools and Ontologies lead to their own pages.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n",
+    "number": 6,
+    "local_review": {
+      "date": "2026-12-10",
+      "note": "Implementation recorded in ae4990d; review acceptance criteria and deployment before closure."
+    }
   },
   {
     "title": "Implement the Datasets section",
@@ -52,7 +82,12 @@
       "enhancement",
       "content"
     ],
-    "body": "## Requirement\n\nPresent verified existing datasets using resource components.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nDataset cards and details are searchable and properly linked.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n"
+    "body": "## Requirement\n\nPresent verified existing datasets using resource components.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nDataset cards and details are searchable and properly linked.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n",
+    "number": 7,
+    "local_review": {
+      "date": "2026-12-10",
+      "note": "Implementation recorded in ae4990d; review acceptance criteria and deployment before closure."
+    }
   },
   {
     "title": "Implement the Software section",
@@ -60,7 +95,12 @@
       "enhancement",
       "content"
     ],
-    "body": "## Requirement\n\nPresent verified existing software with the existing catalogue architecture.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nSoftware cards and details remain accessible and searchable.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n"
+    "body": "## Requirement\n\nPresent verified existing software with the existing catalogue architecture.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nSoftware cards and details remain accessible and searchable.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n",
+    "number": 8,
+    "local_review": {
+      "date": "2026-12-10",
+      "note": "Implementation recorded in ae4990d; review acceptance criteria and deployment before closure."
+    }
   },
   {
     "title": "Implement the Tools section",
@@ -68,7 +108,12 @@
       "enhancement",
       "content"
     ],
-    "body": "## Requirement\n\nPresent verified tools, without inventing entries or replacing source metadata.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nTools are selected from existing verified content; other resources remain accessible.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n"
+    "body": "## Requirement\n\nPresent verified tools, without inventing entries or replacing source metadata.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nTools are selected from existing verified content; other resources remain accessible.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n",
+    "number": 9,
+    "local_review": {
+      "date": "2026-12-10",
+      "note": "Implementation recorded in ae4990d; review acceptance criteria and deployment before closure."
+    }
   },
   {
     "title": "Implement the Ontologies section",
@@ -76,7 +121,12 @@
       "enhancement",
       "content"
     ],
-    "body": "## Requirement\n\nPresent the existing ontology records as a resource category.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nOntology category pages work in English and Spanish.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n"
+    "body": "## Requirement\n\nPresent the existing ontology records as a resource category.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nOntology category pages work in English and Spanish.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n",
+    "number": 10,
+    "local_review": {
+      "date": "2026-12-10",
+      "note": "Implementation recorded in ae4990d; review acceptance criteria and deployment before closure."
+    }
   },
   {
     "title": "Implement structured metadata for scientific resources",
@@ -84,7 +134,12 @@
       "enhancement",
       "content"
     ],
-    "body": "## Requirement\n\nSupport contributors, dates, project/publication relations, licence, DOI, repository, Zenodo, website, version and keywords when known.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nOptional fields render only when present and schemas/types stay aligned.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n"
+    "body": "## Requirement\n\nSupport contributors, dates, project/publication relations, licence, DOI, repository, Zenodo, website, version and keywords when known.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nOptional fields render only when present and schemas/types stay aligned.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n",
+    "number": 11,
+    "local_review": {
+      "date": "2026-12-10",
+      "note": "Implementation recorded in ae4990d; review acceptance criteria and deployment before closure."
+    }
   },
   {
     "title": "Validate research areas with Óscar",
@@ -93,7 +148,12 @@
       "needs approval",
       "priority: high"
     ],
-    "body": "## Requirement\n\nAsk Óscar to confirm the definitive research-area names, scope and structure.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nÓscar explicitly approves the definitive list. Preserve current areas until approval.\n\n## Dependencies / approvals\n\nRequires Óscar’s approval; keep this issue open.\n"
+    "body": "## Requirement\n\nAsk Óscar to confirm the definitive research-area names, scope and structure.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nÓscar explicitly approves the definitive list. Preserve current areas until approval.\n\n## Dependencies / approvals\n\nRequires Óscar’s approval; keep this issue open.\n",
+    "number": 12,
+    "local_review": {
+      "date": "2026-12-10",
+      "note": "Awaiting Óscar’s approval of the definitive research areas."
+    }
   },
   {
     "title": "Review the structure of the People section",
@@ -101,7 +161,12 @@
       "design",
       "content"
     ],
-    "body": "## Requirement\n\nSupport current members, former members/alumni and collaborators without inventing membership classifications.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nOnly verified public records are shown; profiles retain available academic fields and photographs are untouched.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n"
+    "body": "## Requirement\n\nSupport current members, former members/alumni and collaborators without inventing membership classifications.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nOnly verified public records are shown; profiles retain available academic fields and photographs are untouched.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n",
+    "number": 13,
+    "local_review": {
+      "date": "2026-12-10",
+      "note": "Implementation recorded in 60cb91b; review acceptance criteria and deployment before closure."
+    }
   },
   {
     "title": "Obtain the definitive list of OEG members",
@@ -110,7 +175,12 @@
       "needs approval",
       "priority: high"
     ],
-    "body": "## Requirement\n\nObtain the current members, alumni and collaborators with verified positions and profile information.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nOEG supplies and validates the definitive roster and its public data.\n\n## Dependencies / approvals\n\nRequires input from OEG; keep open. Do not edit researcher photographs.\n"
+    "body": "## Requirement\n\nObtain the current members, alumni and collaborators with verified positions and profile information.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nOEG supplies and validates the definitive roster and its public data.\n\n## Dependencies / approvals\n\nRequires input from OEG; keep open. Do not edit researcher photographs.\n",
+    "number": 14,
+    "local_review": {
+      "date": "2026-12-10",
+      "note": "Awaiting the definitive, approved public OEG membership list."
+    }
   },
   {
     "title": "Fix the location map",
@@ -118,35 +188,60 @@
       "bug",
       "priority: high"
     ],
-    "body": "## Requirement\n\nEmbed an interactive map at the verified institutional location with an OEG marker and an exact Google Maps link.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nAddress, marker, zoom, attribution and responsive layout are correct; no key or paid service is required.\n\n## Dependencies / approvals\n\nCoordinates and address must be verified from institutional information.\n"
+    "body": "## Requirement\n\nEmbed an interactive map at the verified institutional location with an OEG marker and an exact Google Maps link.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nAddress, marker, zoom, attribution and responsive layout are correct; no key or paid service is required.\n\n## Dependencies / approvals\n\nCoordinates and address must be verified from institutional information.\n",
+    "number": 15,
+    "local_review": {
+      "date": "2026-12-10",
+      "note": "Implementation recorded in 30373ac; review acceptance criteria and deployment before closure."
+    }
   },
   {
     "title": "Extend search functionality to Open Resources",
     "labels": [
       "enhancement"
     ],
-    "body": "## Requirement\n\nRetain current search ranking and extend category labels and coverage to scientific resources.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nResources can be found with the existing search and category labels are bilingual.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n"
+    "body": "## Requirement\n\nRetain current search ranking and extend category labels and coverage to scientific resources.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nResources can be found with the existing search and category labels are bilingual.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n",
+    "number": 16,
+    "local_review": {
+      "date": "2026-12-10",
+      "note": "Implementation recorded in ae4990d; review acceptance criteria and deployment before closure."
+    }
   },
   {
     "title": "Improve publication filters",
     "labels": [
       "enhancement"
     ],
-    "body": "## Requirement\n\nReview year, publication type, author and research-area filtering.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nFilters are supported by actual metadata and work consistently.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n"
+    "body": "## Requirement\n\nReview year, publication type, author and research-area filtering.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nFilters are supported by actual metadata and work consistently.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n",
+    "number": 17,
+    "local_review": {
+      "date": "2026-12-10",
+      "note": "Implementation recorded in ae4990d; review acceptance criteria and deployment before closure."
+    }
   },
   {
     "title": "Improve project filters",
     "labels": [
       "enhancement"
     ],
-    "body": "## Requirement\n\nAdd status and research-area filtering, and year only when verified dates exist.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nUnsupported/empty filters are hidden and filter state works.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n"
+    "body": "## Requirement\n\nAdd status and research-area filtering, and year only when verified dates exist.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nUnsupported/empty filters are hidden and filter state works.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n",
+    "number": 18,
+    "local_review": {
+      "date": "2026-12-10",
+      "note": "Implementation recorded in ae4990d; review acceptance criteria and deployment before closure."
+    }
   },
   {
     "title": "Implement Open Resources filters",
     "labels": [
       "enhancement"
     ],
-    "body": "## Requirement\n\nSupport type, contributor, research area, licence and year only where records provide those fields.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nResource category pages and catalogue filters work together without placeholder controls.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n"
+    "body": "## Requirement\n\nSupport type, contributor, research area, licence and year only where records provide those fields.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nResource category pages and catalogue filters work together without placeholder controls.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n",
+    "number": 19,
+    "local_review": {
+      "date": "2026-12-10",
+      "note": "Implementation recorded in ae4990d; review acceptance criteria and deployment before closure."
+    }
   },
   {
     "title": "Improve responsive navigation and layout",
@@ -154,7 +249,12 @@
       "design",
       "accessibility"
     ],
-    "body": "## Requirement\n\nReview navigation, cards, profile pages, filters, map and search across desktop/tablet/mobile.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nNavigation and content fit the tested viewports without horizontal page overflow.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n"
+    "body": "## Requirement\n\nReview navigation, cards, profile pages, filters, map and search across desktop/tablet/mobile.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nNavigation and content fit the tested viewports without horizontal page overflow.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n",
+    "number": 20,
+    "local_review": {
+      "date": "2026-12-10",
+      "note": "Implementation recorded in 30373ac, ae4990d; review acceptance criteria and deployment before closure."
+    }
   },
   {
     "title": "Review light and dark mode consistency",
@@ -162,7 +262,12 @@
       "design",
       "accessibility"
     ],
-    "body": "## Requirement\n\nCheck logo visibility, navigation, resource metadata and map framing in both themes.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nBoth themes remain legible and theme switching works.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n"
+    "body": "## Requirement\n\nCheck logo visibility, navigation, resource metadata and map framing in both themes.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nBoth themes remain legible and theme switching works.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n",
+    "number": 21,
+    "local_review": {
+      "date": "2026-12-10",
+      "note": "Implementation recorded in 30373ac, ae4990d; review acceptance criteria and deployment before closure. Official logo visibility remains dependent on issues #2–4."
+    }
   },
   {
     "title": "Review Spanish and English interface translations",
@@ -170,14 +275,24 @@
       "translation",
       "content"
     ],
-    "body": "## Requirement\n\nProvide translations for all added navigation, metadata, filters and category labels.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nEnglish and Spanish routes expose equivalent functionality with no missing UI strings.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n"
+    "body": "## Requirement\n\nProvide translations for all added navigation, metadata, filters and category labels.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nEnglish and Spanish routes expose equivalent functionality with no missing UI strings.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n",
+    "number": 22,
+    "local_review": {
+      "date": "2026-12-10",
+      "note": "Implementation recorded in 30373ac, ae4990d; review acceptance criteria and deployment before closure."
+    }
   },
   {
     "title": "Configure the GitHub repository About section",
     "labels": [
       "enhancement"
     ],
-    "body": "## Requirement\n\nSet the requested institutional description, real preview URL and repository topics while preserving relevant existing topics.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nDescription, website and topic values match the approved request.\n\n## Dependencies / approvals\n\nRequires authenticated gh and repository administration permissions.\n"
+    "body": "## Requirement\n\nSet the requested institutional description, real preview URL and repository topics while preserving relevant existing topics.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nDescription, website and topic values match the approved request.\n\n## Dependencies / approvals\n\nRequires authenticated gh and repository administration permissions.\n",
+    "number": 23,
+    "local_review": {
+      "date": "2026-12-10",
+      "note": "Setup command supports this; verify the live repository About settings before closure."
+    }
   },
   {
     "title": "Create GitHub issue templates",
@@ -185,13 +300,23 @@
       "enhancement",
       "feedback"
     ],
-    "body": "## Requirement\n\nAdd simple bug report, feature request, content update and feedback issue forms.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nForms exist under .github/ISSUE_TEMPLATE and are understandable to nontechnical contributors.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n"
+    "body": "## Requirement\n\nAdd simple bug report, feature request, content update and feedback issue forms.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nForms exist under .github/ISSUE_TEMPLATE and are understandable to nontechnical contributors.\n\n## Dependencies / approvals\n\nNo external approval is required for implementation within this scope.\n",
+    "number": 24,
+    "local_review": {
+      "date": "2026-12-10",
+      "note": "Implementation recorded in 80e574b; review acceptance criteria and deployment before closure."
+    }
   },
   {
     "title": "Set up a GitHub Project for website development",
     "labels": [
       "enhancement"
     ],
-    "body": "## Requirement\n\nCreate OEG Website Development and add the tracked issues.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nProject has Backlog, To do, In progress, Review and Done statuses.\n\n## Dependencies / approvals\n\nRequires GitHub Projects permissions and project token scopes.\n"
+    "body": "## Requirement\n\nCreate OEG Website Development and add the tracked issues.\n\n## Implementation checklist\n\n- [ ] Implement the requirement while preserving the existing OEG design language.\n- [ ] Review bilingual content and relevant responsive states.\n- [ ] Verify the acceptance criteria.\n\n## Acceptance criteria\n\nProject has Backlog, To do, In progress, Review and Done statuses.\n\n## Dependencies / approvals\n\nRequires GitHub Projects permissions and project token scopes.\n",
+    "number": 25,
+    "local_review": {
+      "date": "2026-12-10",
+      "note": "Setup command supports this; verify the live Project, statuses and issue membership before closure."
+    }
   }
 ]
