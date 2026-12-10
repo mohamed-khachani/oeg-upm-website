@@ -1,7 +1,7 @@
 ---
 import { ui } from '../../lib/i18n';
 import { href, type Entity, type Lang } from '../../lib/content';
-import { site } from '../../lib/content';
+import { organizations } from '../../lib/people';
 import { academicLinks, academicLinkLabels } from '../../lib/academic-links';
 import {
   GraduationCap,
@@ -14,6 +14,9 @@ import {
   Plus,
 } from '@lucide/astro';
 const { entity: e, lang } = Astro.props as { entity: Entity; lang: Lang };
+const affiliation = organizations.find(
+  (organization) => organization.id === e.affiliationId,
+);
 const links = academicLinks(e);
 const linkLabels = academicLinkLabels(lang);
 ---
@@ -22,16 +25,18 @@ const linkLabels = academicLinkLabels(lang);
   <div class="sidebar-panel">
     <p class="eyebrow">{ui(lang, 'academic-information')}</p>
     <h2>Ontology Engineering Group</h2>
-    <p>
-      <GraduationCap size={17} />
-      {site.university}
-    </p>
-    <p>
-      <MapPin size={17} />
-      {e.office
-        ? `${ui(lang, 'office')} ${e.office}`
-        : 'Campus de Montegancedo, Madrid'}
-    </p>
+    {affiliation && (
+      <p>
+        <GraduationCap size={17} />
+        {affiliation.title[lang]}
+      </p>
+    )}
+    {e.office && (
+      <p>
+        <MapPin size={17} />
+        {ui(lang, 'office')} {e.office}
+      </p>
+    )}
     {e.email && (
       <a class="sidebar-link" href={'mailto:' + e.email}>
         <Mail size={17} />

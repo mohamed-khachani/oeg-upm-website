@@ -16,3 +16,14 @@ const { entity: e, lang } = Astro.props as { entity: Entity; lang: Lang };
     <p>{e.description[lang]}</p>
   )}
 </section>
+
+{e.researchInterests?.[lang]?.length && (
+  <section class="detail-section prose">
+    <h2>{ui(lang, 'research-interests')}</h2>
+    <ul>
+      {e.researchInterests[lang].map((interest) => (
+        <li>{interest}</li>
+      ))}
+    </ul>
+  </section>
+)}

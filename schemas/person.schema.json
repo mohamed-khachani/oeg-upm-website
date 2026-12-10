@@ -65,19 +65,13 @@
             "minLength": 1
           }
         },
-        "required": [
-          "en",
-          "es"
-        ],
+        "required": ["en", "es"],
         "additionalProperties": false
       },
       "minItems": 1
     },
     "photo": {
-      "type": [
-        "string",
-        "null"
-      ]
+      "type": ["string", "null"]
     },
     "affiliationId": {
       "type": "string",
@@ -87,10 +81,7 @@
       "type": "boolean"
     },
     "endDate": {
-      "type": [
-        "string",
-        "null"
-      ],
+      "type": ["string", "null"],
       "format": "date"
     },
     "firstName": {
@@ -100,23 +91,14 @@
       "type": "string"
     },
     "email": {
-      "type": [
-        "string",
-        "null"
-      ],
+      "type": ["string", "null"],
       "format": "email"
     },
     "office": {
-      "type": [
-        "string",
-        "null"
-      ]
+      "type": ["string", "null"]
     },
     "startDate": {
-      "type": [
-        "string",
-        "null"
-      ],
+      "type": ["string", "null"],
       "format": "date"
     },
     "researchInterests": {
@@ -135,19 +117,13 @@
           }
         }
       },
-      "required": [
-        "en",
-        "es"
-      ],
+      "required": ["en", "es"],
       "additionalProperties": false
     },
     "links": {
       "type": "object",
       "additionalProperties": {
-        "type": [
-          "string",
-          "null"
-        ],
+        "type": ["string", "null"],
         "format": "uri"
       }
     },
@@ -179,14 +155,14 @@
           }
         }
       },
-      "required": [
-        "en",
-        "es"
-      ],
+      "required": ["en", "es"],
       "additionalProperties": false
     },
     "photoPosition": {
       "type": "string"
+    },
+    "membershipStatus": {
+      "enum": ["current", "former", "collaborator"]
     }
   },
   "required": [

@@ -46,6 +46,7 @@ export interface Person {
     es: string[];
   };
   photoPosition?: string;
+  membershipStatus?: "current" | "former" | "collaborator";
 }
 export interface LocalizedText {
   en: string;

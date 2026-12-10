@@ -1,5 +1,6 @@
 ---
 import SectionLayout from '../../../layouts/SectionLayout.astro';
+import { ui } from '../../../lib/i18n';
 import Filters from '../../../components/Filters.astro';
 import PeopleDirectory from '../../../components/PeopleDirectory.astro';
 import { languagePaths } from '../../../lib/routes';
@@ -11,6 +12,9 @@ const items = data['people'];
 ---
 
 <SectionLayout lang={lang} section="people">
+  {items.every(
+    (e) => !e.membershipStatus || e.membershipStatus === 'current',
+  ) && <h2 class="membership-heading">{ui(lang, 'current-members')}</h2>}
   <Filters items={items} lang={lang} group="people" />
   <PeopleDirectory items={items} lang={lang} />
 </SectionLayout>
