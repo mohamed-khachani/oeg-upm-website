@@ -10,7 +10,4 @@ dist/
 __pycache__/
 *.pyc
 
-# Private editorial administration runtime
-.admin-venv/
-.admin-data/
-admin_portal/static/editor.bundle.js
+# The independent admin project and its private runtime live outside this repository.

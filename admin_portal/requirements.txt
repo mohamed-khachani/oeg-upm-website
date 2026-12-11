@@ -1,4 +1,0 @@
-Django>=5.2.8,<5.3
-Pillow>=11.3,<13
-jsonschema>=4.25,<5
-waitress>=3,<4

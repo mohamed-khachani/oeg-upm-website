@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Validate, build, commit and push saved dashboard drafts without a CI/CD pipeline.
 
-Usage: .admin-venv/bin/python scripts/admin/publish_content.py USERNAME
+Usage: ../admin_portal/.venv/bin/python scripts/admin/publish_content.py USERNAME
 Credentials come from the host's Git setup, never from browser requests.
 """
 
@@ -11,7 +11,7 @@ from pathlib import Path
 import sys
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT.parent))
 os.environ.setdefault("DJANGO_SETTINGS_MODULE", "admin_portal.settings")
 
 

@@ -72,6 +72,14 @@ export const directories: Record<Group, string> = {
   'join-us': 'content/opportunities/active',
 };
 export function isPublic(e: Entity, group: Group, now = new Date()) {
+  // Private local development shows editorial drafts without changing their real dates/status.
+  // Production builds always retain the normal publication rules.
+  if (
+    group === 'blog' &&
+    import.meta.env?.DEV &&
+    process.env.OEG_LOCAL_PREVIEW === '1'
+  )
+    return true;
   if (group === 'blog')
     return (
       e.status === 'published' &&

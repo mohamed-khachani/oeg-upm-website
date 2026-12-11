@@ -1,24 +1,6 @@
-/** Build the private editor locally; the dashboard needs no external CDN. */
-import { build, context } from 'esbuild';
-const options = {
-  entryPoints: ['admin_portal/editor.js'],
-  bundle: true,
-  minify: true,
-  format: 'iife',
-  target: 'es2022',
-  outfile: 'admin_portal/static/editor.bundle.js',
-};
-if (process.argv.includes('--watch')) {
-  const watcher = await context(options);
-  await watcher.watch();
-  console.log('OEG Studio: observando cambios en el editor.');
-  /** Release watcher resources when the shared launcher shuts down. */
-  const stop = async () => {
-    await watcher.dispose();
-    process.exit(0);
-  };
-  process.on('SIGINT', stop);
-  process.on('SIGTERM', stop);
-} else {
-  await build(options);
-}
+/** Compatibility entry point: React assets belong to the standalone admin project. */
+import {spawnSync} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
+const portal=fileURLToPath(new URL('../../../admin_portal/',import.meta.url));
+const result=spawnSync('npm',['run',process.argv.includes('--watch')?'dev':'build'],{cwd:portal,stdio:'inherit'});
+process.exit(result.status??1);

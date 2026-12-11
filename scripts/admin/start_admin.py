@@ -8,7 +8,7 @@ Use ./run.sh start or ./run.sh dev to run the public website as well.
 import argparse
 import os
 import subprocess
-from environment import ROOT, initialize_database, prepare_environment
+from environment import PORTAL, initialize_database, prepare_environment
 
 
 def main():
@@ -17,14 +17,14 @@ def main():
     parser.add_argument("--port", type=int, default=8001)
     args = parser.parse_args()
     python = prepare_environment()
-    subprocess.run(["npm", "run", "admin:assets"], cwd=ROOT, check=True)
+    subprocess.run(["npm", "run", "build"], cwd=PORTAL, check=True)
     initialize_database(python)
     print(f"OEG Studio: http://127.0.0.1:{args.port}", flush=True)
     os.execv(
         str(python),
         [
             str(python),
-            str(ROOT / "admin_portal/manage.py"),
+            str(PORTAL / "manage.py"),
             "serve_admin",
             "--port",
             str(args.port),

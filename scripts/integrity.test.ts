@@ -342,3 +342,24 @@ test('multimedia notebook renders accessible diagrams, a pinned GitHub source an
     assert.equal($('.related-resources a[href$="/morph-kgc/"]').length, 1);
   }
 });
+
+test('portal-selected blog covers override the previous cover while unchanged assets keep their credits', async () => {
+  const { blogImage } = await import('../src/lib/editorial');
+  const configured = JSON.parse(
+    readFileSync('content/config/media.json', 'utf8'),
+  ).blog['ontology-quality-by-design'];
+  assert.equal(
+    blogImage('ontology-quality-by-design', configured.src)?.credit,
+    configured.credit,
+  );
+  assert.equal(
+    blogImage('ontology-quality-by-design', '/uploads/editorial/new-cover.webp')
+      ?.src,
+    '/uploads/editorial/new-cover.webp',
+  );
+  assert.equal(
+    blogImage('ontology-quality-by-design', '/uploads/editorial/new-cover.webp')
+      ?.credit,
+    '',
+  );
+});

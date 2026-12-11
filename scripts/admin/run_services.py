@@ -7,7 +7,8 @@ import signal
 import socket
 import subprocess
 import time
-from environment import ROOT, initialize_database, prepare_environment
+from pathlib import Path
+from environment import PORTAL, ROOT, initialize_database, prepare_environment
 
 
 def signal_group(process, number):
@@ -41,72 +42,106 @@ def stop_processes(processes):
 
 
 def main():
-    """Run compiled services or all three development watchers until stopped."""
+    """Supervise independent React/Django and Astro projects, with a safe live dev mirror."""
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=["start", "dev"])
     args = parser.parse_args()
     python = prepare_environment()
-    # Start builds only when an artifact is missing; explicit rebuilds use ./run.sh build.
     if args.mode == "start" and (
         not (ROOT / "dist/index.html").is_file()
-        or not (ROOT / "admin_portal/static/editor.bundle.js").is_file()
+        or not (PORTAL / "dist/.vite/manifest.json").is_file()
     ):
         subprocess.run([str(ROOT / "run.sh"), "build"], cwd=ROOT, check=True)
-    elif args.mode == "dev":
-        subprocess.run(["npm", "run", "admin:assets"], cwd=ROOT, check=True)
     initialize_database(python)
     site_port = int(os.environ.get("OEG_WEB_PORT", "4321"))
     admin_port = int(os.environ.get("OEG_ADMIN_PORT", "8001"))
-    if (
-        not (0 < site_port < 65536 and 0 < admin_port < 65536)
-        or site_port == admin_port
-    ):
-        raise SystemExit(
-            "Usa puertos distintos entre 1 y 65535 para la web y el panel."
-        )
-    # Fail explicitly instead of letting Astro silently choose a different port.
-    for port in (site_port, admin_port):
+    react_port = int(os.environ.get("OEG_REACT_PORT", "5173"))
+    ports = [site_port, admin_port] + ([react_port] if args.mode == "dev" else [])
+    if len(set(ports)) != len(ports) or any(not 0 < port < 65536 for port in ports):
+        raise SystemExit("Configura puertos diferentes entre 1 y 65535.")
+    for port in ports:
         with socket.socket() as check:
             check.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
             try:
                 check.bind(("127.0.0.1", port))
             except OSError as error:
                 raise SystemExit(f"El puerto {port} ya está ocupado.") from error
+    environment = os.environ.copy()
     commands = []
     if args.mode == "dev":
-        commands.append(["node", "scripts/admin/build_assets.mjs", "--watch"])
-        commands.append(
-            ["npm", "run", "dev", "--", "--ignore-lock", "--port", str(site_port)]
+        environment.update(
+            OEG_ADMIN_DEBUG="1",
+            OEG_LOCAL_PREVIEW="1",
+            OEG_LOCAL_PREVIEW_URL=f"http://127.0.0.1:{site_port}",
+            OEG_FRONTEND_DEV_URL=f"http://127.0.0.1:{react_port}/studio",
+            OEG_REACT_PORT=str(react_port),
         )
-        commands.append(
-            [
-                str(python),
-                "admin_portal/manage.py",
-                "runserver",
-                f"127.0.0.1:{admin_port}",
-            ]
+        subprocess.run(
+            [python, PORTAL / "manage.py", "live_site", "--once"],
+            cwd=ROOT,
+            env=environment,
+            check=True,
         )
+        state = Path(os.environ.get("OEG_ADMIN_STATE", PORTAL / ".data")).resolve()
+        live = state / "live/site"
+        commands = [
+            ([str(python), str(PORTAL / "manage.py"), "live_site"], ROOT),
+            (["npm", "run", "dev", "--", "--port", str(react_port)], PORTAL),
+            (
+                [
+                    "node",
+                    str(live / "node_modules/astro/bin/astro.mjs"),
+                    "dev",
+                    "--host",
+                    "127.0.0.1",
+                    "--ignore-lock",
+                    "--port",
+                    str(site_port),
+                ],
+                live,
+            ),
+            (
+                [
+                    str(python),
+                    str(PORTAL / "manage.py"),
+                    "runserver",
+                    f"127.0.0.1:{admin_port}",
+                ],
+                ROOT,
+            ),
+        ]
     else:
-        commands.append(
-            ["npm", "run", "preview", "--", "--ignore-lock", "--port", str(site_port)]
-        )
-        commands.append(
-            [
-                str(python),
-                "admin_portal/manage.py",
-                "serve_admin",
-                "--port",
-                str(admin_port),
-            ]
-        )
-    environment = os.environ.copy()
-    if args.mode == "dev":
-        environment["OEG_ADMIN_DEBUG"] = "1"
+        environment["OEG_LOCAL_PREVIEW"] = "0"
+        environment.pop("OEG_FRONTEND_DEV_URL", None)
+        commands = [
+            (
+                [
+                    "npm",
+                    "run",
+                    "preview",
+                    "--",
+                    "--ignore-lock",
+                    "--port",
+                    str(site_port),
+                ],
+                ROOT,
+            ),
+            (
+                [
+                    str(python),
+                    str(PORTAL / "manage.py"),
+                    "serve_admin",
+                    "--port",
+                    str(admin_port),
+                ],
+                ROOT,
+            ),
+        ]
     processes = []
     stopping = None
 
     def request_stop(number, frame):
-        """Let the main loop clean up children on Ctrl+C or supervisor shutdown."""
+        """Ask the supervisor to stop all owned process groups without leaving watchers."""
         nonlocal stopping
         stopping = number
 
@@ -114,14 +149,14 @@ def main():
         sig: signal.signal(sig, request_stop) for sig in (signal.SIGINT, signal.SIGTERM)
     }
     print(
-        f"Web OEG: http://127.0.0.1:{site_port}\nOEG Studio: http://127.0.0.1:{admin_port}\nCtrl+C detiene ambos servicios.",
+        f"Web OEG: http://127.0.0.1:{site_port}\nPortal React: http://127.0.0.1:{admin_port}\nCtrl+C detiene ambos proyectos.",
         flush=True,
     )
     try:
-        for command in commands:
+        for command, cwd in commands:
             processes.append(
                 subprocess.Popen(
-                    command, cwd=ROOT, env=environment, start_new_session=True
+                    command, cwd=cwd, env=environment, start_new_session=True
                 )
             )
         while not stopping:

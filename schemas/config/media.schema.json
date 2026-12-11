@@ -48,7 +48,7 @@
       "properties": {
         "src": {
           "type": "string",
-          "pattern": "^/editorial/[^/]+\\.webp$"
+          "pattern": "^/(?!.*\\.\\./)[^\\s]+\\.(?:webp|png|jpe?g|gif|avif|svg)$"
         },
         "alt": {
           "type": "object",

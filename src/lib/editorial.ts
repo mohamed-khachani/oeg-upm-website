@@ -19,16 +19,22 @@ export const media = existsSync('content/config/media.json')
     }>('content/config/media.json')
   : {};
 export const researchImage = (id: string) => media.research?.[id];
-export const blogImage = (slug: string, photo?: string | null) =>
-  media.blog?.[slug] ||
-  (photo
+/** Honor a cover selected in the portal while retaining credits for unchanged configured images. */
+export const blogImage = (
+  slug: string,
+  photo?: string | null,
+): EditorialImage | undefined => {
+  const configured = media.blog?.[slug];
+  if (configured && (!photo || configured.src === photo)) return configured;
+  return photo
     ? {
         src: photo,
         alt: { en: '', es: '' },
-        credit: 'OEG · UPM',
+        credit: '',
         source: '',
         license: '',
       }
-    : undefined);
+    : undefined;
+};
 export const imageAlt = (image: EditorialImage | undefined, lang: Lang) =>
   image?.alt[lang] || '';

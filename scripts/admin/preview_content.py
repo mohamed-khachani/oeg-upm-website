@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Compile a private, exact Astro preview from saved dashboard drafts.
 
-Usage: .admin-venv/bin/python scripts/admin/preview_content.py USERNAME
+Usage: ../admin_portal/.venv/bin/python scripts/admin/preview_content.py USERNAME
 The generated pages are accessible only through an authenticated dashboard session.
 """
 
@@ -11,7 +11,7 @@ from pathlib import Path
 import sys
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT.parent))
 os.environ.setdefault("DJANGO_SETTINGS_MODULE", "admin_portal.settings")
 
 

@@ -1,5 +1,10 @@
 # Ontology Engineering Group · UPM
 
+> Este directorio es ahora el proyecto y repositorio de la web pública. El portal React está en `../admin_portal`, con su propio `package.json`, configuración y Git. Los scripts de contenido y los lanzadores se mantienen en `scripts/` dentro de este repositorio.
+>
+> Desde el workspace, `./run.sh build` construye ambos proyectos, `./dev.sh` activa edición local automática sin push y `./start.sh` sirve los builds. También puedes usar estos tres scripts desde este directorio. La web utiliza el puerto 4321 y el portal el 8001 por defecto. Los cambios válidos del portal aparecen en la web al usar `dev`; `start` mantiene el build estático.
+
+
 Web académica estática construida con Astro, TypeScript estricto, Tailwind CSS y SVG. Identidad basada en los azules de la web oficial (`#2F466A`, `#36517C`) y el acento rojo de su cabecera. Los logos y las fotografías proceden de la copia oficial facilitada por el propietario del proyecto.
 
 ## Desarrollo

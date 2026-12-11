@@ -14,7 +14,7 @@ case "${1:-build}" in
     exec python3 scripts/admin/run_services.py "$1"
     ;;
   help|-h|--help)
-    printf '%s\n' './run.sh build  Compila la web y el panel.' './run.sh start  Sirve ambos builds; compila primero si faltan.' './run.sh dev    Desarrollo de Astro, Django y el editor con recarga.' 'Puertos opcionales: OEG_WEB_PORT=4321 OEG_ADMIN_PORT=8001'
+    printf '%s\n' './run.sh build  Compila la web y el panel.' './run.sh start  Sirve ambos builds; compila primero si faltan.' './run.sh dev    Desarrollo de Astro + React/Django con guardado local automático.' 'Puertos opcionales: OEG_WEB_PORT=4321 OEG_ADMIN_PORT=8001'
     ;;
   *)
     printf 'Comando desconocido: %s. Usa build, start o dev.\n' "$1" >&2
