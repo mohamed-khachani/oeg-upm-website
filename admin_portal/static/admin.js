@@ -848,6 +848,18 @@ function renderEditorFields() {
     renderEditor();
   };
 }
+/** Return today's calendar date in the same time zone used by the dashboard server. */
+function todayMadrid() {
+  const parts = new Intl.DateTimeFormat('en', {
+    timeZone: 'Europe/Madrid',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).formatToParts(new Date());
+  return ['year', 'month', 'day']
+    .map((key) => parts.find((part) => part.type === key).value)
+    .join('-');
+}
 /** Archive or restore a record as a reviewed pair of content changes. */
 function moveDialog() {
   const r = state.record,
@@ -855,7 +867,7 @@ function moveDialog() {
     person = r.path.includes('/people/');
   modal(
     archived ? 'Restaurar registro' : 'Archivar registro',
-    `<p>Se guardará un cambio de ubicación del registro. El resultado se enviará a GitHub al publicar.</p>${!archived && person ? '<label class="field">Fecha de salida<input type="date" id="archive-date" required></label>' : ''}<div class="modal-actions"><button class="button primary" id="confirm-move">${archived ? 'Restaurar' : 'Archivar'}</button></div>`,
+    `<p>Se guardará un cambio de ubicación del registro. El resultado se enviará a GitHub al publicar.</p>${!archived && person ? `<label class="field">Fecha de salida<input type="date" id="archive-date" value="${todayMadrid()}" required></label>` : ''}<div class="modal-actions"><button class="button primary" id="confirm-move">${archived ? 'Restaurar' : 'Archivar'}</button></div>`,
   );
   $('#confirm-move').onclick = async () => {
     try {

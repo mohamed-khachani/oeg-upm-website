@@ -12,6 +12,22 @@ python3 scripts/admin/start_admin.py
 
 La primera ejecución instala las dependencias de Python en `.admin-venv`, prepara la base de datos y pide crear el administrador inicial. No hay contraseñas predeterminadas. Abre `http://127.0.0.1:8001`. Para otra máquina, usa un entorno de Python 3.10+ compatible con Pillow; Node debe cumplir la versión requerida por este proyecto Astro.
 
+## Web y panel juntos
+
+Desde cualquier directorio puedes invocar los scripts de la raíz del proyecto:
+
+```sh
+./run.sh build  # Compila Astro y el editor del panel; comprueba Django.
+./start.sh      # Sirve ambos builds. Si faltan, los compila primero.
+./dev.sh        # Astro dev + Django con recarga + watcher del editor.
+```
+
+También puedes usar `./run.sh start` y `./run.sh dev`. Ejecutar `./run.sh` sin argumentos equivale a `build`. El build no pide cuentas ni arranca servidores. El arranque aplica migraciones y solicita el administrador inicial solo si aún no hay usuarios.
+
+Web: `http://127.0.0.1:4321`. Panel: `http://127.0.0.1:8001`. Se pueden cambiar con `OEG_WEB_PORT` y `OEG_ADMIN_PORT`, por ejemplo `OEG_WEB_PORT=4325 OEG_ADMIN_PORT=8002 ./dev.sh`. Ctrl+C detiene ambos servicios y sus procesos de recarga. Si un servicio falla, el lanzador también cierra los demás. `start` reutiliza el build existente; después de cambiar código utiliza `build` o trabaja con `dev`.
+
+Al archivar una persona, la fecha de salida se rellena con el día actual de Europe/Madrid y se puede modificar antes de confirmar.
+
 ## Flujo de trabajo
 
 1. Edita cualquier colección, incluidos registros importados, páginas, configuración y traducciones. Los artículos pueden importarse desde `.md` / `.mdx`. Las personas y convocatorias se pueden archivar y restaurar.

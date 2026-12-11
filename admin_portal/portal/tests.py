@@ -239,6 +239,21 @@ class EditorialTests(TestCase):
         )
         self.assertTrue(Path(self.path).is_file())
 
+    def test_departure_date_defaults_to_today(self):
+        """Use the Madrid calendar date when an archive request omits its date."""
+        from datetime import date
+
+        with patch(
+            "admin_portal.portal.views.timezone.localdate",
+            return_value=date(2026, 12, 11),
+        ):
+            response = self.post("/api/move", {"path": self.path, "version": 0})
+        self.assertEqual(response.status_code, 200, response.content)
+        self.assertEqual(
+            Draft.objects.get(path=response.json()["path"]).document["endDate"],
+            "2026-12-11",
+        )
+
     def test_failed_build_restores_only_touched_content(self):
         """Roll back a failed overlay while preserving unrelated generated content."""
         import subprocess

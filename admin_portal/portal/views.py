@@ -572,7 +572,9 @@ def move_record(request):
             document["endDate"] = (
                 None
                 if archived
-                else date.fromisoformat(data.get("date", "")).isoformat()
+                else date.fromisoformat(
+                    data.get("date") or timezone.localdate().isoformat()
+                ).isoformat()
             )
             document["membershipStatus"] = "current" if archived else "former"
         else:
