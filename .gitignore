@@ -1,0 +1,9 @@
+.venv/
+.data/
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+static/editor.bundle.js

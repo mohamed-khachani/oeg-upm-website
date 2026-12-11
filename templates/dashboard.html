@@ -1,0 +1,102 @@
+{% load static %} <!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="csrf-token" content="{{ csrf_token }}" />
+    <title>OEG Studio · Contenidos</title>
+    <link rel="stylesheet" href="{% static 'admin.css' %}" />
+    <script src="{% static 'editor.bundle.js' %}" defer></script>
+    <script src="{% static 'admin.js' %}" defer></script>
+  </head>
+  <body>
+    <aside class="sidebar" id="sidebar">
+      <a href="#home" class="brand"
+        ><span class="brand-mark">O</span
+        ><span>OEG <b>Studio</b><small>ESPACIO EDITORIAL</small></span></a
+      >
+      <nav aria-label="Administración">
+        <div class="nav-label">ESPACIO DE TRABAJO</div>
+        <button class="nav-item active" data-view="home" data-icon="layout">
+          Resumen</button
+        ><button class="nav-item" data-view="changes" data-icon="layers">
+          Cambios pendientes<span id="changes-count" class="count"
+            >0</span
+          ></button
+        ><button class="nav-item" data-view="media" data-icon="image">
+          Biblioteca multimedia
+        </button>
+        <div class="nav-label">CONTENIDO DE LA WEB</div>
+        <div id="collection-nav"></div>
+        <div class="nav-label">ADMINISTRACIÓN</div>
+        <button class="nav-item" data-view="activity" data-icon="clock">
+          Actividad y publicaciones</button
+        ><button
+          class="nav-item admin-only"
+          data-view="users"
+          data-icon="users"
+          hidden
+        >
+          Equipo y roles
+        </button>
+      </nav>
+      <div class="sidebar-bottom">
+        <a
+          href="https://oeg.webs.mohamedkhachani.com"
+          target="_blank"
+          rel="noopener"
+          class="site-link"
+          >Ver sitio web <span data-icon="external"></span
+        ></a>
+        <div class="account">
+          <span class="avatar">{{ username|first|upper }}</span>
+          <div>
+            <strong>{{ username }}</strong><small>Espacio de OEG</small>
+          </div>
+          <form action="/logout/" method="post">
+            {% csrf_token %}<button
+              class="icon-button"
+              title="Cerrar sesión"
+              aria-label="Cerrar sesión"
+            >
+              <span data-icon="logout"></span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <button
+          class="icon-button mobile-menu"
+          id="mobile-menu"
+          aria-label="Abrir navegación"
+        >
+          <span data-icon="menu"></span>
+        </button>
+        <div class="breadcrumbs">
+          Espacio de trabajo <span>/</span>
+          <strong id="breadcrumb">Resumen</strong>
+        </div>
+        <span class="topbar-note">Edición colaborativa · OEG</span
+        ><button class="button primary" id="global-new">
+          <span data-icon="plus"></span> Crear contenido
+        </button>
+      </header>
+      <main id="main" tabindex="-1">
+        <div class="loading">Cargando el espacio editorial…</div>
+      </main>
+    </div>
+    <div class="toast" id="toast" role="status" hidden></div>
+    <dialog id="modal">
+      <div class="modal-head">
+        <h2 id="modal-title"></h2>
+        <button class="icon-button" id="modal-close" aria-label="Cerrar">
+          <span data-icon="close"></span>
+        </button>
+      </div>
+      <div id="modal-body"></div>
+    </dialog>
+    <div class="mobile-shade" id="mobile-shade" hidden></div>
+  </body>
+</html>
