@@ -9,3 +9,8 @@ dist/
 .content-tools.lock
 __pycache__/
 *.pyc
+
+# Private editorial administration runtime
+.admin-venv/
+.admin-data/
+admin_portal/static/editor.bundle.js

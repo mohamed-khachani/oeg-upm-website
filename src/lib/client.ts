@@ -4,6 +4,8 @@ import { ui } from './i18n';
 import { setupFilters } from './filters';
 import { rank, type SearchRecord } from './search-client';
 
+// Keep interactive search within the current Astro mount, including private previews.
+const siteBase = import.meta.env.BASE_URL.replace(/\/$/, '');
 let pageController: AbortController | undefined;
 function initPage() {
   pageController?.abort();
@@ -133,7 +135,7 @@ function initPage() {
   let index: SearchRecord[] | null = null;
   async function searchIndex() {
     if (!index) {
-      const response = await fetch(`/${lang}/search-index.json`);
+      const response = await fetch(`${siteBase}/${lang}/search-index.json`);
       if (!response.ok) throw Error('Search index unavailable');
       index = (await response.json()) as SearchRecord[];
     }
@@ -160,7 +162,7 @@ function initPage() {
     results.forEach((r) => {
       const a = document.createElement('a');
       a.className = 'search-result';
-      a.href = r.url;
+      a.href = siteBase + r.url;
       const label = document.createElement('span');
       label.textContent = r.label;
       const heading = document.createElement('h3');

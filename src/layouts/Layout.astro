@@ -28,8 +28,11 @@ const {
   section?: string;
 };
 const es = lang === 'es';
-const localPath = /^\/(en|es)\//.test(Astro.url.pathname)
-  ? Astro.url.pathname
+// Private editorial previews can mount the same site under an Astro base path.
+const basePath = import.meta.env.BASE_URL.replace(/\/$/, '');
+const requestPath = Astro.url.pathname.slice(basePath.length);
+const localPath = /^\/(en|es)\//.test(requestPath)
+  ? requestPath
   : `/${lang}/404/`;
 const alt = localPath.replace(/^\/(en|es)/, es ? '/en' : '/es');
 ---
