@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.astro/
+.env
+.DS_Store
+
+# Recoverable local data operations
+.content-backups/
+.content-tools.lock
+__pycache__/
+*.pyc
+
+# The independent admin project and its private runtime live outside this repository.

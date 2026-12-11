@@ -1,13 +1,14 @@
-node_modules/
-dist/
-.astro/
-.env
 .DS_Store
-
-# Recoverable local data operations
-.content-backups/
-.content-tools.lock
+.astro/
+.ruff_cache/
+node_modules/
 __pycache__/
-*.pyc
-
-# The independent admin project and its private runtime live outside this repository.
+*.py[cod]
+.oeg-admin-working/
+main_website/.astro/
+main_website/dist/
+main_website/node_modules/
+admin_portal/.venv/
+admin_portal/.data/
+admin_portal/node_modules/
+admin_portal/dist/
