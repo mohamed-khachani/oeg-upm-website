@@ -6,6 +6,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 from django.contrib.auth import get_user_model
+from django.conf import settings
 from django.test import Client, TestCase, override_settings
 from PIL import Image
 from .content import (
@@ -54,14 +55,14 @@ class EditorialTests(TestCase):
 
     def test_draft_does_not_change_source_and_detects_conflicts(self):
         """Save staged edits separately and reject stale edits from another editor."""
-        before = Path(self.path).read_bytes()
+        before = (settings.ROOT / self.path).read_bytes()
         record = read_record(self.path)
         record["document"]["description"]["es"] = (
             "Descripción revisada en el panel editorial."
         )
         response = self.post("/api/record", record)
         self.assertEqual(response.status_code, 200, response.content)
-        self.assertEqual(Path(self.path).read_bytes(), before)
+        self.assertEqual((settings.ROOT / self.path).read_bytes(), before)
         self.assertEqual(Draft.objects.get(path=self.path).version, 1)
         self.assertEqual(self.post("/api/record", record).status_code, 409)
 
@@ -237,7 +238,7 @@ class EditorialTests(TestCase):
         self.assertEqual(
             Draft.objects.get(path=destination).document["endDate"], "2026-12-10"
         )
-        self.assertTrue(Path(self.path).is_file())
+        self.assertTrue((settings.ROOT / self.path).is_file())
 
     def test_departure_date_defaults_to_today(self):
         """Use the Madrid calendar date when an archive request omits its date."""
@@ -292,3 +293,102 @@ class EditorialTests(TestCase):
                     raise ValueError("Build failed")
             self.assertEqual(record.read_text(), "external import")
             self.assertEqual(other.read_text(), "keep this generated record")
+
+    def test_local_overlay_changes_and_discard_without_git_writes(self):
+        """Saved drafts affect only the local mirror; discarding restores the source version."""
+        from .live import sync_local
+
+        original = (settings.ROOT / self.path).read_bytes()
+        record = read_record(self.path)
+        record["document"]["description"]["es"] = (
+            "Descripción para la vista local de prueba."
+        )
+        self.assertEqual(self.post("/api/record", record).status_code, 200)
+        with (
+            TemporaryDirectory() as name,
+            override_settings(STATE=Path(name)),
+            patch("admin_portal.portal.live.copy_modules"),
+        ):
+            live = sync_local()
+            self.assertEqual(
+                json.loads((live / self.path).read_text())["description"]["es"],
+                "Descripción para la vista local de prueba.",
+            )
+            self.assertEqual((settings.ROOT / self.path).read_bytes(), original)
+            Draft.objects.all().delete()
+            sync_local()
+            self.assertEqual((live / self.path).read_bytes(), original)
+
+    def test_local_drafts_preserve_real_publication_dates(self):
+        """The preview visibility flag must not invent or alter publication metadata."""
+        from .live import sync_local
+
+        item = read_record(
+            next(row["path"] for row in catalog() if row["collection"] == "blog")
+        )
+        item["document"].update(status="draft", publishedAt=None)
+        Draft.objects.create(
+            path=item["path"],
+            document=item["document"],
+            bodies=item["bodies"],
+            base_hash=item["base_hash"],
+        )
+        with (
+            TemporaryDirectory() as name,
+            override_settings(STATE=Path(name)),
+            patch("admin_portal.portal.live.copy_modules"),
+        ):
+            live = sync_local()
+            post = json.loads((live / item["path"]).read_text())
+            self.assertEqual(post["status"], "draft")
+            self.assertIsNone(post["publishedAt"])
+
+    def test_react_login_and_mdx_safety(self):
+        """Support React's AJAX sign-in while rejecting executable MDX before a live reload."""
+        anonymous = Client()
+        response = anonymous.post(
+            "/login/",
+            {"username": "editor", "password": "Editorial-test-2026!"},
+            HTTP_X_REQUESTED_WITH="XMLHttpRequest",
+        )
+        self.assertEqual(response.status_code, 200, response.content)
+        self.assertTrue(response.json()["ok"])
+        self.assertIn("csrf", response.json())
+        post = read_record(
+            next(row["path"] for row in catalog() if row["collection"] == "blog")
+        )
+        post["bodies"]["en"] += "\n\n{process.exit(0)}\n"
+        self.assertEqual(self.post("/api/record", post).status_code, 400)
+        self.assertFalse(Draft.objects.filter(path=post["path"]).exists())
+
+    def test_editorial_blocks_keep_original_source(self):
+        """Parse visual image/component controls without evaluating author JavaScript."""
+        source = "import Callout from '../../../src/components/article/Callout.astro';\n\n## A title\n\n![A picture](/editorial/test.webp)\n\n<Callout title=\"Remember\">\nA useful message.\n</Callout>"
+        response = self.post("/api/article/parse", {"source": source})
+        self.assertEqual(response.status_code, 200, response.content)
+        parsed = response.json()
+        self.assertEqual(len(parsed["imports"]), 1)
+        self.assertTrue(
+            any(segment.get("name") == "ArticleImage" for segment in parsed["segments"])
+        )
+        callout = next(s for s in parsed["segments"] if s.get("name") == "Callout")
+        self.assertIn('<Callout title="Remember">', callout["source"])
+        self.assertEqual(callout["props"]["title"], "Remember")
+
+    def test_editorial_image_schema_and_credits_are_available_to_forms(self):
+        """Expand local image definitions and preserve actual credit/license metadata in the picker."""
+        schema = resolve_schema(schema_for("content/config/media.json"))
+        self.assertIn("src", schema["properties"]["home"]["properties"])
+        self.assertIn(
+            "alt",
+            schema["properties"]["research"]["additionalProperties"]["properties"],
+        )
+        images = self.client.get("/api/media").json()["images"]
+        known = next(
+            image
+            for image in images
+            if image["path"] == "/editorial/campus-informatics.webp"
+        )
+        self.assertTrue(known["credit"])
+        self.assertTrue(known["license"])
+        self.assertTrue(known["alt"]["es"])

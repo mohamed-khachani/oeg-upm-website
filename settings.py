@@ -73,7 +73,7 @@ LANGUAGE_CODE = "es"
 TIME_ZONE = "Europe/Madrid"
 USE_TZ = True
 STATIC_URL = "/static/"
-STATICFILES_DIRS = [PORTAL_ROOT / "static"]
+STATICFILES_DIRS = []
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 SESSION_COOKIE_NAME = "oeg_admin_session"
 SESSION_COOKIE_HTTPONLY = True
@@ -94,3 +94,7 @@ GIT_REMOTE = os.environ.get("OEG_CONTENT_REMOTE", "")
 # Trust forwarded HTTPS only when the server is explicitly placed behind a trusted proxy.
 if os.environ.get("OEG_ADMIN_TRUST_PROXY"):
     SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
+
+FRONTEND_DEV_URL = os.environ.get("OEG_FRONTEND_DEV_URL", "")
+LOCAL_PREVIEW = os.environ.get("OEG_LOCAL_PREVIEW", "0") == "1"
+LOCAL_PREVIEW_URL = os.environ.get("OEG_LOCAL_PREVIEW_URL", "http://127.0.0.1:4321")

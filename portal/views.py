@@ -13,6 +13,7 @@ from django.core.exceptions import ValidationError, ObjectDoesNotExist
 from django.db import transaction, IntegrityError
 from django.http import FileResponse, HttpResponse, JsonResponse
 from django.shortcuts import redirect, render
+from django.middleware.csrf import get_token
 from django.utils import timezone
 from django.views.decorators.csrf import ensure_csrf_cookie
 from django.views.decorators.http import require_POST
@@ -142,8 +143,12 @@ def login_page(request):
         else:
             LoginAttempt.objects.filter(key=key).delete()
             login(request, user)
+            if request.headers.get("X-Requested-With") == "XMLHttpRequest":
+                return JsonResponse({"ok": True, "csrf": get_token(request)})
             return redirect("/")
-    return render(request, "login.html", {"error": error})
+    if request.headers.get("X-Requested-With") == "XMLHttpRequest":
+        return JsonResponse({"error": error or "Inicia sesión."}, status=401)
+    return studio_shell(request)
 
 
 @require_POST
@@ -157,11 +162,7 @@ def logout_view(request):
 @ensure_csrf_cookie
 def dashboard(request):
     """Render the custom administration interface without exposing session secrets."""
-    return render(
-        request,
-        "dashboard.html",
-        {"username": request.user.get_full_name() or request.user.username},
-    )
+    return studio_shell(request)
 
 
 @endpoint()
@@ -183,6 +184,10 @@ def bootstrap(request):
                 Upload.objects.filter(published=False).values("path", "name", "alt")
             ),
             "branch": settings.CONTENT_BRANCH,
+            "local_preview": {
+                "enabled": settings.LOCAL_PREVIEW,
+                "url": settings.LOCAL_PREVIEW_URL,
+            },
             "jobs": list(
                 Job.objects.order_by("-created_at").values(
                     "id", "kind", "state", "result", "created_at"
@@ -236,6 +241,10 @@ def record(request):
             raise ValueError("Cuerpos de artículo inválidos.")
         if not deleted:
             validate_record(path, document, bodies)
+            if bodies:
+                from .live import validate_bodies
+
+                validate_bodies(path, bodies)
         # Retain the original fingerprint across several draft saves.
         base_hash = draft.base_hash if draft else data.get("base_hash")
         if base_hash != fingerprint(path):
@@ -310,6 +319,20 @@ def media(request):
     if request.method == "GET":
         pending = {item.path: item for item in Upload.objects.all()}
         images = {}
+        descriptions = {}
+
+        def collect_media(value):
+            """Recover actual credits/alt text for known editorial assets instead of inventing them."""
+            if isinstance(value, dict):
+                if isinstance(value.get("src"), str):
+                    descriptions[value["src"]] = value
+                for child in value.values():
+                    collect_media(child)
+            elif isinstance(value, list):
+                for child in value:
+                    collect_media(child)
+
+        collect_media(read_record("content/config/media.json")["document"])
         for path in (repository() / "public").rglob("*"):
             if (
                 path.suffix.lower()
@@ -318,9 +341,10 @@ def media(request):
             ):
                 relative = "/" + str(path.relative_to(repository() / "public"))
                 images[relative] = {
+                    **descriptions.get(relative, {}),
                     "path": relative,
                     "name": path.name,
-                    "alt": {},
+                    "alt": descriptions.get(relative, {}).get("alt", {}),
                     "pending": False,
                 }
         for path, item in pending.items():
@@ -606,3 +630,59 @@ def move_record(request):
             detail={"destination": target},
         )
     return JsonResponse({"path": target})
+
+
+def studio_shell(request):
+    """Serve the independent React build or connect to its Vite development server."""
+    entry = ""
+    styles = []
+    if not settings.FRONTEND_DEV_URL:
+        manifest = settings.PORTAL_ROOT / "dist/.vite/manifest.json"
+        if manifest.is_file():
+            asset = json.loads(manifest.read_text()).get("frontend/main.tsx", {})
+            entry = asset.get("file", "")
+            styles = asset.get("css", [])
+        else:
+            return HttpResponse(
+                "Compila el portal con npm --prefix admin_portal run build, o usa ./dev.sh.",
+                status=503,
+            )
+    get_token(request)
+    return render(
+        request,
+        "studio.html",
+        {"entry": entry, "styles": styles, "vite_url": settings.FRONTEND_DEV_URL},
+    )
+
+
+def frontend_asset(request, path):
+    """Serve only bundled React assets, without exposing frontend source or config files."""
+    directory = (settings.PORTAL_ROOT / "dist/assets").resolve()
+    file = (directory / path).resolve()
+    if not file.is_relative_to(directory) or not file.is_file():
+        return HttpResponse(status=404)
+    return FileResponse(file.open("rb"))
+
+
+@endpoint("edit")
+def parse_article(request):
+    """Return editable MDX blocks as JSON, retaining imports and original source text."""
+    if request.method != "POST":
+        return JsonResponse({"error": "Método no permitido."}, status=405)
+    import subprocess
+
+    data = payload(request)
+    source = data.get("source", "")
+    if not isinstance(source, str) or len(source) > 2_000_000:
+        raise ValueError("El artículo no puede superar 2 MB.")
+    result = subprocess.run(
+        ["node", str(settings.PORTAL_ROOT / "portal/editorial.mjs")],
+        input=json.dumps({"source": source}),
+        capture_output=True,
+        text=True,
+        cwd=settings.PORTAL_ROOT,
+        timeout=20,
+    )
+    if result.returncode:
+        raise ValueError("No se puede abrir en modo visual: " + result.stderr[-700:])
+    return JsonResponse(json.loads(result.stdout))

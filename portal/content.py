@@ -73,19 +73,37 @@ def schema_for(path):
     return json.loads(schema.read_text())
 
 
-def resolve_schema(schema):
-    """Expand the common localized fields for rendering approachable form controls."""
+def resolve_schema(schema, document=None, stack=()):
+    """Expand shared and local schema references so image/config controls keep their real shape."""
+    if document is None:
+        document = schema
     if isinstance(schema, dict) and "$ref" in schema:
         ref = schema["$ref"]
-        if ref.startswith("common.schema.json#/$defs/"):
+        if ref in stack:
+            raise ValueError("Referencia recursiva de esquema no compatible.")
+        if ref.startswith("#/"):
+            target = document
+            for key in ref[2:].split("/"):
+                target = target[key.replace("~1", "/").replace("~0", "~")]
+            return resolve_schema(
+                {**target, **{k: v for k, v in schema.items() if k != "$ref"}},
+                document,
+                (*stack, ref),
+            )
+        if ref.startswith("common.schema.json#/$defs/") or ref.startswith(
+            "../common.schema.json#/$defs/"
+        ):
             common = json.loads(
                 (settings.ROOT / "schemas/common.schema.json").read_text()
             )
-            return resolve_schema(common["$defs"][ref.rsplit("/", 1)[1]])
+            target = common["$defs"][ref.rsplit("/", 1)[1]]
+            return resolve_schema(target, common, (*stack, ref))
     if isinstance(schema, dict):
-        return {key: resolve_schema(value) for key, value in schema.items()}
+        return {
+            key: resolve_schema(value, document, stack) for key, value in schema.items()
+        }
     if isinstance(schema, list):
-        return [resolve_schema(value) for value in schema]
+        return [resolve_schema(value, document, stack) for value in schema]
     return schema
 
 
@@ -163,7 +181,23 @@ def catalog():
             {
                 "path": path,
                 "collection": key,
-                "title": title or Path(path).stem,
+                "title": title
+                or (
+                    {
+                        "site": "Identidad y datos institucionales",
+                        "navigation": "Menú de navegación",
+                        "directory": "Organización del directorio",
+                        "media": "Imágenes editoriales",
+                        "contact": "Formulario de contacto",
+                        "search": "Búsqueda y relevancia",
+                    }.get(Path(path).stem, Path(path).stem)
+                    if key == "config"
+                    else {"en": "Textos en inglés", "es": "Textos en español"}.get(
+                        Path(path).stem, Path(path).stem
+                    )
+                    if key == "translations"
+                    else Path(path).stem
+                ),
                 "id": data.get("id", Path(path).stem)
                 if isinstance(data, dict)
                 else Path(path).stem,
@@ -241,7 +275,7 @@ def validate_record(path, document, bodies):
         elif isinstance(value, str) and value:
             if re.match(r"^\s*(javascript|data|vbscript):", value, re.I):
                 raise ValueError(f"Protocolo no permitido en {field}.")
-            if field == "photo" and (
+            if field in ("photo", "src") and (
                 not value.startswith("/") or ".." in Path(value).parts
             ):
                 raise ValueError(

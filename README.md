@@ -1,94 +1,77 @@
-# OEG Studio
+# OEG Studio · Portal editorial
 
-Panel privado de contenidos, independiente de la web pública de Astro. Django 5.2 LTS, SQLite con WAL y un editor CodeMirror servido localmente. Diseñado para un equipo de hasta 100 cuentas y una única compilación/publicación simultánea.
+Proyecto independiente del sitio público: **React + TypeScript + Vite** para la interfaz, **TipTap** para la escritura visual, CodeMirror para MDX avanzado y **Django** para sesiones, permisos, validación y publicación. Hasta 100 cuentas; los roles iniciales permiten todas las operaciones de contenido. El administrador gestiona cuentas y permisos.
 
-## Abrir el panel
+## Estructura
 
-Desde la raíz del proyecto, con Python 3.10+ y las dependencias de Node instaladas (`npm ci`):
-
-```sh
-python3 scripts/admin/start_admin.py
+```text
+workspace/
+  main_website/          # Astro, contenido, scripts/ y el Git original
+  admin_portal/         # Este proyecto, con su propio Git
+  run.sh / start.sh / dev.sh   # Accesos locales a los scripts versionados de la web
 ```
 
-La primera ejecución instala las dependencias de Python en `.admin-venv`, prepara la base de datos y pide crear el administrador inicial. No hay contraseñas predeterminadas. Abre `http://127.0.0.1:8001`. Para otra máquina, usa un entorno de Python 3.10+ compatible con Pillow; Node debe cumplir la versión requerida por este proyecto Astro.
+La integración usa `OEG_WEBSITE_ROOT`, que por defecto apunta a `../main_website`. No hay un remoto Git configurado para este portal; se puede añadir el que decida el equipo. La publicación editorial utiliza únicamente el remoto de `main_website`.
 
-## Web y panel juntos
+## Arranque conjunto
 
-Desde cualquier directorio puedes invocar los scripts de la raíz del proyecto:
+Desde el workspace:
 
 ```sh
-./run.sh build  # Compila Astro y el editor del panel; comprueba Django.
-./start.sh      # Sirve ambos builds. Si faltan, los compila primero.
-./dev.sh        # Astro dev + Django con recarga + watcher del editor.
+./run.sh build   # Construye los dos proyectos independientes.
+./dev.sh         # React HMR + Django + Astro con cambios locales automáticos.
+./start.sh       # Sirve los builds existentes; los construye si faltan.
 ```
 
-También puedes usar `./run.sh start` y `./run.sh dev`. Ejecutar `./run.sh` sin argumentos equivale a `build`. El build no pide cuentas ni arranca servidores. El arranque aplica migraciones y solicita el administrador inicial solo si aún no hay usuarios.
+También se pueden ejecutar `main_website/run.sh`, `main_website/dev.sh` y `main_website/start.sh` directamente. Las implementaciones de los lanzadores se versionan en `main_website/scripts/admin/`. El arranque aplica migraciones y solicita el administrador inicial solamente si no existe ninguna cuenta. Ctrl+C cierra los procesos de ambos proyectos.
 
-Web: `http://127.0.0.1:4321`. Panel: `http://127.0.0.1:8001`. Se pueden cambiar con `OEG_WEB_PORT` y `OEG_ADMIN_PORT`, por ejemplo `OEG_WEB_PORT=4325 OEG_ADMIN_PORT=8002 ./dev.sh`. Ctrl+C detiene ambos servicios y sus procesos de recarga. Si un servicio falla, el lanzador también cierra los demás. `start` reutiliza el build existente; después de cambiar código utiliza `build` o trabaja con `dev`.
+Web local: `http://127.0.0.1:4321`. Portal: `http://127.0.0.1:8001`. Vite de React: puerto interno 5173. Se pueden cambiar con `OEG_WEB_PORT`, `OEG_ADMIN_PORT` y `OEG_REACT_PORT`.
 
-Al archivar una persona, la fecha de salida se rellena con el día actual de Europe/Madrid y se puede modificar antes de confirmar.
+## Guardado y vista local
 
-## Flujo de trabajo
+En `dev`, los cambios válidos se guardan automáticamente después de una pausa breve. Astro recibe una copia local de los datos y recarga las páginas abiertas: **no hace falta push, commit ni compilar una vista estática para ver cada cambio**. La copia está en `.data/live/site`; no modifica los archivos publicados ni ninguno de los Git.
 
-1. Edita cualquier colección, incluidos registros importados, páginas, configuración y traducciones. Los artículos pueden importarse desde `.md` / `.mdx`. Las personas y convocatorias se pueden archivar y restaurar.
-2. **Guardar borrador** conserva los cambios en la base de datos privada. No modifica la web ni crea un commit. Una revisión numérica evita sobrescribir la edición de otra persona.
-3. **Vista previa real** compila una copia con los mismos componentes y estilos Astro. Incluye los artículos en borrador y fechas futuras solamente dentro de la vista privada. La vista previa se actualiza al recompilar; no es una simulación instantánea de Markdown. Se conservan las últimas cinco compilaciones.
-4. **Cambios pendientes → Enviar a GitHub** valida esquemas y referencias, compila Astro, crea un commit solo con los archivos editoriales y ejecuta un push normal a `codex/content`. No hace force push, no fusiona ramas, no despliega y no crea ningún pipeline. Si falla el push, conserva el commit para reintentar.
+Las fechas y estados reales se conservan. Los posts en borrador o programados se pueden ver únicamente en el servidor local de desarrollo; los builds de producción mantienen las reglas habituales. Si un formulario está incompleto o el MDX no es válido, el portal conserva la edición en pantalla e indica qué hay que completar. La vista local mantiene la última versión válida.
 
-Un artículo marcado como publicado puede seguir pendiente de envío. Su fecha debe llegar para aparecer en el sitio público. El despliegue futuro puede consumir la rama editorial o integrarla en la rama que el equipo decida.
+En `start` se sirve el build estático: para ver edición en directo usa `dev`. También se puede generar una vista privada compilada con Astro desde el portal.
 
-La biblioteca permite elegir imágenes existentes y subir archivos de hasta 10 MB / 24 megapíxeles. Las subidas se reorientan, se optimizan a WebP y se eliminan sus metadatos privados. Exigen descripción alternativa en español e inglés. Al enviarlas a GitHub pasan a `public/uploads/editorial/`. Las fotografías existentes se conservan hasta que un editor las sustituya expresamente.
+## Edición
 
-El editor admite Markdown, código y componentes editoriales: imágenes, avisos, diagramas, Google Maps y código de GitHub con commit fijo y atribución. No admite JavaScript arbitrario, exports, imports de servidor ni manejadores de eventos. Los errores de contenido y compilación se muestran en **Actividad y publicaciones**.
+Las fichas agrupan información principal, imágenes, personas y conexiones, publicación y referencias. Los identificadores técnicos están en herramientas avanzadas/ayudas, no en la búsqueda de colaboradores. La búsqueda muestra nombres y fotografías; un colaborador externo se añade con `{ "name": "Nombre" }`, sin perfil ni enlace inventado.
 
-## Equipo y roles
+Los artículos se abren en un modal amplio con editor visual y vista real de Astro al lado. Hay bloques de imágenes, avisos, diagramas, Google Maps y código de GitHub con commit fijo y atribución. Las imágenes tienen encuadre, descripciones, pie, crédito y licencia junto a ellas. Los bloques MDX no editados conservan su fuente; el modo de código permite trabajar con contenido avanzado. Se pueden importar archivos `.md` / `.mdx`.
 
-La persona administradora crea cuentas y roles desde **Equipo y roles**. Editor, Responsable editorial y Colaborador tienen inicialmente los mismos permisos para crear, editar, eliminar, subir imágenes y publicar. Las restricciones se configuran expresamente y se comprueban en el servidor. Solo los administradores gestionan cuentas/roles; no se puede desactivar al último administrador activo.
+Las subidas se validan, se convierten a WebP y se eliminan sus metadatos privados. Exigen descripción en español e inglés, con límite de 10 MB y 24 megapíxeles. Al sustituir una imagen se utilizan sus créditos conocidos; no se atribuye una imagen nueva al autor de la anterior.
 
-Para recuperar una contraseña desde el servidor:
+## Publicación
 
-```sh
-.admin-venv/bin/python admin_portal/manage.py changepassword USUARIO
-```
+**Enviar a GitHub** es una acción explícita distinta del guardado local. Valida esquemas, relaciones y MDX, compila Astro y crea un commit limitado a archivos editoriales en `codex/content` (configurable). Usa un checkout separado y un push normal: no fuerza, no fusiona, no despliega y no crea CI/CD. Un push fallido conserva su commit para reintentar.
 
-## Scripts y contenido generado automáticamente
+Los scripts de contenido existentes permanecen en `main_website/scripts/content_management/`. Los generadores deben escribir en el checkout editorial activo: antes del primer envío es `main_website`; después es `.data/repository`. Los posts generados con `status: draft` aparecen en el catálogo. Los importadores no deben escribir en el checkout mientras se está publicando.
 
-Las operaciones del panel también se pueden lanzar desde Python:
+## Desarrollo independiente
 
 ```sh
-.admin-venv/bin/python scripts/admin/preview_content.py USUARIO
-.admin-venv/bin/python scripts/admin/publish_content.py USUARIO
-```
-
-Ambos muestran el identificador de una operación que se puede seguir en el panel. Los scripts de datos existentes permanecen en `scripts/content_management/`.
-
-Antes del primer envío, el catálogo se lee del checkout original. Después, `.admin-data/repository` es el checkout editorial activo. Configura los generadores/importadores para escribir en el `content/` de ese checkout; por ejemplo, usa los scripts `scripts/content_management/new_blog.py` de **ese checkout**. Los posts generados con `status: draft` aparecen en el catálogo sin una importación manual. No ejecutes importadores directamente contra ese checkout mientras haya una publicación en curso; los cambios externos en registros que tengan borradores provocan un aviso de conflicto y requieren revisión. Los archivos que se añadan externamente al checkout se deben revisar y guardar desde el panel antes de enviarlos; cualquier archivo auxiliar o imagen externa debe incorporarse al repositorio de manera controlada o subirse desde la biblioteca.
-
-Los borradores del panel se guardan en la base de datos, no se escriben directamente sobre los archivos del checkout.
-
-## Configuración del servidor
-
-Variables de entorno opcionales:
-
-| Variable | Uso |
-| --- | --- |
-| `OEG_ADMIN_STATE` | Directorio privado persistente para SQLite, imágenes, logs, previews y checkout. Por defecto `.admin-data`. Mantener fuera de cualquier carpeta pública. |
-| `OEG_CONTENT_BRANCH` | Rama de destino; por defecto `codex/content`. Configurar antes del primer envío. No cambiar la rama con un commit pendiente de push. |
-| `OEG_CONTENT_REMOTE` | Remoto Git alternativo; por defecto el `origin` de esta web. Credenciales mediante SSH o el gestor de credenciales del servidor, nunca dentro de la URL. |
-| `OEG_ADMIN_HOSTS` | Hosts autorizados separados por comas. Por defecto `127.0.0.1,localhost`. |
-| `OEG_ADMIN_ORIGINS` | Orígenes HTTPS autorizados para CSRF, separados por comas. |
-| `OEG_ADMIN_SECRET_KEY` | Secreto persistente del servicio. En local se genera un archivo privado fuera de Git. |
-| `OEG_ADMIN_HTTPS=1` | Cookies seguras y redirección a HTTPS. Solo habilitar con TLS configurado. |
-| `OEG_ADMIN_TRUST_PROXY` | IP exacta del proxy inverso de confianza, por ejemplo `127.0.0.1`. El proxy debe sobrescribir `X-Forwarded-Proto`; usar junto con HTTPS detrás de un proxy. |
-
-Para alojarlo: ejecutar `manage.py migrate`, `npm run admin:assets` y `manage.py serve_admin` mediante un supervisor de procesos, detrás de un proxy HTTPS. El servidor necesita Git, Node, las dependencias de esta web y permisos de escritura al remoto editorial. SQLite se debe alojar en disco local persistente y respaldar junto con el resto de `OEG_ADMIN_STATE`; no compartir el mismo archivo entre servidores mediante NFS. El código de la web es de confianza del operador; el contenido enviado por editores pasa por la validación restringida de MDX antes de compilar.
-
-No se añade ninguna configuración de CI/CD. La publicación y las vistas previas se han comprobado contra un remoto Git local desechable; el alojamiento del panel no se configura ni se publica automáticamente.
-
-## Verificación
-
-```sh
-.admin-venv/bin/python admin_portal/manage.py test admin_portal.portal
-npm test
+npm ci
 npm run build
+npm run check
+npm test
+.venv/bin/python manage.py migrate
+.venv/bin/python manage.py test admin_portal.portal
 ```
+
+Para iniciar solo el backend: `.venv/bin/python manage.py serve_admin --port 8001`. Para crear o recuperar cuentas: `manage.py createsuperuser` / `manage.py changepassword USUARIO`. No hay contraseñas predeterminadas. El lanzador conjunto prepara `.venv` e instala dependencias faltantes.
+
+## Configuración y datos privados
+
+- `OEG_WEBSITE_ROOT`: ubicación del proyecto Astro.
+- `OEG_ADMIN_STATE`: estado persistente; por defecto `.data` dentro de este portal.
+- `OEG_CONTENT_BRANCH`: rama editorial, por defecto `codex/content`.
+- `OEG_CONTENT_REMOTE`: remoto alternativo; por defecto el `origin` de la web. Usar SSH o el gestor de credenciales del servidor, nunca credenciales en la URL.
+- `OEG_ADMIN_HOSTS`, `OEG_ADMIN_ORIGINS`, `OEG_ADMIN_SECRET_KEY`: hosts, orígenes CSRF y secreto del servicio.
+- `OEG_ADMIN_HTTPS=1`: cookies seguras y redirección HTTPS, una vez configurado TLS.
+- `OEG_ADMIN_TRUST_PROXY`: IP exacta del proxy de confianza que sobrescribe `X-Forwarded-Proto`.
+
+Los lanzadores configuran `OEG_FRONTEND_DEV_URL`, `OEG_LOCAL_PREVIEW` y `OEG_LOCAL_PREVIEW_URL` para desarrollo. No habilitar el espejo de borradores en un servidor público. En alojamiento, servir el build de React y Django detrás de HTTPS y un supervisor; la configuración de hosting y de CI/CD queda fuera de este cambio.
+
+Respaldar `.data` completo: SQLite, imágenes, logs, vistas previas y checkout editorial. SQLite debe estar en disco local persistente. Ninguno de esos archivos, las credenciales ni `.venv` se versionan.
